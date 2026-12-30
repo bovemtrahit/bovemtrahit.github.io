@@ -5,7 +5,7 @@
 
 /* ---------- apilado: cada cabeza se ancla y el contenido sube encima ---------- */
 header{position:sticky;top:min(0px,calc(100svh - 680px));z-index:1}
-body>section,#cinta{position:relative;z-index:2}
+body>section,#apila>section,#cinta{position:relative;z-index:2}
 .cap{position:sticky;top:0;z-index:0;min-height:min(86svh,860px);overflow:clip}
 .cap>.in{z-index:2;will-change:transform}
 .cont{z-index:1}
