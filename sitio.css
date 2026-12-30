@@ -241,3 +241,4 @@ footer .cta{justify-content:center}
 @media(min-width:860px){.g.cartas{grid-template-columns:repeat(6,minmax(0,1fr));gap:24px 16px}}
 #vm video.co{width:min(100%,121vh);height:auto;aspect-ratio:16/9;background:#000}
 @media(min-width:860px){#menu .gr a{font-size:min(5vw,7.8vh,84px)}}
+.cap.c7{padding-top:clamp(88px,8.5vw,112px)}.et span+span{margin-top:-1px}
