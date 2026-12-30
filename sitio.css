@@ -175,8 +175,21 @@ h1 .n1{font-stretch:125%;letter-spacing:-.05em;right:.05em}
 @media(min-width:760px){.lista li{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}}
 .yo{max-width:420px;aspect-ratio:1}
 dl{margin:0;display:grid;gap:14px}dt{font-weight:800}dd{margin:0}
-.exp{display:grid;gap:26px clamp(24px,5vw,72px);margin-top:clamp(36px,4.5vw,60px)}
+.exp dl{align-content:start}.exp{display:grid;gap:26px clamp(24px,5vw,72px);margin-top:clamp(36px,4.5vw,60px)}
 @media(min-width:760px){.exp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.herr{margin-top:clamp(44px,5.5vw,76px)}.herr>.sub{margin:0 0 clamp(16px,2vw,26px)}
+.hg{display:grid;gap:14px 32px;padding:clamp(18px,2vw,26px) 0;border-top:3px solid}.herr .mas{margin:0;max-width:none;padding-top:18px;border-top:3px solid}
+.hg h4{margin:0;font-size:clamp(26px,2.6vw,36px);line-height:1;text-transform:uppercase}
+.hg ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:16px 18px}
+.hg li{display:flex;align-items:center;gap:13px;font-weight:700;line-height:1.15;min-width:0}
+.ic{flex:none;width:62px;height:62px;border-radius:14px;display:grid;place-items:center;background:var(--mora);color:var(--rosa);transition:rotate .35s var(--sal),scale .35s var(--sal)}
+.ic svg{width:38px;height:38px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;overflow:visible}.ic .r{fill:currentColor;stroke-width:1.5}
+.ic img{width:42px;height:42px;object-fit:contain}
+.hg.b .ic{background:var(--rojo);color:var(--hueso)}.hg.c .ic{background:var(--oro);color:var(--tinta)}
+.hg li:hover .ic{rotate:-6deg;scale:1.08}
+@media(min-width:760px){.hg{grid-template-columns:minmax(0,2fr) minmax(0,10fr);align-items:center}.hg ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1180px){.hg{grid-template-columns:minmax(0,1.5fr) minmax(0,10.5fr)}.hg ul{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:420px){.hg ul{gap:14px 10px}.ic{width:54px;height:54px}.ic svg{width:33px;height:33px}.hg li{gap:10px;font-size:15px}}
 footer{position:relative;background:#000;color:#fff;padding:clamp(44px,5vw,76px) 0 30px;text-align:center}
 .firma{display:block;width:clamp(64px,7vw,96px);margin:0 auto 22px;rotate:4deg;fill:none;stroke:var(--oro);stroke-width:14;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
 .firma path{stroke-dasharray:1;stroke-dashoffset:0}
