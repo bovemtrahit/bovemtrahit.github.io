@@ -80,10 +80,10 @@ window.PIEZAS=[
 {s:'animacion3d',t:'Tyler',d:'Personaje, animación 3D y post. Los assets de la calle son descargados',v:'clip/tyler',r:37},
 {s:'animacion3d',t:'Mi mente en el camino',d:'Tráiler del corto 100% en 3D. Codirección, concept art, diseño y modelado de personajes',e:'Víctor Cahuantzi (codirección). Música original: Ricardo Camarillo y Tenma',v:'clip/mente',c:'video/mente.mp4',dur:'0:32'},
 {s:'animacion3d',t:'Sí o no',d:'Ejercicio de actuación y animación de personaje',v:'clip/sino',c:'video/sino.mp4',dur:'0:14'},
-{s:'animacion3d',t:'Coyote y Correcaminos',d:'Animación de personaje 3D. Modelos de terceros',v:'clip/coyote',r:48},
+{s:'animacion3d',t:'Coyote y Correcaminos',d:'Animación y animatic. Modelos de terceros',v:'clip/coyote',r:48},
 {s:'animacion3d',t:'El Diablo está en los detalles',d:'Dirección, edición y VFX. Cortometraje de IBERO TV que mezcla 3D y acción real',v:'clip/diablo',r:9},
-{s:'animacion3d',t:'Superman',d:'Animación de personaje. Fan art',v:'clip/superman'},
-{s:'animacion3d',t:'Coyote y la espada',d:'Animación de personaje. Fan art',v:'clip/espada'},
+{s:'animacion3d',t:'Superman',d:'Animación y animatic. Modelo de terceros',v:'clip/superman'},
+{s:'animacion3d',t:'Coyote y la espada',d:'Animación y animatic. Modelo de terceros',v:'clip/espada'},
 
 /* ---------- ANIMACION 2D ---------- */
 {s:'animacion2d',sub:'dibujo',t:'Buffet',d:'Animación 2D de personaje',v:'clip/buffet',r:59},
@@ -126,10 +126,10 @@ window.PIEZAS=[
 {s:'plasticas',t:'Bootlem',d:'Art toy original, modelado, esculpido y pintado a mano',i:'img/bootlem.webp',r:80.6,propio:1},
 
 /* ---------- VIDEOJUEGOS ---------- (Varado tiene su propio bloque) */
-{s:'videojuegos',t:'Varado',d:'Videojuego de aventura espacial en 3D para practicar el ahorro. Programación, personajes, escenarios y animación',e:'Rodrigo Ramos, Víctor Cahuantzi, Ricardo Camarillo (música), Valentina Porras y Daniel Medellín (voces)',i:'img/v0.jpg',propio:1},
+{s:'videojuegos',t:'Varado',d:'Videojuego de aventura espacial en 3D para practicar el ahorro. Programación con Claude y assets 3D',e:'Rodrigo Ramos, Víctor Cahuantzi, Ricardo Camarillo (música), Valentina Porras y Daniel Medellín (voces)',i:'img/v0.jpg',propio:1},
 {s:'videojuegos',t:'Racoonaisance',d:'Un mapache restaurador entra a los cuadros de un museo y pelea contra cada obra. Las partes del museo van sin sonido',e:'Ximena Hernández Santana, Diego Huerta Hernández, Emiliano Hernández Flores y Víctor Hugo Cahuantzi González. Música de niveles: Erza (Ricardo Camarillo Ahuantzin)',v:'clip/racoon',c:'video/racoonaisance.mp4',dur:'4:52'},
-{s:'videojuegos',t:'Mateo',d:'Aventura isométrica en blanco y negro: el mundo solo se ve alrededor de Mateo, que camina con bastón. Gameplay completo',v:'clip/mateo',c:'video/mateo.mp4',dur:'5:51'},
-{s:'videojuegos',t:'Refugio de la Guerra',d:'Primera persona: tienes 10 minutos para juntar comida, agua y medicinas antes de que todo explote. Tráiler de Banana Cowboy',v:'clip/refugio',c:'video/refugio.mp4',dur:'1:11'},
+{s:'videojuegos',t:'Mateo',d:'Aventura isométrica en blanco y negro: el mundo solo se ve alrededor de Mateo, que camina con bastón. Gameplay completo',e:'Víctor Hugo Cahuantzi González y Diego Huerta Hernández',v:'clip/mateo',c:'video/mateo.mp4',dur:'5:51'},
+{s:'videojuegos',t:'Refugio de la Guerra',d:'Primera persona: tienes 10 minutos para juntar comida, agua y medicinas antes de que todo explote. Tráiler de Banana Cowboy',e:'Emiliano Hernández Flores',v:'clip/refugio',c:'video/refugio.mp4',dur:'1:11'},
 {s:'videojuegos',t:'Blue',d:'Recorrido interactivo de mi personaje luchador: carpeta de concepto, flipbook y caminado',v:'clip/blue',c:'video/blue.mp4',dur:'1:16'},
 
 /* ---------- REPENTINAS ---------- */

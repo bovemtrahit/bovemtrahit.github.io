@@ -170,7 +170,6 @@ h1 .n1{font-stretch:125%;letter-spacing:-.05em;right:.05em}
 /* otros, sobre mi, contacto */
 #videojuegos .g{margin-top:clamp(24px,3vw,40px)}#videojuegos figure .mm{aspect-ratio:21/9}
 #videojuegos .obra{color:var(--oro)}
-@media(max-width:859px){#videojuegos figure:last-child{grid-column:1/-1}}
 .sub+.lista{margin-top:0}
 .lista{list-style:none;margin:clamp(36px,4.5vw,60px) 0 0;padding:0;border-top:3px solid}
 .lista li{display:grid;gap:4px 32px;padding:18px 0;border-bottom:3px solid}
