@@ -96,6 +96,7 @@ h1 .n1{font-stretch:125%;letter-spacing:-.05em;right:.05em}
 .saltos [aria-current=true]{background:var(--oro);color:var(--tinta)}
 .mas{display:flex;flex-wrap:wrap;gap:0 28px;margin:0}
 .reel2{margin:0 0 clamp(36px,5vw,68px);scroll-margin-top:84px}.reel2 .sub{color:var(--oro)}
+.reel2 p{margin:14px 0 0;max-width:none;font-weight:600}
 .reel2 video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:14px}
 .yt{margin-top:16px;display:inline-flex;align-items:center;min-height:44px;font-weight:700}
 @media(min-width:860px){.saltos{grid-template-columns:2fr 3fr 3fr 5fr}}

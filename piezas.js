@@ -50,7 +50,7 @@ window.PIEZAS=[
 {s:'animacion3d',t:'Coyote y Correcaminos',d:'Animación de personaje 3D. Modelos de terceros',v:'clip/coyote',r:48},
 {s:'animacion3d',t:'Torneo de Naciones',d:'Set virtual y personaje 3D para DI + TV',v:'clip/torneo',r:46},
 {s:'animacion3d',t:'El Diablo está en los detalles',d:'Dirección, edición y VFX. Cortometraje de IBERO TV que mezcla 3D y acción real',v:'clip/diablo',r:9},
-{s:'animacion3d',t:'Huevo Cartoon',d:'Tlacuaches bailarines para DI + TV: modelado, rig, pesos y animación',i:'img/huevo.jpg'},
+{s:'animacion3d',t:'Huevo Cartoon',d:'Modelado y animación de personajes: los tlacuaches bailarines, para DI + TV',i:'img/huevo.jpg'},
 {s:'animacion3d',t:'Kingdom Hearts',d:'Goofy y Baymax animados para un set de DI + TV',i:'img/goofy.jpg'},
 
 /* ---------- ANIMACION 2D ---------- */
