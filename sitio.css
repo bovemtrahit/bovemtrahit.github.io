@@ -81,8 +81,6 @@ h1 .n1{font-stretch:125%;letter-spacing:-.05em;right:.05em}
 .pres{width:min(23vw,330px);right:auto;bottom:34px}
 .pista{display:block;position:absolute;right:var(--lado);bottom:38px;width:min(20vw,220px);margin:0;color:#fff;font-size:15px;line-height:1.35;text-align:right}
 }
-#anima{display:none}
-.calma #anima{display:block;border:0;background:none;color:inherit;font:inherit;font-size:14px;padding:12px 0;margin:0;text-align:left;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 
 /* reel */
 #reel{background:#17101a;padding:clamp(56px,7vw,104px) 0}
@@ -206,7 +204,6 @@ footer .cta{justify-content:center}
 .vz .pie{display:grid;gap:12px}
 #vt{text-transform:uppercase;font-size:clamp(38px,6.4vw,92px);line-height:.92;font-stretch:62%;letter-spacing:-.012em;color:var(--rosa)}
 @media(min-width:860px){.vz .pie{grid-template-columns:minmax(0,1fr) minmax(0,420px);align-items:end}}
-.quieto *,.quieto *::before,.quieto *::after{animation:none!important;transition:none!important}
 
 /* diseno de personajes: hojas blancas completas */
 .c7{--k:var(--tinta);--f:var(--oro)}.c8{--k:var(--oro);--f:var(--tinta)}

@@ -1,9 +1,8 @@
 /* ============================================================
    MOVIMIENTO DE LA PAGINA (corre despues de sitio.js)
-   Con "Quitar animaciones" (clase quieto) casi todo esto se apaga.
    ============================================================ */
 {
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],raiz=document.documentElement,quieto=raiz.classList.contains('quieto');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],raiz=document.documentElement;
 const lim=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),mez=(a,b,t)=>a+(b-a)*t,fino=matchMedia('(hover:hover) and (pointer:fine)').matches,P=window.PIEZAS;
 raiz.classList.add('js2');
 
@@ -18,7 +17,7 @@ if(tira){const L=[...tira.children],m=Math.ceil(L.length/2),f=[0,1].map(()=>{con
 /* ---------- baraja ---------- */
 $$('.hojas,.cartas').forEach(g=>g.classList.add('baraja'));
 
-if(!quieto){
+{
 
 /* ---------- scroll suave (Lenis, licencia MIT) ---------- */
 let lenis=null;try{lenis=new Lenis({lerp:.11,wheelMultiplier:1,autoRaf:false,anchors:false})}catch{}
@@ -122,7 +121,5 @@ const sala=$$('#v,#entremedios video,#diablo video');sala.forEach(v=>{v.addEvent
 
 /* ---------- correo ---------- */
 const co=$('.correo');if(co&&fino){co.setAttribute('aria-label',co.textContent);co.innerHTML=[...co.textContent].map(c=>`<span aria-hidden="true">${c}</span>`).join('');const L=[...co.children];co.addEventListener('pointermove',e=>L.forEach(s=>{const r=s.getBoundingClientRect(),d=Math.abs(e.clientX-r.left-r.width/2);s.style.transform=d<90?`translateY(${-(1-d/90)*15}px)`:''}));co.addEventListener('pointerleave',()=>L.forEach(s=>s.style.transform=''))}
-}else{
-/* sin animaciones: la pared es un carrusel normal */
-if(pared)pared.classList.remove('pin')}
+}
 }

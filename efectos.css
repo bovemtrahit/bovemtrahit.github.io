@@ -67,7 +67,6 @@ h1 .n1 i,h1 .n2 i,h1 .n3 i{will-change:transform}
 .g[data-l=ilustracion]>.ca:nth-child(4n+2),.g[data-l=ilustracion]>.ca:nth-child(4n){view-timeline:--col block;animation:columna linear both;animation-timeline:--col}
 @keyframes columna{from{translate:0 34px}to{translate:0 -22px}}}
 }
-.quieto .g .m>img,.quieto .g .m>video{scale:1}
 
 /* inclinacion con el puntero */
 .cb{perspective:900px}
@@ -155,7 +154,6 @@ video.sala{position:relative;z-index:6;box-shadow:0 0 0 200vmax #0a0509e8}
 #menu .gr a{transform:translateY(110%);transition:font-stretch .35s var(--sal),color .2s,transform .1s .5s}
 #menu.on .gr a{transform:none;transition:font-stretch .35s var(--sal),color .2s,transform .7s cubic-bezier(.2,1.05,.3,1) calc(.14s + var(--i)*45ms)}
 #menu .fotos img{will-change:transform}
-.quieto #menu .gr a{transform:none}
 
 /* ---------- pieza que crece hasta el visor ---------- */
 ::view-transition-group(pieza){animation-duration:.6s;animation-timing-function:cubic-bezier(.2,.85,.2,1);z-index:2}
@@ -210,5 +208,4 @@ footer.debajo{position:sticky;bottom:0;z-index:0}
 .g.cartas .ca:nth-child(3)>.cb{position:absolute;inset:0;height:100%}
 #vd .crb{display:flex;width:fit-content;margin-top:14px}
 @media(max-width:859px){.cap>.in{margin-block:0}}
-.quieto #cinta{display:none}
 @media(min-width:600px) and (max-width:859px){.g.q,.g.loc,.g.hojas,.g.q.pj{grid-template-columns:repeat(3,minmax(0,1fr))}.g.cartas{grid-template-columns:repeat(6,minmax(0,1fr))}.g.cin .ca:last-child,.g.tres.hojas .ca:last-child{grid-column:auto}}
