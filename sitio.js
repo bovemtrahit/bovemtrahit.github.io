@@ -43,7 +43,8 @@ const lienzo=document.createElement('canvas'),gl=lienzo.getContext('webgl',{anti
 let pintaTex=()=>{};
 if(gl){
 const F=`precision highp float;uniform float T,M,C,S,D,Y;uniform vec3 A,B;
-float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float r(float a){a-=289.*floor((a+.5)/289.);return a-289.*floor((a+.5)/289.);}
+float h(vec2 p){p-=289.*floor((p+.5)/289.);float a=r((34.*p.x+1.)*p.x)+p.y;return r((34.*a+1.)*a)/288.;}
 float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}
 float w(vec2 p){vec2 q=vec2(n(p+T*.13),n(p+vec2(5.2,1.3)-T*.11));return n(p+2.4*q+T*.06);}
 float sube(){return smoothstep(0.,C*9.,D+Y-gl_FragCoord.y);}
