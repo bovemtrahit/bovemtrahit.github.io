@@ -1,7 +1,7 @@
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],lim=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const P=window.PIEZAS,SEC={modelado:['Modelado','3D'],personajes:['Diseño de','personajes'],animacion3d:['Animación','3D'],animacion2d:['Animación','2D'],ilustracion:['Ilustración','2D'],plasticas:['Artes','plásticas'],videojuegos:['Videojuegos'],repentinas:['Repentinas']};
-const foto=p=>p.i||(p.g?p.g[0]:p.v+'.jpg'),esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const foto=p=>p.i||(p.m?Mesa.portada(p):p.g?p.g[0]:p.v+'.jpg'),esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const cuenta=(s,b)=>{const L=P.filter(p=>p.s===s&&(!b||p.sub===b)),n=s==='personajes'?new Set(L.map(p=>p.sub)).size:s==='repentinas'||s==='videojuegos'?L.filter(p=>!p.sub).length:L.length,[u,v]={personajes:['personaje','personajes'],videojuegos:['juego','juegos'],repentinas:['proyecto','proyectos']}[s]||['pieza','piezas'];return n+' '+(n===1?u:v)};
 const bucle=(v,a)=>`<video muted loop playsinline preload="none" poster="${v}.jpg" data-src="${v}.mp4" aria-label="${a}"></video>`;
 
@@ -10,11 +10,18 @@ const medio=p=>p.v?bucle(p.v,esc(p.t)):p.g?p.g.map((g,i)=>`<img${i?'':' class="o
 const eq=p=>p.e?`<span class="eq"><b>Con</b> ${esc(p.e)}</span>`:'';
 const cajonero=p=>p.cr?`<button class="crb" data-cr="${p.cr}"><i></i>Créditos</button>`:'';
 const mazo=p=>p.sub==='cartas'||(p.s==='personajes'&&p.f!=='ancha');
-const tarjeta=p=>`<div class="ca"><button class="cb" data-p="${P.indexOf(p)}"><span class="mm">${p.h?`<span class="m tr dio" style="background:${p.col}"><img loading="lazy" src="${p.h}" alt="${esc(p.t)}" data-dio></span>`:`<span class="m${mazo(p)?'':' tr'}${p.g?' gx':''}">${medio(p)}</span>`}${p.sub==='cartas'?'<span class="dorso" aria-hidden="true"><b class="k">¡Dibúja-me esta!</b></span>':''}${p.dur?`<span class="du">${p.dur}</span>`:''}</span><span class="nt">${esc(p.t)}</span><span class="ds">${esc(p.d)}</span>${eq(p)}</button>${cajonero(p)}</div>`;
+/* modelos 3D: mesa de giro con sus vistas */
+const chips=p=>p.m.length>1?`<div class="modos" role="group" aria-label="Vistas de ${esc(p.t)}">${p.m.map((m,i)=>`<button data-k="${i}" aria-pressed="${!i}">${m[0]}</button>`).join('')}</div>`:'';
+const mesa3=p=>`<span class="m tr mesa"><img loading="lazy" decoding="async" src="${foto(p)}" alt="${esc(p.t)}" draggable="false"></span>`;
+const junta=L=>L.length<2?L.join(''):L.slice(0,-1).join(', ')+' y '+L[L.length-1];
+const fic=p=>`<div class="ca fic${p.gr?' gr':''}"${p.fo?` style="--fo:${p.fo}"`:''}><button class="cb" data-p="${P.indexOf(p)}" aria-label="Abrir ${esc(p.t)} en grande"><span class="mm">${mesa3(p)}<span class="paso3" hidden></span></span></button>${chips(p)}<span class="nt">${esc(p.t)}</span><span class="ds">${esc(p.d)}</span>${p.m.length>1?`<span class="trae">${junta(p.m.map((m,i)=>i?m[0].toLowerCase():m[0]))}</span>`:''}</div>`;
+const enchufa=(e,p,o)=>{const B=[...e.querySelectorAll('.modos button')],m=Mesa.crea(e.querySelector('.mesa'),p,{...o,etiqueta:e.querySelector('.paso3'),alCambiar:M=>{B.forEach((b,i)=>b.setAttribute('aria-pressed',i===M.k));o&&o.al&&o.al(M)}});B.forEach((b,i)=>b.onclick=()=>m.pon(i));return m};
+const tarjeta=p=>p.m?fic(p):`<div class="ca"><button class="cb" data-p="${P.indexOf(p)}"><span class="mm">${p.h?`<span class="m tr dio" style="background:${p.col}"><img loading="lazy" src="${p.h}" alt="${esc(p.t)}" data-dio></span>`:`<span class="m${mazo(p)?'':' tr'}${p.g?' gx':''}">${medio(p)}</span>`}${p.sub==='cartas'?'<span class="dorso" aria-hidden="true"><b class="k">¡Dibúja-me esta!</b></span>':''}${p.dur?`<span class="du">${p.dur}</span>`:''}</span><span class="nt">${esc(p.t)}</span><span class="ds">${esc(p.d)}</span>${eq(p)}</button>${cajonero(p)}</div>`;
 $$('[data-l]').forEach(e=>{const [s,b,f]=e.dataset.l.split('/'),L=P.filter(p=>p.s===s&&p.sub===b&&p.f===f&&!p.propio);
  if(!L.length){e.remove();return}
  if(e.className==='g'&&L.length%3===2)e.classList.add('cinco');
- e.innerHTML=L.map(tarjeta).join('')});
+ if(e.classList.contains('uno')&&L.length===8)e.classList.add('ocho');
+ e.innerHTML=L.map(tarjeta).join('');[...e.children].forEach((c,i)=>{if(L[i].m)enchufa(c,L[i])})});
 $('#gagiro').innerHTML=medio(P.find(p=>p.t==='Gaten, giro completo'));
 $$('[data-n]').forEach(e=>{const [s,b]=e.dataset.n.split('/');e.textContent=cuenta(s,b)});
 $('#indice').innerHTML=Object.entries(SEC).map(([s,n])=>`<li><a href="#${s}" data-s="${s}"><span class="nm">${n.join(' ')}</span><span class="ct">${cuenta(s)}</span><span class="mini"><img loading="lazy" src="${foto(P.find(p=>p.s===s))}" alt=""></span></a></li>`).join('');
@@ -115,15 +122,17 @@ const guarda=()=>{if(!cajon.open||cajon.classList.contains('cierra'))return;cons
 $('#cjx').onclick=guarda;cajon.addEventListener('cancel',e=>{e.preventDefault();guarda()});cajon.addEventListener('click',e=>{if(e.target===cajon)guarda()});cajon.addEventListener('close',()=>{if(!visor.open)document.body.style.overflow=''});
 {let y=null;const f=$('.frente');f.addEventListener('pointerdown',e=>{if(e.target.closest('a'))return;y=[e.clientX,e.clientY]});addEventListener('pointerup',e=>{if(y&&(e.clientX-y[0]>70||e.clientY-y[1]>70))guarda();y=null})}
 
-const visor=$('#visor');let lista=[],n=0;
-const muestra=morf=>{const p=lista[n];$('#vs').textContent=SEC[p.s].join(' ')+(p.sub?', '+({escenarios:'escenarios',props:'props',dibujo:'dibujo',motion:'motion graphics',gaten:'Gaten',tiktok:'TikTok',cartas:'¡Dibúja-me esta!','va-personajes':'personajes de Varado','va-locaciones':'locaciones de Varado','va-escenas':'escenas de Varado'}[p.sub]||p.sub):'');$('#vt').textContent=p.t;$('#vd').innerHTML=esc(p.d)+eq(p)+cajonero(p);$('#vr').hidden=p.r==null;
- const m=$('#vm');m.innerHTML=p.c?`<video class="co" controls autoplay playsinline poster="${p.v}.jpg" src="${p.c}" aria-label="${esc(p.t)}"></video>`:p.v?`<video muted loop playsinline autoplay poster="${p.v}.jpg" src="${p.v}.mp4" aria-label="${esc(p.t)}"></video>`:p.g?`<div class="gx">${medio(p)}</div>`:`<img class="pe" src="${p.i}" alt="${esc(p.t)}">`;
- const e=m.firstElementChild;if(p.g)gira(e,[...e.children]);if(!morf){e.classList.add('pre');requestAnimationFrame(()=>requestAnimationFrame(()=>{e.classList.add('ya');setTimeout(()=>e.classList.remove('pre','ya'),1050)}))}visor.scrollTop=0};
+const visor=$('#visor');let lista=[],n=0,taller=null;
+const muestra=morf=>{const p=lista[n];$('#vs').textContent=SEC[p.s].join(' ')+(p.sub?', '+({escenarios:'escenarios',props:'props',propios:'personajes',fanart:'fan art','m-varado':'personajes de Varado',dibujo:'dibujo',motion:'motion graphics',gaten:'Gaten',tiktok:'TikTok',cartas:'¡Dibúja-me esta!','va-personajes':'personajes de Varado','va-locaciones':'locaciones de Varado','va-escenas':'escenas de Varado'}[p.sub]||p.sub):'');$('#vt').textContent=p.t;$('#vd').innerHTML=esc(p.d)+eq(p)+cajonero(p);$('#vr').hidden=p.r==null;
+ const m=$('#vm');if(taller){taller.fin();taller=null}m.innerHTML=p.m?`<div class="taller"><div class="mm">${mesa3(p)}<span class="paso3" hidden></span></div><div class="lado3">${chips(p)}<ol class="tirap" hidden></ol><p class="gira3">Arrástralo para girarlo.</p></div></div>`:p.c?`<video class="co" controls autoplay playsinline poster="${p.v}.jpg" src="${p.c}" aria-label="${esc(p.t)}"></video>`:p.v?`<video muted loop playsinline autoplay poster="${p.v}.jpg" src="${p.v}.mp4" aria-label="${esc(p.t)}"></video>`:p.g?`<div class="gx">${medio(p)}</div>`:`<img class="pe" src="${p.i}" alt="${esc(p.t)}">`;
+ if(p.m){const T=m.querySelector('.tirap'),G=m.querySelector('.gira3');let kt=-1;const al=M=>{const d=p.m[M.k][1],f=Array.isArray(d);G.hidden=typeof d!=='number';T.hidden=!f;if(f&&kt!==M.k){kt=M.k;T.innerHTML=d.map(([i,t],j)=>`<li><button aria-label="Paso ${j+1}, ${esc(t)}"><img src="${i}" alt=""></button></li>`).join('');[...T.children].forEach((l,j)=>l.firstChild.onclick=()=>{taller.pon(M.k,j);taller.auto=false})}
+  if(f)[...T.children].forEach((l,j)=>{l.firstChild.setAttribute('aria-current',j===M.paso);if(j===M.paso)T.scrollTo({left:l.offsetLeft-T.clientWidth/2+38,behavior:'smooth'})})};taller=enchufa(m,p,{grande:true,al});al(taller)}
+ const e=m.firstElementChild;if(p.g)gira(e,[...e.children]);if(!morf&&!p.m){e.classList.add('pre');requestAnimationFrame(()=>requestAnimationFrame(()=>{e.classList.add('ya');setTimeout(()=>e.classList.remove('pre','ya'),1050)}))}visor.scrollTop=0};
 const abre=(p,de)=>{const va=()=>{lista=P.filter(q=>q.s===p.s&&q.sub===p.sub);n=lista.indexOf(p);muestra(morf);visor.showModal();document.body.style.overflow='hidden'},mm=de&&de.querySelector('.mm'),morf=mm&&!!document.startViewTransition;
  if(!morf){va();return}mm.style.viewTransitionName='pieza';const t=document.startViewTransition(()=>{mm.style.viewTransitionName='';va();$('#vm').firstElementChild.style.viewTransitionName='pieza'});t.finished.finally(()=>{mm.style.viewTransitionName='';const e=$('#vm').firstElementChild;if(e)e.style.viewTransitionName=''})};
 document.addEventListener('click',e=>{const cr=e.target.closest('[data-cr]');if(cr){saca(cr.dataset.cr);return}const c=e.target.closest('[data-p],[data-ver]');if(c)abre(c.dataset.p?P[+c.dataset.p]:P.find(p=>p.t===c.dataset.ver),c)});
 const otra=d=>{n=(n+d+lista.length)%lista.length;muestra()};$('#va').onclick=()=>otra(-1);$('#vn').onclick=()=>otra(1);$('#vx').onclick=()=>visor.close();
-visor.addEventListener('close',()=>{if(visor.open)return;document.body.style.overflow='';$('#vm').innerHTML=''});visor.addEventListener('keydown',e=>{if(e.key==='ArrowRight')otra(1);if(e.key==='ArrowLeft')otra(-1)});
+visor.addEventListener('close',()=>{if(visor.open)return;document.body.style.overflow='';if(taller){taller.fin();taller=null}$('#vm').innerHTML=''});visor.addEventListener('keydown',e=>{if(e.key==='ArrowRight')otra(1);if(e.key==='ArrowLeft')otra(-1)});
 $('#vr').onclick=()=>{const s=lista[n].r;visor.close();alReel(s)};
 
 /* ---------- Varado: se juega en la pagina; en celular abre a pantalla completa ---------- */

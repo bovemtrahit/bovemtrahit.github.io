@@ -26,14 +26,14 @@ new MutationObserver(libre).observe(document.body,{attributes:true,attributeFilt
 
 /* ---------- cinta de trabajos ---------- */
 const cinta=$('#cinta'),bandas=[];
-if(cinta){const foto=p=>p.i||(p.g?p.g[0]:p.v+'.jpg'),U=P.filter(p=>p.sub!=='cartas'&&!p.f&&p.s!=='personajes'),S=U.filter((p,i)=>i%2===0),T=U.filter((p,i)=>i%2);
+if(cinta){const foto=p=>p.i||(p.m?Mesa.portada(p):p.g?p.g[0]:p.v+'.jpg'),U=P.filter(p=>p.sub!=='cartas'&&!p.f&&p.s!=='personajes'),S=U.filter((p,i)=>i%2===0),T=U.filter((p,i)=>i%2);
  [S,T].forEach((L,k)=>{const d=cinta.children[k],h=L.map(p=>`<button tabindex="-1" data-p="${P.indexOf(p)}" style="--a:${p.v||p.sub==='escenarios'?1.6:p.s==='ilustracion'?.86:1.1}"><img loading="lazy" decoding="async" src="${foto(p)}" alt=""></button>`).join('');d.innerHTML=h+h;bandas.push({d,x:0,s:k?1:-1,w:0})})}
 
 /* ---------- indice: la pieza se asoma junto al puntero ---------- */
 $$('#secciones li').forEach((l,i)=>{l.style.setProperty('--i',i%4);l.classList.add('pe2')});
 let asoma=null;
 if(fino){asoma=document.createElement('div');asoma.id='asoma';asoma.setAttribute('aria-hidden','true');asoma.innerHTML='<img alt="" src="data:,"><img alt="" src="data:,">';document.body.append(asoma);
- const F=s=>P.filter(p=>p.s===s&&p.sub!=='tiktok').map(p=>p.i||(p.g?p.g[0]:p.v+'.jpg')).slice(0,9);let t=null,k=0,q=0;
+ const F=s=>P.filter(p=>p.s===s&&p.sub!=='tiktok').map(p=>p.i||(p.m?Mesa.portada(p):p.g?p.g[0]:p.v+'.jpg')).slice(0,9);let t=null,k=0,q=0;
  const pon=L=>{const im=asoma.children;q=1-q;im[q].src=L[k++%L.length];im[q].className='on';im[1-q].className=''};
  $$('#indice a').forEach(a=>{const L=F(a.dataset.s);a.addEventListener('pointerenter',()=>{k=0;pon(L);asoma.classList.add('on');clearInterval(t);t=setInterval(()=>pon(L),620)});a.addEventListener('pointerleave',()=>{asoma.classList.remove('on');clearInterval(t)})})}
 
@@ -45,14 +45,14 @@ $$('.pe2').forEach(e=>{const o=e.closest('.baraja')?e:e;entra.observe(o)});
 setTimeout(()=>$$('.baraja .pe2').forEach(e=>{if(!abajo(e))e.classList.remove('pe2')}),2500);
 
 /* ---------- inclinacion y dioramas ---------- */
-if(fino){$$('.g:not(.tira) .ca .mm').forEach(m=>m.classList.add('inc'));
+if(fino){$$('.g:not(.tira) .ca:not(.fic) .mm').forEach(m=>m.classList.add('inc'));
  document.addEventListener('pointermove',e=>{const m=e.target.closest&&e.target.closest('.mm.inc');if(!m)return;const r=m.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;m.classList.add('vivo');m.style.setProperty('--ry',(x-.5)*13+'deg');m.style.setProperty('--rx',(.5-y)*11+'deg');m.style.setProperty('--px',x*100+'%');m.style.setProperty('--py',y*100+'%');const d=m.querySelector('[data-dio]');if(d){d.style.setProperty('--dx',(x-.5)*22);d.style.setProperty('--dy',(y-.5)*16)}},{passive:true});
  document.addEventListener('pointerout',e=>{const m=e.target.closest&&e.target.closest('.mm.inc');if(!m||m.contains(e.relatedTarget))return;m.classList.remove('vivo');m.style.setProperty('--ry','0deg');m.style.setProperty('--rx','0deg');const d=m.querySelector('[data-dio]');if(d){d.style.setProperty('--dx',0);d.style.setProperty('--dy',0)}})}
 
 /* ---------- puntero con etiqueta ---------- */
 let cur=null;
 if(fino){cur=document.createElement('div');cur.id='cur';cur.setAttribute('aria-hidden','true');document.body.append(cur);
- document.addEventListener('pointerover',e=>{const t=e.target,c=t.closest&&t.closest('[data-p],[data-ver],#jugar,#giro');let s='';if(c&&!t.closest('dialog,#menu')){if(c.id==='jugar')s='Jugar';else if(c.id==='giro')s='Arrastra';else if(!c.classList.contains('btn')&&!c.classList.contains('ir')){const p=c.dataset.p?P[+c.dataset.p]:P.find(p=>p.t===c.dataset.ver);s=p.c?'Ver video':p.g?'Gira o abre':'Ver'}}if(s)cur.textContent=s;cur.classList.toggle('on',!!s)})}
+ document.addEventListener('pointerover',e=>{const t=e.target,c=t.closest&&t.closest('[data-p],[data-ver],#jugar,#giro');let s='';if(c&&!t.closest('dialog,#menu')){if(c.id==='jugar')s='Jugar';else if(c.id==='giro')s='Arrastra';else if(!c.classList.contains('btn')&&!c.classList.contains('ir')){const p=c.dataset.p?P[+c.dataset.p]:P.find(p=>p.t===c.dataset.ver);s=p.m?'':p.c?'Ver video':p.g?'Gira o abre':'Ver'}}if(s)cur.textContent=s;cur.classList.toggle('on',!!s)})}
 
 /* ---------- cielo de Varado ---------- */
 const cont=$('#videojuegos .cont'),cielo=document.createElement('div');cielo.className='cielo';cielo.innerHTML='<canvas aria-hidden="true"></canvas>';cont.prepend(cielo);

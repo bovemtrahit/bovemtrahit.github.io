@@ -60,7 +60,7 @@ h1 .n1 i,h1 .n2 i,h1 .n3 i{will-change:transform}
 .mm{overflow:clip}
 @supports (animation-timeline:view()){
 .g .mm{view-timeline:--vista block}
-.g:not(.bl):not(.tira) .m:not(.dio):not(.gx)>img,.g:not(.bl):not(.tira) .m>video{scale:1.12;animation:desliza linear both;animation-timeline:--vista}
+.g:not(.bl):not(.tira) .m:not(.dio):not(.gx):not(.mesa)>img,.g:not(.bl):not(.tira) .m:not(.mesa)>video{scale:1.12;animation:desliza linear both;animation-timeline:--vista}
 @keyframes desliza{from{translate:0 5%}to{translate:0 -5%}}
 .ca:hover .m video,.ca:hover .m img{scale:1.16}
 @media(min-width:860px){

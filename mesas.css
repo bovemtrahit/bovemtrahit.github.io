@@ -1,0 +1,58 @@
+/* ============================================================
+   MODELOS 3D: mesa de giro en tarjeta y en grande
+   ============================================================ */
+.mesa{position:relative;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;background:#393939}
+.mesa.gira{cursor:grabbing}
+.mesa>*{position:absolute;inset:0;width:100%;height:100%}
+.mesa video{opacity:0;pointer-events:none}
+.mesa canvas{opacity:0;pointer-events:none}.mesa.corre canvas{opacity:1}
+.mesa img{pointer-events:none}
+.ca:hover .m.mesa img{scale:1}
+.paso3{position:absolute;left:10px;bottom:10px;z-index:1;max-width:calc(100% - 20px);padding:.34em .7em;border-radius:7px;background:var(--oro);color:var(--tinta);font-weight:800;font-size:14px;line-height:1.2;pointer-events:none}
+.modos{display:flex;flex-wrap:wrap;gap:6px;padding-top:10px}
+.modos button{min-height:34px;padding:0 11px;border:2px solid currentColor;border-radius:8px;background:none;font:700 14px/1 Archivo,sans-serif;transition:background .2s,color .2s,border-color .2s}
+.modos button:hover{background:#0000001a}
+.modos [aria-pressed=true]{background:var(--rojo);border-color:var(--rojo);color:#fff}
+[style*="#43163a"] .modos button:hover{background:#ffffff26}
+[style*="#43163a"] .modos [aria-pressed=true],#visor .modos [aria-pressed=true]{background:var(--oro);border-color:var(--oro);color:var(--tinta)}
+.fic .nt{padding-top:9px}
+.fic .trae{display:none;padding-top:5px;font-weight:700;font-size:14px;line-height:1.3}
+.rot{display:grid;gap:4px 40px;margin-bottom:clamp(20px,2.6vw,36px)}
+.rot .sub{margin:0}.rot p{font-weight:600}
+.solo-dedo{display:none}
+@media(min-width:860px){
+.rot{grid-template-columns:minmax(0,1fr) minmax(0,400px);align-items:end}
+.g.m3{gap:34px 20px}
+.g.m3>.gr{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column}
+.g.m3>.gr .cb{flex:1;display:flex}.g.m3>.gr .mm{flex:1;aspect-ratio:auto;min-height:0}
+.g.m3>.gr .mm{display:grid;align-items:center;background:var(--fo,#393939)}.g.m3>.gr .m{aspect-ratio:1;width:100%;height:auto}
+.g.m3>.gr .nt{font-size:clamp(30px,3.4vw,46px);text-transform:uppercase;font-stretch:62%;line-height:1}
+.g.m3>.gr .modos button{min-height:42px;padding:0 16px;font-size:16px}
+.cinco5>.ca{display:flex;flex-direction:column}.cinco5 .modos{order:3}.cinco5 .modos button{padding:0 9px;font-size:13.5px}
+.g.q.m3.cinco5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.g.q.seis{grid-template-columns:repeat(6,minmax(0,1fr))}
+}
+@media(max-width:859px){
+.solo-dedo{display:inline}.solo-mouse{display:none}
+.g.m3>.gr{grid-column:1/-1}
+.g.m3>.ca:not(.gr) .modos,.g.m3>.ca:not(.gr) .paso3{display:none}.g.m3>.ca:not(.gr) .trae{display:block}
+.modos button{min-height:44px;padding:0 14px;font-size:15px}
+}
+@media(hover:none){.solo-dedo{display:inline}.solo-mouse{display:none}}
+/* animacion 3D con ocho piezas */
+@media(min-width:860px){.g.uno.ocho{grid-template-columns:repeat(6,minmax(0,1fr))}.g.uno.ocho .ca{grid-column:span 2}.g.uno.ocho .ca:first-child{grid-column:1/-1}.g.uno.ocho .ca:nth-child(2),.g.uno.ocho .ca:nth-child(3),.g.uno.ocho .ca:nth-child(7),.g.uno.ocho .ca:nth-child(8){grid-column:span 3}}
+@media(max-width:859px){.g.uno.ocho .ca:last-child{grid-column:1/-1}}
+
+/* en grande */
+#vm>.taller{display:grid;gap:14px 34px;justify-items:center;align-items:center;max-height:none;width:100%;border-radius:0;overflow:visible}
+.taller .mm{width:min(100%,56svh);aspect-ratio:1}
+.taller .lado3{display:grid;gap:16px;width:100%;max-width:560px;align-content:center}
+.taller .modos{padding:0;gap:8px;justify-content:center}.taller .modos button{min-height:46px;padding:0 17px;font-size:16px}
+.taller .modos button:hover{background:#ffffff26}.taller .modos [aria-pressed=true]:hover{background:var(--oro)}
+.tirap{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px;margin:0;padding:0;list-style:none}
+.tirap button{display:block;width:100%;aspect-ratio:1;padding:0;border:3px solid #0000;border-radius:10px;overflow:hidden;background:#0003}
+.tirap img{border-radius:6px}.tirap [aria-current=true]{border-color:var(--oro)}
+.taller .paso3{font-size:16px}
+.gira3{font-size:15px;text-align:center;max-width:none}
+@media(min-width:860px){#vm>.taller{grid-template-columns:minmax(0,1fr) minmax(0,1fr);justify-items:stretch}.taller .mm{justify-self:end;width:min(100%,64svh)}.taller .modos{justify-content:flex-start}.gira3{text-align:left}}
+@media(max-width:859px){.tirap{display:flex;overflow-x:auto;margin-inline:calc(-1*var(--lado));padding:0 var(--lado) 6px;scrollbar-width:none;width:100vw}.tirap::-webkit-scrollbar{display:none}.tirap li{flex:0 0 76px}.taller .lado3{max-width:none}}

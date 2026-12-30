@@ -7,7 +7,7 @@
 
    s    seccion: modelado | animacion3d | animacion2d | ilustracion | plasticas | videojuegos
         personajes | repentinas
-   sub  subseccion: props o escenarios (en modelado) | dibujo o motion (en animacion2d)
+   sub  subseccion: propios, fanart, props, m-varado o escenarios (en modelado) | dibujo o motion (en animacion2d)
         gaten o tiktok (en personajes) | cartas (en repentinas)
         va-personajes, va-locaciones o va-escenas (en videojuegos)
    t    titulo
@@ -15,6 +15,12 @@
    i    imagen, ruta completa:  'img/archivo.jpg'
    v    video en bucle, sin extension:  'clip/tyler'  (usa clip/tyler.mp4 y clip/tyler.jpg de portada)
    g    varias vistas para girar:  ['img/a.jpg','img/b.jpg']
+   m    vistas de un modelo 3D, cada una es ['Nombre', que muestra]:
+          un numero     lugar dentro del video de giro  a  (0 es el primero de arriba, 1 el que sigue)
+          'algo.mp4'    una animacion     'algo.jpg'  una imagen
+          [['foto.jpg','Paso']]  un proceso o varias vistas, pasan solas
+   a    video de giro, sin extension:  'm3/raton'  (cuadrado; si trae malla o clay, van apilados hacia abajo)
+   gr   1 para que salga en grande;  fo  color de fondo de esa tarjeta
    c    video completo con sonido y controles, se abre en el visor:  'video/mateo.mp4'
    dur  duracion que se ve en la tarjeta:  '5:51'
    e    credito corto, sale debajo de la descripcion
@@ -25,19 +31,49 @@
    ============================================================ */
 window.PIEZAS=[
 /* ---------- MODELADO 3D ---------- */
-{s:'modelado',t:'Bovem',d:'Personaje original: modelado, pelo y render',i:'img/bovem.jpg'},
-{s:'modelado',t:'Link',d:'Busto con textura pintada. Fan art. Se gira al arrastrarlo',g:['img/link0.jpg','img/link1.jpg','img/link2.jpg','img/link3.jpg','img/link4.jpg'],r:52},
-{s:'modelado',t:'Darth Maul',d:'Busto con textura pintada. Fan art. Se gira al arrastrarlo',g:['img/maul0.jpg','img/maul1.jpg','img/maul2.jpg','img/maul3.jpg','img/maul4.jpg']},
-{s:'modelado',t:'Bootlem en 3D',d:'Personaje original. Se gira al arrastrarlo',g:['img/boot0.jpg','img/boot1.jpg','img/boot2.jpg','img/boot3.jpg'],r:80.6},
-{s:'modelado',t:'Tyler',d:'Busto, modelado y render. Fan art',v:'clip/bustob',r:52},
-{s:'modelado',t:'Saturno',d:'Figura completa, modelado y render',i:'img/saturno.jpg'},
-{s:'modelado',t:'MJ',d:'Busto con textura pintada. Fan art',i:'img/mj.jpg'},
-{s:'modelado',t:'Cabeza muscular',d:'Render. El modelo es de terceros',v:'clip/bustoc',r:52},
-{s:'modelado',sub:'props',t:'Cuphead',d:'Modelado y render. Fan art',i:'img/taza.jpg'},
-{s:'modelado',sub:'props',t:'Chipote',d:'Modelado y render',i:'img/chipote.jpg'},
-{s:'modelado',sub:'props',t:'Espada demonio',d:'Modelado y render',i:'img/espada1.jpg'},
-{s:'modelado',sub:'props',t:'Espada dorada',d:'Modelado y render',i:'img/espada2.jpg'},
+{s:'modelado',sub:'propios',gr:1,fo:'#373737',t:'Ratón',d:'Personaje del corto Mi mente en el camino. Concept art, modelado y textura',a:'m3/raton',m:[['Render',0],['Malla',1]]},
+{s:'modelado',sub:'propios',t:'Rata vieja',d:'Personaje del corto Mi mente en el camino',a:'m3/rata',m:[['Render',0],['Malla',1]]},
+{s:'modelado',sub:'propios',t:'Cuervo',d:'Personaje del corto Mi mente en el camino',a:'m3/cuervo',m:[['Render',0],['Malla',1]]},
+{s:'modelado',sub:'propios',t:'Ratón búho',d:'Personaje original, con ojos pintados en las alas',a:'m3/buho',m:[['Render',0],['Malla',1]]},
+{s:'modelado',sub:'propios',t:'Bovem',d:'Personaje original: modelado, pelo y animación',a:'m3/bovem',m:[['Animación','m3/bovem_an.mp4'],['Malla',0],['Render','img/bovem.jpg']],r:52},
+{s:'modelado',sub:'propios',t:'Bootlem en 3D',d:'Personaje original. Se gira al arrastrarlo',g:['img/boot0.jpg','img/boot1.jpg','img/boot2.jpg','img/boot3.jpg'],r:80.6},
+{s:'modelado',sub:'propios',t:'Lata Ansiosa',d:'Títere del corto El Diablo está en los detalles, llevado a 3D',a:'m3/lata',m:[['Render',0],['Malla',1],['Clay',2]]},
+{s:'modelado',sub:'propios',gr:1,fo:'#3e3e3e',t:'Diablito',d:'Títere del corto El Diablo está en los detalles, llevado a 3D con todo y fieltro',a:'m3/diablito',m:[['Render',0],['Malla',1],['Clay',2]]},
+{s:'modelado',sub:'propios',t:'Saturno',d:'Jefe del videojuego Racoonaisance, a partir de la pintura de Goya',a:'m3/saturno',m:[['Animación','m3/saturno_an.mp4'],['Malla',0],['Vistas',[['m3/saturno_p01.jpg','Modelo completo'],['m3/saturno_p02.jpg','En su escenario']]]]},
+{s:'modelado',sub:'propios',t:'Autorretrato',d:'Caricatura mía, de la cabeza base al render',a:'m3/yo',m:[['Render',0],['Malla',1],['Proceso',[['m3/yo_p01.jpg','Cabeza base'],['m3/yo_p02.jpg','Gesto y prueba de color'],['m3/yo_p03.jpg','Ojos, lentes y piel'],['m3/yo_p04.jpg','Render final']]]]},
+{s:'modelado',sub:'propios',t:'Cráneo con vela',d:'Modelado y textura pintada',a:'m3/craneo',m:[['Render','m3/craneo_p01.jpg'],['Malla',0],['Vistas',[['m3/craneo_p02.jpg','Frente'],['m3/craneo_p03.jpg','Tres cuartos'],['m3/craneo_p04.jpg','Lado'],['m3/craneo_p05.jpg','Arriba']]]]},
+{s:'modelado',sub:'propios',t:'Mono mago',d:'Personaje con báculo de plátano y sombreado de cómic',a:'m3/mono',m:[['Giro',0]]},
+{s:'modelado',sub:'propios',t:'Caballero',d:'Personaje con armadura, capa y sombreado de cómic',a:'m3/caballero',m:[['Giro',0]]},
+{s:'modelado',sub:'propios',t:'Skelly',d:'Personaje esqueleto con sombreado de cómic',a:'m3/skelly',m:[['Giro',0]]},
+/* fan art */
+{s:'modelado',sub:'fanart',gr:1,fo:'#695c53',t:'Link',d:'Busto con textura pintada a mano, de la cabeza base al render',a:'m3/link',m:[['Render',0],['Malla',1],['UV','m3/link_uv.jpg'],['Proceso',[['m3/link_p01.jpg','Cabeza base'],['m3/link_p02.jpg','Orejas y color'],['m3/link_p03.jpg','Pintura de la piel'],['m3/link_p04.jpg','Líneas y sombras'],['m3/link_p05.jpg','Ojos'],['m3/link_p06.jpg','Boceto del cabello'],['m3/link_p07.jpg','Primer cabello'],['m3/link_p08.jpg','Mechones'],['m3/link_p09.jpg','Coleta'],['m3/link_p10.jpg','Aretes y contorno'],['m3/link_p11.jpg','Cabello con textura'],['m3/link_p12.jpg','Render final']]]],r:52},
+{s:'modelado',sub:'fanart',t:'Darth Maul',d:'Busto con textura pintada a mano',a:'m3/maul',m:[['Render',0],['Malla',1],['UV','m3/maul_uv.jpg'],['Proceso',[['m3/maul_p01.jpg','Escultura'],['m3/maul_p02.jpg','Textura pintada'],['m3/maul_p03.jpg','Contorno'],['m3/maul_p04.jpg','Ojos y render final']]]]},
+{s:'modelado',sub:'fanart',t:'Tyler',d:'Busto con pelo y sombreado de trama',a:'m3/tyler',m:[['Render',0],['Malla',1],['Proceso',[['m3/tyler_p01.jpg','Cabeza base'],['m3/tyler_p02.jpg','Bigote'],['m3/tyler_p03.jpg','Máscara y peinado'],['m3/tyler_p04.jpg','Pelo y luces'],['m3/tyler_p05.jpg','Prueba de color'],['m3/tyler_p06.jpg','Trama'],['m3/tyler_p07.jpg','Render final']]]],r:52},
+{s:'modelado',sub:'fanart',t:'Jinx',d:'Busto con textura pintada y cabello',a:'m3/jinx',m:[['Render',0],['Vistas',[['m3/jinx_p01.jpg','Frente'],['m3/jinx_p02.jpg','Rostro'],['m3/jinx_p03.jpg','Detalle'],['m3/jinx_p04.jpg','Espalda'],['m3/jinx_p05.jpg','Trenzas'],['m3/jinx_p06.jpg','Tres cuartos']]]]},
+{s:'modelado',sub:'fanart',t:'Tyler con gorra',d:'Busto con lentes, gorra y luz de dos colores',a:'m3/glass',m:[['Render',0],['Malla',1],['Final','m3/glass_f.jpg']]},
+{s:'modelado',sub:'fanart',t:'Superman',d:'Busto con sombreado de cómic y trama',a:'m3/superman',m:[['Render',0],['Malla',1],['Vistas',[['m3/superman_p01.jpg','Frente'],['m3/superman_p02.jpg','Tres cuartos']]]]},
+{s:'modelado',sub:'fanart',t:'Hellboy',d:'Cuerpo completo, con ciclo de caminado',a:'m3/hellboy',m:[['Animación','m3/hellboy_an.mp4'],['Malla',0],['Render','m3/hellboy_p01.jpg']]},
+{s:'modelado',sub:'fanart',t:'Stitch',d:'Modelado con pelo, sobre una playa real',a:'m3/stitch',m:[['Render',0],['Vistas',[['m3/stitch_p01.jpg','Frente'],['m3/stitch_p02.jpg','Tres cuartos'],['m3/stitch_p03.jpg','Espalda'],['m3/stitch_p04.jpg','Arriba'],['m3/stitch_p05.jpg','Detalle'],['m3/stitch_p06.jpg','Atrás']]]]},
+{s:'modelado',sub:'fanart',t:'MJ',d:'Busto con textura pintada y trama',i:'img/mj.jpg'},
+/* props */
+{s:'modelado',sub:'props',t:'Cuphead',d:'Fan art, con y sin humo',g:['img/taza.jpg','m3/tazah.jpg']},
+{s:'modelado',sub:'props',t:'Chipote',d:'Modelado y render',g:['img/chipote.jpg','m3/chipote2.jpg']},
+{s:'modelado',sub:'props',t:'Espada demonio',d:'Modelado y render',g:['img/espada1.jpg','m3/espada1b.jpg']},
+{s:'modelado',sub:'props',t:'Espada dorada',d:'Modelado y render',g:['img/espada2.jpg','m3/espada2b.jpg']},
 {s:'modelado',sub:'props',t:'Casita de nieve',d:'Modelado y render',i:'img/casita.jpg'},
+{s:'modelado',sub:'props',t:'Primeros estudios',d:'Manos y plátano a partir de cubos',g:['m3/manos.jpg','m3/banana.jpg']},
+/* personajes de Varado */
+{s:'modelado',sub:'m-varado',t:'Astronauta',d:'Protagonista',a:'m3/v_astronauta',m:[['Render',0],['Malla',1],['Clay',2],['Animación','clip/va_dia.mp4'],['Proceso',[['m3/v_astronauta_p01.jpg','Primer modelo'],['m3/v_astronauta_p02.jpg','Tres cuartos'],['m3/v_astronauta.jpg','Versión del juego']]]]},
+{s:'modelado',sub:'m-varado',t:'IO',d:'La inteligencia artificial de la nave',a:'m3/v_io',m:[['Render',0],['Malla',1],['Clay',2],['Proceso',[['m3/v_io_p01.jpg','Primer modelo'],['m3/v_io.jpg','Versión del juego']]]]},
+{s:'modelado',sub:'m-varado',t:'Chef pulpo',d:'Cocinero del restaurante',a:'m3/v_chef',m:[['Render',0],['Malla',1],['Clay',2]]},
+{s:'modelado',sub:'m-varado',t:'Banquero',d:'Atiende el banco',a:'m3/v_banquero',m:[['Render',0],['Malla',1],['Clay',2]]},
+{s:'modelado',sub:'m-varado',t:'Mercader',d:'Vende artículos',a:'m3/v_mercader',m:[['Render',0],['Malla',1],['Clay',2]]},
+{s:'modelado',sub:'m-varado',t:'Topo de los domos',d:'Vende escudos',a:'m3/v_domos',m:[['Render',0],['Malla',1],['Clay',2]]},
+{s:'modelado',sub:'m-varado',t:'Topo minero',d:'Vende herramientas',a:'m3/v_minero',m:[['Render',0],['Malla',1],['Clay',2]]},
+{s:'modelado',sub:'m-varado',t:'Mercader sospechoso',d:'Tratos dudosos en su carpa',a:'m3/v_mercader_sospechoso',m:[['Render',0],['Malla',1],['Clay',2]]},
+{s:'modelado',sub:'m-varado',t:'Rata pirata',d:'Asalta la nave de noche',a:'m3/v_pirata',m:[['Render',0],['Malla',1],['Clay',2],['Animación','clip/va_asalto.mp4']]},
+{s:'modelado',sub:'m-varado',t:'Astronauta del spa',d:'Recepción del spa',a:'m3/v_astronauta_spa',m:[['Render',0],['Malla',1],['Clay',2]]},
+/* escenarios */
 {s:'modelado',sub:'escenarios',t:'Lola Bunny',d:'Set virtual y animación 3D para DI + TV. Modelo de terceros',v:'clip/lola',r:41},
 {s:'modelado',sub:'escenarios',t:'Torneo de Naciones',d:'Set virtual y personaje 3D para DI + TV',v:'clip/torneo',r:46},
 {s:'modelado',sub:'escenarios',t:'Huevo Cartoon',d:'Modelado y animación de personajes: los tlacuaches bailarines, para DI + TV',i:'img/huevo.jpg'},
@@ -86,6 +122,7 @@ window.PIEZAS=[
 {s:'animacion3d',t:'Coyote y Correcaminos',d:'Animación y animatic. Modelos de terceros',v:'clip/coyote',r:48},
 {s:'animacion3d',t:'El Diablo está en los detalles',d:'Dirección, guion, animación, VFX y edición. Cortometraje de IBERO TV que mezcla 3D y acción real',cr:'diablo',c:'video/diablo.mp4',dur:'3:53',v:'clip/diablo',r:9},
 {s:'animacion3d',t:'Superman',d:'Animación y animatic. Modelo de terceros',v:'clip/superman'},
+{s:'animacion3d',t:'Cabeza muscular',d:'Render y animación. Modelo de terceros',v:'clip/bustoc',r:52},
 {s:'animacion3d',t:'Coyote y la espada',d:'Animación y animatic. Modelo de terceros',v:'clip/espada'},
 
 /* ---------- ANIMACION 2D ---------- */
