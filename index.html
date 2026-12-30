@@ -12,14 +12,15 @@
 <link rel="canonical" href="https://bovemtrahit.github.io/">
 <meta property="og:image" content="https://bovemtrahit.github.io/img/poster.jpg">
 <link rel="preload" href="font/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="sitio.css?v=9">
+<link rel="stylesheet" href="sitio.css?v=10">
+<link rel="stylesheet" href="efectos.css?v=1">
 <script>{const h=document.documentElement;let no=false;try{no=localStorage.anima==='0'}catch{}if(no)h.classList.add('quieto');if(no||matchMedia('(prefers-reduced-motion:reduce)').matches)h.classList.add('calma');h.classList.add('js')}</script>
 </head>
 <body>
 <div id="grano" aria-hidden="true"></div><canvas id="paso" aria-hidden="true"></canvas>
 
 <div id="barra"><a class="lg" href="#inicio" aria-label="Bovem Trahit, ir al inicio"><span class="k">Bovem</span><span class="x">Trahit</span></a><a class="btn" href="#reel">Reel</a><button id="abre" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button></div>
-<nav id="menu" aria-label="Secciones" inert>
+<nav id="menu" data-lenis-prevent aria-label="Secciones" inert>
 <div class="fotos" aria-hidden="true"><img alt=""><img alt=""><img alt=""><img alt=""></div>
 <div><ul class="gr"><li><a href="#modelado" data-s="modelado">Modelado 3D</a></li><li><a href="#personajes" data-s="personajes">Diseño de personajes</a></li><li><a href="#animacion3d" data-s="animacion3d">Animación 3D</a></li><li><a href="#animacion2d" data-s="animacion2d">Animación 2D</a></li><li><a href="#ilustracion" data-s="ilustracion">Ilustración 2D</a></li><li><a href="#plasticas" data-s="plasticas">Artes plásticas</a></li><li><a href="#videojuegos" data-s="videojuegos">Videojuegos</a></li><li><a href="#repentinas" data-s="repentinas">Repentinas</a></li></ul>
 <div class="ch"><a href="#inicio">Inicio</a><a href="#reel">Demo reel</a><a href="#otros">Otros proyectos</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></div></div>
@@ -40,20 +41,22 @@
 <p class="mas"><a class="yt" href="https://youtu.be/ItrDKMF36k8">Ver en YouTube</a><a class="yt" href="#entremedios">Ver el reel de Entremedios</a></p>
 </div></section>
 
+<div id="cinta" aria-hidden="true"><div></div><div></div></div>
+
 <section id="secciones"><div class="in"><h2 class="sub k">Portafolio</h2><ul id="indice"></ul></div></section>
 
 <section id="modelado" data-c="#f4ede4">
-<div class="cap c1"><div class="tex" data-m="1" data-a="#f4ede4" data-b="#17101a"></div><div class="in"><h2 class="et"><span><i>Modelado 3D</i></span></h2><p class="cu" data-n="modelado"></p></div></div>
+<div class="cap c1"><div class="tex" data-m="1" data-a="#f4ede4" data-b="#17101a"></div><div class="esc" aria-hidden="true"><img class="rc arr" src="img/rec_chipote.webp" alt="" decoding="async" data-v="1.9" data-g="-14" style="--h:27%;--d:37%;--t:7%;--hm:24%;--dm:4%;--tm:34%;"><img class="rc" src="img/rec_maul.webp" alt="" decoding="async" data-v="1.5" data-g="7" style="--h:30%;--d:40%;--b:3%;--hm:26%;--dm:58%;--bm:3%;"><img class="rc" src="img/rec_bovem.webp" alt="" decoding="async" data-v="0.8" data-g="0" style="--h:82%;--d:2%;--b:-5%;--hm:58%;--dm:-6%;--bm:-3%;"></div><div class="in"><h2 class="et"><span><i>Modelado 3D</i></span></h2><p class="cu" data-n="modelado"></p></div></div>
 <div class="cont" data-c="#f4ede4" style="--bg:#f4ede4;--ink:var(--tinta)"><div class="in"><div class="g q" data-l="modelado"></div>
 <div class="bloque"><h3 class="sub k">Props</h3><div class="g q cin" data-l="modelado/props"></div></div></div></div>
 <div class="cont" data-c="#120a10" style="--bg:#120a10;--ink:#f3e4e2"><div class="in"><h3 class="sub k">Escenarios virtuales para televisión</h3>
 <div class="dos" style="margin-bottom:clamp(32px,4vw,56px)"><p>De junio a octubre de 2026 hice prácticas en Concepto Post, en equipo con Yael Santander, encargado de 3D, para los programas de DI + TV. Modelé, texturicé y animé sets que los conductores usan al aire, y una semana me quedé a cargo del área.</p><ul class="num"><li><b>16</b>escenarios</li><li><b>7</b>personajes animados</li><li><b>420</b>horas de prácticas</li></ul></div>
 <div class="reel2" id="entremedios"><h4 class="sub k">Reel de Entremedios</h4><video src="entremedios.mp4?v=2" poster="img/entremedios.jpg?v=2" controls playsinline preload="none" aria-label="Reel de Entremedios: sets de cine, series y videojuegos, y gráficos de Deportes. 88 segundos, con música"></video><p>Hecho en equipo con Yael Santander, encargado de 3D en Concepto Post.</p></div>
-<div class="g uno" data-l="modelado/escenarios"></div><p style="font-size:14px;margin-top:28px">Personajes y marcas pertenecen a sus dueños.</p></div></div>
+<div class="pared"><div class="fija"><div class="ptit"><h4 class="sub k chi">Los sets</h4><span class="avance"><i></i></span></div><div class="g tira" data-l="modelado/escenarios"></div></div></div><p style="font-size:14px;margin-top:28px">Personajes y marcas pertenecen a sus dueños.</p></div></div>
 </section>
 
 <section id="personajes" data-c="#f5c400">
-<div class="cap c7"><div class="tex" data-m="0" data-a="#f5c400" data-b="#b3193a"></div><div class="in"><h2 class="et"><span><i>Diseño de</i></span><span><i>personajes</i></span></h2><p class="cu" data-n="personajes"></p></div></div>
+<div class="cap c7"><div class="tex" data-m="0" data-a="#f5c400" data-b="#b3193a"></div><div class="esc" aria-hidden="true"><img class="rc arr pc" src="img/rec_gaten2.webp" alt="" decoding="async" data-v="1.8" data-g="-10" style="--h:36%;--d:38%;--t:6%;--hm:36%;--dm:38%;--tm:6%;"><img class="rc" src="img/rec_tiktok.webp" alt="" decoding="async" data-v="1.3" data-g="5" style="--h:42%;--d:37%;--b:0%;--hm:38%;--dm:52%;--bm:1%;"><img class="rc" src="img/rec_gaten5.webp" alt="" decoding="async" data-v="0.8" data-g="0" style="--h:88%;--d:3%;--b:-7%;--hm:56%;--dm:2%;--bm:-3%;"></div><div class="in"><h2 class="et"><span><i>Diseño de</i></span><span><i>personajes</i></span></h2><p class="cu" data-n="personajes"></p></div></div>
 <div class="cont" data-c="#f5c400" style="--bg:#f5c400;--ink:var(--tinta)"><div class="in">
 <div class="dos"><button class="ca" data-ver="Gaten, giro completo"><span class="mm bl" style="aspect-ratio:1"><span class="m tr gx" id="gagiro"></span></span></button>
 <div class="txto"><h3 class="obra">Gaten</h3><p>Personaje caricaturizado a partir del actor Gaten Matarazzo. Empecé por siluetas de cabeza y cuerpo, busqué expresiones y proporciones, y cerré con poses y hoja de giro.</p><p>Arrástralo para girarlo.</p></div></div>
@@ -69,12 +72,12 @@
 </section>
 
 <section id="animacion3d" data-c="#b3193a">
-<div class="cap c2"><div class="tex" data-m="0" data-a="#b3193a" data-b="#43163a"></div><div class="in"><h2 class="et"><span><i>Animación 3D</i></span></h2><p class="cu" data-n="animacion3d"></p></div></div>
+<div class="cap c2"><div class="tex" data-m="0" data-a="#b3193a" data-b="#43163a"></div><div class="esc" aria-hidden="true"><img class="rc" src="img/viv_toro.webp" alt="" decoding="async" data-v="0.8" data-g="0" style="--h:88%;--d:1%;--b:-2%;--hm:60%;--dm:0%;--bm:-1%;"></div><div class="in"><h2 class="et"><span><i>Animación 3D</i></span></h2><p class="cu" data-n="animacion3d"></p></div></div>
 <div class="cont" data-c="#120a10" style="--bg:#120a10;--ink:#f3e4e2"><div class="in"><div class="g uno" data-l="animacion3d"></div></div></div>
 </section>
 
 <section id="animacion2d" data-c="#f7c9c3">
-<div class="cap c3"><div class="tex" data-m="0" data-a="#f7c9c3" data-b="#b3193a"></div><div class="in"><h2 class="et"><span><i>Animación 2D</i></span></h2><p class="cu" data-n="animacion2d"></p></div></div>
+<div class="cap c3"><div class="tex" data-m="0" data-a="#f7c9c3" data-b="#b3193a"></div><div class="esc" aria-hidden="true"><img class="rc" src="img/viv_raton.webp" alt="" decoding="async" data-v="0.9" data-g="0" style="--h:62%;--d:-3%;--b:3%;--hm:44%;--dm:-10%;--bm:4%;"></div><div class="in"><h2 class="et"><span><i>Animación 2D</i></span></h2><p class="cu" data-n="animacion2d"></p></div></div>
 <div class="cont" data-c="#f7c9c3" style="--bg:#f7c9c3;--ink:var(--tinta)"><div class="in">
 <div class="va2"><a href="#dibujo">Dibujo</a><a href="#motion">Motion graphics</a></div>
 <div class="bloque" id="dibujo"><h3 class="sub k">Dibujo</h3><div class="g" data-l="animacion2d/dibujo"></div></div>
@@ -83,12 +86,12 @@
 </section>
 
 <section id="ilustracion" data-c="#43163a">
-<div class="cap c4"><div class="tex" data-m="3" data-a="#43163a" data-b="#b3193a"></div><div class="in"><h2 class="et"><span><i>Ilustración 2D</i></span></h2><p class="cu" data-n="ilustracion"></p></div></div>
+<div class="cap c4"><div class="tex" data-m="3" data-a="#43163a" data-b="#b3193a"></div><div class="esc" aria-hidden="true"><img class="rc arr pc" src="img/rec_santaclaus.webp" alt="" decoding="async" data-v="1.7" data-g="-9" style="--h:36%;--d:39%;--t:5%;--hm:36%;--dm:39%;--tm:5%;"><img class="rc" src="img/rec_mama.webp" alt="" decoding="async" data-v="1.4" data-g="0" style="--h:42%;--d:41%;--b:-3%;--hm:34%;--dm:66%;--bm:-2%;"><img class="rc" src="img/rec_simio.webp" alt="" decoding="async" data-v="0.8" data-g="0" style="--h:84%;--d:2%;--b:-4%;--hm:56%;--dm:-4%;--bm:-2%;"></div><div class="in"><h2 class="et"><span><i>Ilustración 2D</i></span></h2><p class="cu" data-n="ilustracion"></p></div></div>
 <div class="cont" data-c="#43163a" style="--bg:#43163a;--ink:#fff"><div class="in"><div class="g q" data-l="ilustracion"></div></div></div>
 </section>
 
 <section id="plasticas" data-c="#7a1f2c">
-<div class="cap c5"><div class="tex" data-m="0" data-a="#7a1f2c" data-b="#c0293a"></div><div class="in"><h2 class="et"><span><i>Artes plásticas</i></span></h2><p class="cu" data-n="plasticas"></p></div></div>
+<div class="cap c5"><div class="tex" data-m="0" data-a="#7a1f2c" data-b="#c0293a"></div><div class="esc" aria-hidden="true"><img class="rc" src="img/giro3.webp" alt="" decoding="async" data-v="1.5" data-g="0" style="--h:46%;--d:40%;--b:0%;--hm:36%;--dm:56%;--bm:0%;"><img class="rc" src="img/bootlem.webp" alt="" decoding="async" data-v="0.8" data-g="0" style="--h:74%;--d:0%;--b:-3%;--hm:50%;--dm:-12%;--bm:-2%;"></div><div class="in"><h2 class="et"><span><i>Artes plásticas</i></span></h2><p class="cu" data-n="plasticas"></p></div></div>
 <div class="cont" data-c="#7a1f2c" style="--bg:#7a1f2c;--ink:var(--rosa)"><div class="in">
 <div class="dos"><button class="ca" data-ver="Bamorcito"><span class="mm" style="aspect-ratio:1"><span class="m tr"><img loading="lazy" src="img/b5.jpg" alt="Bamorcito, art toy terminado"></span></span></button>
 <div class="txto"><h3 class="obra">Bamorcito</h3><p>Entre hermanos hechos de odio, es un demonio que defiende lo único que lo hace diferente: el amor. Intervine la figura Barroquito con plastilina epóxica, aerosol y detalles en acrílico a mano para Design Week Puebla 2026.</p><button class="ir" data-t="76.6">Ver en el reel</button></div></div>
@@ -105,23 +108,21 @@
 </section>
 
 <section id="videojuegos" data-c="#120a10">
-<div class="cap c6"><div class="tex" data-m="0" data-a="#120a10" data-b="#f5c400"></div><div class="in"><h2 class="et"><span><i>Videojuegos</i></span></h2><p class="cu" data-n="videojuegos"></p></div></div>
+<div class="cap c6"><div class="tex" data-m="0" data-a="#120a10" data-b="#f5c400"></div><div class="esc" aria-hidden="true"><img class="rc arr fl" src="img/rec_roca2.webp" alt="" decoding="async" data-v="2.6" data-g="30" style="--h:9%;--d:56%;--t:14%;--hm:9%;--dm:56%;--tm:14%;"><img class="rc fl" src="img/rec_roca0.webp" alt="" decoding="async" data-v="2.2" data-g="-24" style="--h:15%;--d:44%;--b:9%;--hm:9%;--dm:74%;--bm:8%;"><img class="rc arr fl" src="img/rec_io.webp" alt="" decoding="async" data-v="1.7" data-g="9" style="--h:25%;--d:37%;--t:9%;--hm:17%;--dm:66%;--tm:44%;"><img class="rc" src="img/rec_astronauta.webp" alt="" decoding="async" data-v="0.8" data-g="0" style="--h:84%;--d:9%;--b:-6%;--hm:56%;--dm:4%;--bm:-3%;"><img class="rc arr fl" src="img/rec_roca1.webp" alt="" decoding="async" data-v="2.8" data-g="20" style="--h:22%;--d:-2%;--t:8%;--hm:14%;--dm:-6%;--tm:36%;"></div><div class="in"><h2 class="et"><span><i>Videojuegos</i></span></h2><p class="cu" data-n="videojuegos"></p></div></div>
 <div class="cont" data-c="#120a10" style="--bg:#120a10;--ink:#f3e4e2"><div class="in">
 <p class="intro">En mis videojuegos hago modelos, assets, ilustraciones y programación.</p>
-<div class="dos va"><h3 class="obra">Varado</h3><div class="txto"><p>Videojuego de aventura espacial en 3D para practicar el ahorro. Tu nave cayó en un planeta, la estrella explota en 15 días y cada fragmento que gastas o guardas decide si vuelves a casa.</p><p>Hice la programación, con Claude, y los assets 3D. Proyecto en equipo con Rodrigo Ramos y Víctor Cahuantzi.</p></div></div>
-<div id="varado"><div class="jg"><button id="jugar" aria-label="Jugar Varado"><img loading="lazy" src="varado/TemplateData/portada.jpg" alt="Portada de Varado: un astronauta frente a un planeta roto"><span class="btn">Jugar</span></button></div>
+<div class="dos va"><h3 class="obra">Varado</h3><div class="txto"><p>Videojuego de aventura espacial en 3D para practicar el ahorro. Tu nave cayó en un planeta, la estrella explota en 15 días y cada fragmento que gastas o guardas decide si vuelves a casa.</p><p>Hice la programación, con Claude, y los assets 3D. Proyecto en equipo con Rodrigo Ramos y Víctor Cahuantzi.</p><button class="crb" data-cr="varado"><i></i>Créditos</button></div></div>
+<div id="varado"><div class="jg"><button id="jugar" aria-label="Jugar Varado"><img class="cp" data-z="10" loading="lazy" src="varado/TemplateData/fondo.jpg" alt=""><span class="cp vt" data-z="-14">VARADO</span><img class="cp v1" data-z="46" loading="lazy" src="img/rec_roca1.webp" alt=""><img class="cp va" data-z="28" loading="lazy" src="img/rec_astronauta.webp" alt=""><img class="cp v2" data-z="64" loading="lazy" src="img/rec_roca0.webp" alt=""><span class="btn">Jugar</span></button></div>
 <div class="bajo"><p id="nota">Se juega aquí mismo, con teclado y mouse. Son 65 MB y se descargan al darle Jugar.</p><p id="ctl" hidden><button class="btn" id="completa">Pantalla completa</button><a class="btn b" id="aparte" href="varado/" target="_blank" rel="noopener">Abrir en otra pestaña</a><button class="btn b" id="salir">Cerrar juego</button></p></div></div>
-<h4 class="sub k chi">Personajes</h4><div class="g q pj" data-l="videojuegos/va-personajes"></div>
-<h4 class="sub k chi">Locaciones</h4><div class="g loc" data-l="videojuegos/va-locaciones"></div>
-<h4 class="sub k chi">Escenas</h4><div class="g" data-l="videojuegos/va-escenas"></div>
-<div class="creditos"><h4 class="k">Créditos de Varado</h4><dl><div><dt>Programación</dt><dd><b>Fernando del Río</b>, con Claude</dd></div><div><dt>Assets 3D: personajes y escenarios</dt><dd><b>Fernando del Río</b></dd></div><div><dt>Animación</dt><dd>Víctor Cahuantzi y <b>Fernando del Río</b></dd></div><div><dt>Diseño de juego</dt><dd><b>Fernando del Río</b> y Rodrigo Ramos</dd></div><div><dt>Dirección, arte y producción</dt><dd><b>Fernando del Río</b>, Rodrigo Ramos y Víctor Cahuantzi</dd></div><div><dt>Diseño de niveles</dt><dd>Víctor Cahuantzi y Rodrigo Ramos</dd></div><div><dt>Historia y guion</dt><dd>Rodrigo Ramos</dd></div><div><dt>Interfaz, efectos de sonido y marketing</dt><dd>Víctor Cahuantzi</dd></div><div><dt>Música</dt><dd>Ricardo Camarillo</dd></div><div><dt>Voces</dt><dd><b>Fernando del Río</b> (narrador), Valentina Porras, Daniel Medellín y Víctor Cahuantzi</dd></div></dl></div>
-<details class="terc"><summary>Modelos de la comunidad en Varado (30)</summary><p>Sketchfab, licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>, con escala, materiales y geometría adaptados al estilo del juego. Low poly dog y Cartoon low poly wooden crate son de BlenderKit. También hay piezas de <a href="https://kenney.nl">Kenney</a> (CC0).</p><ul><li><a href="https://sketchfab.com/3d-models/low-poly-kitchen-48cd3fab906a4665b5c8a7ba5ce6df9b">Low Poly Kitchen</a>, EdwiixGG</li><li><a href="https://sketchfab.com/3d-models/avali-cabinet-8f9ac4839c4f4ae28eb06224db69e936">Avali cabinet</a>, TeaX3</li><li><a href="https://sketchfab.com/3d-models/low-poly-control-console-40caf9969e8244d49803666eaef9fc0c">Low Poly Control Console</a>, Anaïs3Dcraft</li><li><a href="https://sketchfab.com/3d-models/ps1-style-low-poly-asteroids-994740be63754d76ad4988f05f9cd6f1">PS1 style low poly asteroids</a>, albert_buscio</li><li><a href="https://sketchfab.com/3d-models/super-low-poly-stage-speaker-b55c77bdb98646cb8b5ea80bc8d88681">Super low poly stage speaker</a>, photon (that one larry)</li><li><a href="https://sketchfab.com/3d-models/nightclub-a6f7bef664274cb498963177c48e7e96">Nightclub</a>, MozillaHubs</li><li><a href="https://sketchfab.com/3d-models/skvot-lesson-low-poly-futuristic-building-38440b9950304dfd99f92d5eb4f04d8c">SKVOT Lesson / Low-Poly Futuristic Building</a>, jsandorblendercourse</li><li><a href="https://sketchfab.com/3d-models/low-poly-bar-table-and-booths-set-c2509f5213f84197ae00ab058877e5fc">Low poly bar table and booths set</a>, anDDDres</li><li><a href="https://sketchfab.com/3d-models/beer-bar-e4d0a82b0d6e47e09697276f3e62a246">Beer_Bar</a>, Viktor_</li><li><a href="https://sketchfab.com/3d-models/low-poly-barstool-a86e0fdcb5ea4ddabbea879df4e3bbf6">Low-Poly Barstool</a>, TepidGames</li><li><a href="https://sketchfab.com/3d-models/forest-mine-simple-low-poly-pack-e2b9f0bd3ba945d798f1877270604994">Forest Mine || Simple low poly pack</a>, Ragamaffin</li><li><a href="https://sketchfab.com/3d-models/stylized-crystal-0a0c75dab0844e7fa5b299d4af858bec">Stylized Crystal</a>, LowlyPoly</li><li><a href="https://sketchfab.com/3d-models/burger-fast-food-galactic-delivery-621437291f7f40e6b565281b5439f577">Burger Fast Food - Galactic Delivery</a>, Vanessa Celine</li><li><a href="https://sketchfab.com/3d-models/copper-gold-and-diamond-ingots-74d6912c5027416bade098da177ae982">copper gold and diamond ingots</a>, UniqueUsername123</li><li><a href="https://sketchfab.com/3d-models/shield-generator-69bde44d6abe41f58240687a5f25a441">Shield Generator</a>, anthwolf</li><li><a href="https://sketchfab.com/3d-models/low-poly-canned-soups-e092a0d1109449ccbb7290d81a3dc210">Low Poly Canned Soups</a>, Wardster</li><li><a href="https://sketchfab.com/3d-models/canned-food-pack-opened-low-poly-game-asset-5a79aaab043b43d184e27c5d32372f1c">Canned Food Pack (+Opened) – Low Poly Game Asset</a>, My Name Is This</li><li><a href="https://sketchfab.com/3d-models/low-poly-chocolate-bar-d19ec5c3f9f2420a8f634ad018bd6b42">Low-poly chocolate bar</a>, biocherryblossommtf</li><li><a href="https://sketchfab.com/3d-models/energydrink-psx-c172f9ba8e5d4d788e568b821dc4f588">Energydrink - PSX</a>, ZwiebelGames</li><li><a href="https://sketchfab.com/3d-models/low-poly-cat-1e7143dfafd04ff4891efcb06949a0b4">Low Poly Cat</a>, volkanongun</li><li><a href="https://sketchfab.com/3d-models/ice-pickaxe-free-download-bfdf534561004ca8a35974d1772ca93f">Ice Pickaxe (FREE DOWNLOAD)</a>, NZFawkes</li><li><a href="https://sketchfab.com/3d-models/neoorbit-smart-bed-2d683cf2dc5d4414af4884aa420b9d87">NeoOrbit Smart Bed</a>, IGH7021.</li><li><a href="https://www.blenderkit.com/asset-gallery-detail/637b7ffb-582d-4369-b76b-a42549804d5d/">Low poly dog</a>, Fasolka 3D</li><li><a href="https://www.blenderkit.com/asset-gallery-detail/46f84490-a8c7-422b-a800-15bc669c7d2f/">Cartoon low poly wooden crate</a>, Aiden zhou</li><li><a href="https://sketchfab.com/3d-models/024f1279b2434e779706c85d4e39dbdb">Low Poly Solar Panel</a>, Jason_Phillips</li><li><a href="https://sketchfab.com/3d-models/a9bc924509014faa8e9ca13a122eb5eb">Spa chair Low poly</a>, sarmadsid</li><li><a href="https://sketchfab.com/3d-models/f6d34efece074a9984b541b57e00c029">sci_fi_bed</a>, AlexVitaen</li><li><a href="https://sketchfab.com/3d-models/aea4a86ed9ae4dc9acf657081cbca421">Lowpoly Avali Drawers</a>, BloodTea</li><li><a href="https://sketchfab.com/3d-models/73ddb36968284216b0fa435b649702bb">Medieval Stall</a>, andrea.chierchia</li><li><a href="https://sketchfab.com/3d-models/6d7db10979134cc0804eab084fc9225b">Low poly animated Robot</a>, Solzo</li></ul></details>
+<h4 class="sub k chi ad">Personajes<img class="fl" data-v="1.4" loading="lazy" src="img/rec_io.webp" alt=""></h4><div class="g q pj" data-l="videojuegos/va-personajes"></div>
+<h4 class="sub k chi ad">Locaciones<img class="fl" data-v="1.4" loading="lazy" src="img/rec_roca3.webp" alt=""></h4><div class="g loc" data-l="videojuegos/va-locaciones"></div>
+<h4 class="sub k chi ad">Escenas<img class="fl" data-v="1.4" loading="lazy" src="img/rec_naves.webp" alt=""></h4><div class="g" data-l="videojuegos/va-escenas"></div>
 <div class="bloque"><h3 class="sub k">Más juegos</h3><div class="g dosc" data-l="videojuegos"></div></div>
 </div></div>
 </section>
 
 <section id="repentinas" data-c="#b3193a">
-<div class="cap c8"><div class="tex" data-m="1" data-a="#b3193a" data-b="#43163a"></div><div class="in"><h2 class="et"><span><i>Repentinas</i></span></h2><p class="cu" data-n="repentinas"></p></div></div>
+<div class="cap c8"><div class="tex" data-m="1" data-a="#b3193a" data-b="#43163a"></div><div class="esc" aria-hidden="true"><img class="rc arr" src="img/rec_avion.webp" alt="" decoding="async" data-v="2.1" data-g="-8" style="--h:20%;--d:36%;--t:9%;--hm:13%;--dm:56%;--tm:36%;"><img class="rc" src="img/rec_mago.webp" alt="" decoding="async" data-v="1.4" data-g="4" style="--h:50%;--d:43%;--b:-4%;--hm:40%;--dm:72%;--bm:-2%;"><img class="rc" src="img/rec_dino.webp" alt="" decoding="async" data-v="0.8" data-g="0" style="--h:84%;--d:0%;--b:-3%;--hm:56%;--dm:-10%;--bm:-1%;"></div><div class="in"><h2 class="et"><span><i>Repentinas</i></span></h2><p class="cu" data-n="repentinas"></p></div></div>
 <div class="cont" data-c="#b3193a" style="--bg:#b3193a;--ink:#fff"><div class="in">
 <p class="intro">Proyectos hechos contra reloj, en 24 o 48 horas. Llevo cuatro ediciones de Global Game Jam como ilustrador y programador, con assets 2D y 3D en Blender y Unity.</p>
 <div class="g tres" data-l="repentinas"></div>
@@ -132,9 +133,8 @@
 
 <section id="otros" data-c="#f5c400"><div class="cont" style="--bg:#f5c400;--ink:var(--tinta)"><div class="in">
 <h2 class="sub k">Otros proyectos</h2>
-<div class="corto" id="diablo"><div class="dos va"><h3 class="obra">El Diablo está en los detalles</h3><div class="txto"><p>Cortometraje completo, de casi 4 minutos, sobre la ansiedad en la universidad. Mezcla acción real con títeres y 3D.</p><p>Lo escribí y dirigí, e hice la animación, los VFX y la composición sonora.</p></div></div>
+<div class="corto" id="diablo"><div class="dos va"><h3 class="obra">El Diablo está en los detalles</h3><div class="txto"><p>Cortometraje completo, de casi 4 minutos, sobre la ansiedad en la universidad. Mezcla acción real con títeres y 3D.</p><p>Lo escribí y dirigí, e hice la animación, los VFX y la composición sonora.</p><button class="crb" data-cr="diablo"><i></i>Créditos</button></div></div>
 <video src="video/diablo.mp4" poster="img/diablo.jpg" controls playsinline preload="none" aria-label="Cortometraje El Diablo está en los detalles, 3 minutos 53 segundos"></video>
-<div class="creditos seis"><h4 class="k">Créditos del corto</h4><dl><div><dt>Dirección y guion</dt><dd><b>Fernando del Río</b></dd></div><div><dt>Animación y VFX</dt><dd><b>Fernando del Río</b></dd></div><div><dt>Composición sonora</dt><dd><b>Fernando del Río</b></dd></div><div><dt>Edición</dt><dd><b>Fernando del Río</b> y Edgar David Pérez Rodríguez</dd></div><div><dt>Diablito</dt><dd><b>Fernando del Río</b> y Valeria Lorena Vargas Espinosa</dd></div><div><dt>Actuación principal</dt><dd>Valeria Lorena Vargas Espinosa</dd></div><div><dt>Lata Ansiosa</dt><dd>Edgar David Pérez Rodríguez y Valeria Lorena Vargas Espinosa</dd></div><div><dt>Cámara</dt><dd>Emiliano Hernández Flores y Víctor Hugo Cahuantzi González</dd></div><div><dt>Tramoya</dt><dd>Leonardo Gilberto Salvador Reyes y Luis Felipe Vega Cruz</dd></div><div><dt>Supervisión técnica</dt><dd>Edgar David Pérez Rodríguez y Byron Eduardo Lechuga Arriaga</dd></div><div><dt>Música</dt><dd>Ricardo Camarillo Ahuantzin</dd></div><div><dt>Producción</dt><dd>IBERO TV</dd></div></dl></div>
 </div>
 <ul class="lista">
 <li><h3 class="k">Mi mente en el camino</h3><p>Corto 100% en 3D, hecho entre dos. Dirección, animación, edición, personajes y escenarios.</p><button class="ir" data-ver="Mi mente en el camino">Ver el tráiler</button></li>
@@ -159,9 +159,13 @@
 <div class="fin"><span>Fernando del Río Camacho, Bovem Trahit</span><span>Puebla, México, 2026</span></div>
 </div></footer>
 
-<dialog id="visor" aria-labelledby="vt"><div class="vz"><div class="ar"><span id="vs"></span><button class="bt" id="va" aria-label="Pieza anterior">←</button><button class="bt" id="vn" aria-label="Pieza siguiente">→</button><button class="bt" id="vx" aria-label="Cerrar">×</button></div><div id="vm"></div><div class="pie"><h2 id="vt"></h2><div style="display:grid;gap:12px;justify-items:start"><p id="vd"></p><button class="btn" id="vr">Ver en el reel</button></div></div></div></dialog>
+<div id="paso-t" aria-hidden="true"><b class="k"></b></div>
+<dialog id="cajon" aria-labelledby="cjt" data-lenis-prevent><div class="frente"><button id="cjx" aria-label="Cerrar créditos"><i></i></button><p id="cjn"></p><h2 id="cjt" class="k"></h2></div><div class="dentro" id="cjl"></div></dialog>
+<dialog id="visor" data-lenis-prevent aria-labelledby="vt"><div class="vz"><div class="ar"><span id="vs"></span><button class="bt" id="va" aria-label="Pieza anterior">←</button><button class="bt" id="vn" aria-label="Pieza siguiente">→</button><button class="bt" id="vx" aria-label="Cerrar">×</button></div><div id="vm"></div><div class="pie"><h2 id="vt"></h2><div style="display:grid;gap:12px;justify-items:start"><p id="vd"></p><button class="btn" id="vr">Ver en el reel</button></div></div></div></dialog>
 
-<script src="piezas.js?v=6"></script>
-<script src="sitio.js?v=6"></script>
+<script src="piezas.js?v=7"></script>
+<script src="sitio.js?v=7"></script>
+<script src="lenis.min.js"></script>
+<script src="efectos.js?v=1"></script>
 </body>
 </html>
