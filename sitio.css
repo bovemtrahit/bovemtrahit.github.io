@@ -82,7 +82,7 @@ h1 .n1{font-stretch:125%;letter-spacing:-.05em;right:.05em}
 .pista{display:block;position:absolute;right:var(--lado);bottom:38px;width:min(20vw,220px);margin:0;color:#fff;font-size:15px;line-height:1.35;text-align:right}
 }
 #anima{display:none}
-.calma #anima{display:inline-flex}
+.calma #anima{display:block;border:0;background:none;color:inherit;font:inherit;font-size:14px;padding:12px 0;margin:0;text-align:left;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 
 /* reel */
 #reel{background:#17101a;padding:clamp(56px,7vw,104px) 0}
