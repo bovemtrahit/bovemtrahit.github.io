@@ -242,3 +242,14 @@ footer .cta{justify-content:center}
 #vm video.co{width:min(100%,121vh);height:auto;aspect-ratio:16/9;background:#000}
 @media(min-width:860px){#menu .gr a{font-size:min(5vw,7.8vh,84px)}}
 .cap.c7{padding-top:clamp(88px,8.5vw,112px)}.et span+span{margin-top:-1px}
+
+/* creditos */
+.eq{display:block;padding-top:8px;line-height:1.4}.eq b{color:var(--oro)}
+#videojuegos .intro{margin-bottom:clamp(36px,4.4vw,64px)}
+.creditos{margin-top:clamp(36px,4.5vw,60px);border-top:3px solid;padding-top:22px}
+.creditos h4{font-size:clamp(28px,3.2vw,42px);text-transform:uppercase;margin:0 0 18px}
+.creditos dl{gap:0 clamp(24px,5vw,72px)}
+.creditos dl div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:14px;padding:11px 0;border-bottom:1px solid #fff3;font-size:16px;line-height:1.35}
+.creditos dt{font-weight:500;opacity:.85}.creditos dd{font-weight:600}.creditos b{color:var(--oro);font-weight:800}
+@media(min-width:860px){.creditos dl{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto);grid-auto-flow:column}}
+.creditos+.bloque{margin-top:clamp(56px,7vw,100px)}

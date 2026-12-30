@@ -7,7 +7,8 @@ const bucle=(v,a)=>`<video muted loop playsinline preload="none" poster="${v}.jp
 
 /* ---------- piezas en su seccion ---------- */
 const medio=p=>p.v?bucle(p.v,esc(p.t)):p.g?p.g.map((g,i)=>`<img${i?'':' class="on"'} loading="lazy" src="${g}" alt="${i?'':esc(p.t)}" draggable="false">`).join(''):`<img loading="lazy" src="${p.i}" alt="${esc(p.t)}">`;
-const tarjeta=p=>`<button class="ca" data-p="${P.indexOf(p)}"><span class="mm"><span class="m tr${p.g?' gx':''}">${medio(p)}</span>${p.dur?`<span class="du">${p.dur}</span>`:''}</span><span class="nt">${esc(p.t)}</span><span class="ds">${esc(p.d)}</span></button>`;
+const eq=p=>p.e?`<span class="eq"><b>Con</b> ${esc(p.e)}</span>`:'';
+const tarjeta=p=>`<button class="ca" data-p="${P.indexOf(p)}"><span class="mm"><span class="m tr${p.g?' gx':''}">${medio(p)}</span>${p.dur?`<span class="du">${p.dur}</span>`:''}</span><span class="nt">${esc(p.t)}</span><span class="ds">${esc(p.d)}</span>${eq(p)}</button>`;
 $$('[data-l]').forEach(e=>{const [s,b,f]=e.dataset.l.split('/'),L=P.filter(p=>p.s===s&&p.sub===b&&p.f===f&&!p.propio);
  if(!L.length){e.remove();return}
  if(e.className==='g'&&L.length%3===2)e.classList.add('cinco');
@@ -107,7 +108,7 @@ $$('.gx').forEach(e=>gira(e,[...e.querySelectorAll('img')]));
 
 /* ---------- visor ---------- */
 const visor=$('#visor');let lista=[],n=0;
-const muestra=()=>{const p=lista[n];$('#vs').textContent=SEC[p.s].join(' ')+(p.sub?', '+({escenarios:'escenarios',props:'props',dibujo:'dibujo',motion:'motion graphics',gaten:'Gaten',tiktok:'TikTok',cartas:'¡Dibúja-me esta!'}[p.sub]||p.sub):'');$('#vt').textContent=p.t;$('#vd').textContent=p.d;$('#vr').hidden=p.r==null;
+const muestra=()=>{const p=lista[n];$('#vs').textContent=SEC[p.s].join(' ')+(p.sub?', '+({escenarios:'escenarios',props:'props',dibujo:'dibujo',motion:'motion graphics',gaten:'Gaten',tiktok:'TikTok',cartas:'¡Dibúja-me esta!'}[p.sub]||p.sub):'');$('#vt').textContent=p.t;$('#vd').innerHTML=esc(p.d)+eq(p);$('#vr').hidden=p.r==null;
  const m=$('#vm');m.innerHTML=p.c?`<video class="co" controls autoplay playsinline poster="${p.v}.jpg" src="${p.c}" aria-label="${esc(p.t)}"></video>`:p.v?`<video muted loop playsinline autoplay poster="${p.v}.jpg" src="${p.v}.mp4" aria-label="${esc(p.t)}"></video>`:p.g?`<div class="gx">${medio(p)}</div>`:`<img class="pe" src="${p.i}" alt="${esc(p.t)}">`;
  const e=m.firstElementChild;if(p.g)gira(e,[...e.children]);if(!quieto){e.classList.add('pre');requestAnimationFrame(()=>requestAnimationFrame(()=>{e.classList.add('ya');setTimeout(()=>e.classList.remove('pre','ya'),1050)}))}visor.scrollTop=0};
 const abre=p=>{lista=P.filter(q=>q.s===p.s&&q.sub===p.sub);n=lista.indexOf(p);muestra();visor.showModal();document.body.style.overflow='hidden'};
