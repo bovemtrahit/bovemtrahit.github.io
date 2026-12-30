@@ -136,3 +136,6 @@ const c=W/44;let limpio=true;const f=t=>{requestAnimationFrame(f);if(scrollY>inn
 const c=$('#copiar');c.onclick=async()=>{try{await navigator.clipboard.writeText('fernando.delrioc@outlook.com');c.textContent='Correo copiado'}catch{c.textContent='Cópialo de arriba'}setTimeout(()=>c.textContent='Copiar correo',2200)};
 tono();
 }
+
+/* un solo video con sonido a la vez */
+document.addEventListener('play',e=>{if(e.target.controls)document.querySelectorAll('video[controls]').forEach(o=>{if(o!==e.target)o.pause()})},true);
