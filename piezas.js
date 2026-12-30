@@ -9,6 +9,7 @@
         personajes | repentinas
    sub  subseccion: props o escenarios (en modelado) | dibujo o motion (en animacion2d)
         gaten o tiktok (en personajes) | cartas (en repentinas)
+        va-personajes, va-locaciones o va-escenas (en videojuegos)
    t    titulo
    d    descripcion o creditos
    i    imagen, ruta completa:  'img/archivo.jpg'
@@ -81,7 +82,7 @@ window.PIEZAS=[
 {s:'animacion3d',t:'Mi mente en el camino',d:'Tráiler del corto 100% en 3D. Codirección, concept art, diseño y modelado de personajes',e:'Víctor Cahuantzi (codirección). Música original: Ricardo Camarillo y Tenma',v:'clip/mente',c:'video/mente.mp4',dur:'0:32'},
 {s:'animacion3d',t:'Sí o no',d:'Ejercicio de actuación y animación de personaje',v:'clip/sino',c:'video/sino.mp4',dur:'0:14'},
 {s:'animacion3d',t:'Coyote y Correcaminos',d:'Animación y animatic. Modelos de terceros',v:'clip/coyote',r:48},
-{s:'animacion3d',t:'El Diablo está en los detalles',d:'Dirección, edición y VFX. Cortometraje de IBERO TV que mezcla 3D y acción real',v:'clip/diablo',r:9},
+{s:'animacion3d',t:'El Diablo está en los detalles',d:'Dirección, guion, animación, VFX y edición. Cortometraje de IBERO TV que mezcla 3D y acción real',e:'Valeria Vargas, Edgar David Pérez, Emiliano Hernández, Víctor Hugo Cahuantzi, Leonardo Salvador, Luis Felipe Vega, Byron Lechuga y Ricardo Camarillo (música)',c:'video/diablo.mp4',dur:'3:53',v:'clip/diablo',r:9},
 {s:'animacion3d',t:'Superman',d:'Animación y animatic. Modelo de terceros',v:'clip/superman'},
 {s:'animacion3d',t:'Coyote y la espada',d:'Animación y animatic. Modelo de terceros',v:'clip/espada'},
 
@@ -131,6 +132,34 @@ window.PIEZAS=[
 {s:'videojuegos',t:'Mateo',d:'Aventura isométrica en blanco y negro: el mundo solo se ve alrededor de Mateo, que camina con bastón. Gameplay completo',e:'Víctor Hugo Cahuantzi González y Diego Huerta Hernández',v:'clip/mateo',c:'video/mateo.mp4',dur:'5:51'},
 {s:'videojuegos',t:'Refugio de la Guerra',d:'Primera persona: tienes 10 minutos para juntar comida, agua y medicinas antes de que todo explote. Tráiler de Banana Cowboy',e:'Emiliano Hernández Flores',v:'clip/refugio',c:'video/refugio.mp4',dur:'1:11'},
 {s:'videojuegos',t:'Blue',d:'Recorrido interactivo de mi personaje luchador: carpeta de concepto, flipbook y caminado',v:'clip/blue',c:'video/blue.mp4',dur:'1:16'},
+
+/* Varado: personajes, locaciones y escenas */
+{s:'videojuegos',sub:'va-personajes',t:'Astronauta',d:'Protagonista',v:'clip/va_astronauta'},
+{s:'videojuegos',sub:'va-personajes',t:'IO',d:'La inteligencia artificial de la nave',v:'clip/va_io'},
+{s:'videojuegos',sub:'va-personajes',t:'Chef pulpo',d:'Cocinero del restaurante',v:'clip/va_chef'},
+{s:'videojuegos',sub:'va-personajes',t:'Banquero',d:'Atiende el banco',v:'clip/va_banquero'},
+{s:'videojuegos',sub:'va-personajes',t:'Mercader',d:'Vende artículos',v:'clip/va_mercader'},
+{s:'videojuegos',sub:'va-personajes',t:'Topo de los domos',d:'Vende escudos',v:'clip/va_domos'},
+{s:'videojuegos',sub:'va-personajes',t:'Topo minero',d:'Vende herramientas',v:'clip/va_minero'},
+{s:'videojuegos',sub:'va-personajes',t:'Mercader sospechoso',d:'Tratos dudosos en su carpa',v:'clip/va_mercader_sospechoso'},
+{s:'videojuegos',sub:'va-personajes',t:'Rata pirata',d:'Asalta la nave de noche',v:'clip/va_pirata'},
+{s:'videojuegos',sub:'va-personajes',t:'Astronauta del spa',d:'Recepción del spa',v:'clip/va_astronauta_spa'},
+{s:'videojuegos',sub:'va-locaciones',t:'Interior de la nave',d:'Escenario 3D de Varado',i:'img/va_interior_nave.jpg'},
+{s:'videojuegos',sub:'va-locaciones',t:'Restaurante',d:'Escenario 3D de Varado',i:'img/va_comida_interior.jpg'},
+{s:'videojuegos',sub:'va-locaciones',t:'Domos',d:'Escenario 3D de Varado',i:'img/va_domos_base.jpg'},
+{s:'videojuegos',sub:'va-locaciones',t:'Domos por dentro',d:'Escenario 3D de Varado',i:'img/va_domos_interior.jpg'},
+{s:'videojuegos',sub:'va-locaciones',t:'Taller de herramientas',d:'Escenario 3D de Varado',i:'img/va_herramientas_base.jpg'},
+{s:'videojuegos',sub:'va-locaciones',t:'Taller por dentro',d:'Escenario 3D de Varado',i:'img/va_herramientas_interior.jpg'},
+{s:'videojuegos',sub:'va-locaciones',t:'Banco',d:'Escenario 3D de Varado',i:'img/va_banco_base.jpg'},
+{s:'videojuegos',sub:'va-locaciones',t:'Banco por dentro',d:'Escenario 3D de Varado',i:'img/va_banco_interior.jpg'},
+{s:'videojuegos',sub:'va-locaciones',t:'Carpa sospechosa',d:'Escenario 3D de Varado',i:'img/va_sospechoso_base.jpg'},
+{s:'videojuegos',sub:'va-locaciones',t:'Carpa por dentro',d:'Escenario 3D de Varado',i:'img/va_sospechoso_interior.jpg'},
+{s:'videojuegos',sub:'va-locaciones',t:'Spa',d:'Escenario 3D de Varado',i:'img/va_spa_base.jpg'},
+{s:'videojuegos',sub:'va-locaciones',t:'Spa por dentro',d:'Escenario 3D de Varado',i:'img/va_spa_interior.jpg'},
+{s:'videojuegos',sub:'va-escenas',t:'Aterrizaje',d:'Cinemática de entrada',v:'clip/va_intro'},
+{s:'videojuegos',sub:'va-escenas',t:'Recorrido de día',d:'Caminata por el planeta',v:'clip/va_dia'},
+{s:'videojuegos',sub:'va-escenas',t:'Asalto nocturno',d:'La rata pirata llega a la nave',v:'clip/va_asalto'},
+{s:'videojuegos',sub:'va-escenas',t:'Astronauta, color y malla',d:'El mismo giro con sombreado y con geometría',v:'clip/va_malla'},
 
 /* ---------- REPENTINAS ---------- */
 {s:'repentinas',t:'24 Hours Animation Contest',d:'Corto animado en 24 horas con Los Batiburilloz',e:'Emiliano Hernández Flores, Gael García Duran, Mateo López Cuspiner y Víctor Hugo Cahuantzi González',v:'clip/jam24h',c:'video/jam24h.mp4',dur:'0:30'},

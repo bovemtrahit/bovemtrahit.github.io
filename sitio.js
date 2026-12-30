@@ -2,7 +2,7 @@
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],quieto=document.documentElement.classList.contains('quieto'),lim=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const P=window.PIEZAS,SEC={modelado:['Modelado','3D'],personajes:['Diseño de','personajes'],animacion3d:['Animación','3D'],animacion2d:['Animación','2D'],ilustracion:['Ilustración','2D'],plasticas:['Artes','plásticas'],videojuegos:['Videojuegos'],repentinas:['Repentinas']};
 const foto=p=>p.i||(p.g?p.g[0]:p.v+'.jpg'),esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const cuenta=(s,b)=>{const L=P.filter(p=>p.s===s&&(!b||p.sub===b)),n=s==='personajes'?new Set(L.map(p=>p.sub)).size:s==='repentinas'?L.filter(p=>!p.sub).length:L.length,[u,v]={personajes:['personaje','personajes'],videojuegos:['juego','juegos'],repentinas:['proyecto','proyectos']}[s]||['pieza','piezas'];return n+' '+(n===1?u:v)};
+const cuenta=(s,b)=>{const L=P.filter(p=>p.s===s&&(!b||p.sub===b)),n=s==='personajes'?new Set(L.map(p=>p.sub)).size:s==='repentinas'||s==='videojuegos'?L.filter(p=>!p.sub).length:L.length,[u,v]={personajes:['personaje','personajes'],videojuegos:['juego','juegos'],repentinas:['proyecto','proyectos']}[s]||['pieza','piezas'];return n+' '+(n===1?u:v)};
 const bucle=(v,a)=>`<video muted loop playsinline preload="none" poster="${v}.jpg" data-src="${v}.mp4" aria-label="${a}"></video>`;
 
 /* ---------- piezas en su seccion ---------- */
@@ -108,7 +108,7 @@ $$('.gx').forEach(e=>gira(e,[...e.querySelectorAll('img')]));
 
 /* ---------- visor ---------- */
 const visor=$('#visor');let lista=[],n=0;
-const muestra=()=>{const p=lista[n];$('#vs').textContent=SEC[p.s].join(' ')+(p.sub?', '+({escenarios:'escenarios',props:'props',dibujo:'dibujo',motion:'motion graphics',gaten:'Gaten',tiktok:'TikTok',cartas:'¡Dibúja-me esta!'}[p.sub]||p.sub):'');$('#vt').textContent=p.t;$('#vd').innerHTML=esc(p.d)+eq(p);$('#vr').hidden=p.r==null;
+const muestra=()=>{const p=lista[n];$('#vs').textContent=SEC[p.s].join(' ')+(p.sub?', '+({escenarios:'escenarios',props:'props',dibujo:'dibujo',motion:'motion graphics',gaten:'Gaten',tiktok:'TikTok',cartas:'¡Dibúja-me esta!','va-personajes':'personajes de Varado','va-locaciones':'locaciones de Varado','va-escenas':'escenas de Varado'}[p.sub]||p.sub):'');$('#vt').textContent=p.t;$('#vd').innerHTML=esc(p.d)+eq(p);$('#vr').hidden=p.r==null;
  const m=$('#vm');m.innerHTML=p.c?`<video class="co" controls autoplay playsinline poster="${p.v}.jpg" src="${p.c}" aria-label="${esc(p.t)}"></video>`:p.v?`<video muted loop playsinline autoplay poster="${p.v}.jpg" src="${p.v}.mp4" aria-label="${esc(p.t)}"></video>`:p.g?`<div class="gx">${medio(p)}</div>`:`<img class="pe" src="${p.i}" alt="${esc(p.t)}">`;
  const e=m.firstElementChild;if(p.g)gira(e,[...e.children]);if(!quieto){e.classList.add('pre');requestAnimationFrame(()=>requestAnimationFrame(()=>{e.classList.add('ya');setTimeout(()=>e.classList.remove('pre','ya'),1050)}))}visor.scrollTop=0};
 const abre=p=>{lista=P.filter(q=>q.s===p.s&&q.sub===p.sub);n=lista.indexOf(p);muestra();visor.showModal();document.body.style.overflow='hidden'};

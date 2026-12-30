@@ -252,3 +252,19 @@ footer .cta{justify-content:center}
 .creditos dt{font-weight:500;opacity:.85}.creditos dd{font-weight:600}.creditos b{color:var(--oro);font-weight:800}
 @media(min-width:860px){.creditos dl{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto);grid-auto-flow:column}}
 .creditos+.bloque{margin-top:clamp(56px,7vw,100px)}
+
+/* Varado: personajes, locaciones, modelos de terceros */
+.g.loc .mm{aspect-ratio:4/3}.g.pj .ds,.g.loc .ds{font-size:15px}
+.g.loc .ds{display:none}
+@media(min-width:860px){.g.q.pj{grid-template-columns:repeat(5,minmax(0,1fr))}.g.loc{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.terc{margin-top:22px;font-size:15px;line-height:1.5}
+.terc summary{cursor:pointer;font-weight:700;padding:12px 0;font-size:16px}
+.terc p{max-width:70ch}.terc ul{margin:14px 0 0;padding:0;list-style:none;columns:2 300px;column-gap:clamp(24px,5vw,72px)}.terc li{padding:5px 0;break-inside:avoid;overflow-wrap:anywhere}
+/* corto completo */
+.corto{margin-bottom:clamp(44px,5.5vw,84px)}
+.corto video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:14px;margin-top:clamp(28px,3.6vw,52px)}
+.corto .obra{font-size:clamp(46px,6.6vw,92px);color:var(--guinda)}
+#otros .creditos b{color:var(--guinda)}#otros .creditos dl div{border-color:#0003}
+@media(min-width:860px){.creditos.seis dl{grid-template-rows:repeat(6,auto)}}
+.terc+.bloque{margin-top:clamp(56px,7vw,100px)}.corto{margin-top:clamp(26px,3.4vw,48px)}
+.lista .ir{justify-self:start}@media(min-width:760px){.lista .ir{grid-column:2}}
