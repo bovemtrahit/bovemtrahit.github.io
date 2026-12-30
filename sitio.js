@@ -6,7 +6,7 @@ const cuenta=(s,b)=>{const L=P.filter(p=>p.s===s&&(!b||p.sub===b)),n=s==='person
 const bucle=(v,a)=>`<video muted loop playsinline preload="none" poster="${v}.jpg" data-src="${v}.mp4" aria-label="${a}"></video>`;
 
 /* ---------- piezas en su seccion ---------- */
-const medio=p=>p.v?bucle(p.v,esc(p.t)):p.g?p.g.map((g,i)=>`<img${i?'':' class="on"'} loading="lazy" src="${g}" alt="${i?'':esc(p.t)}" draggable="false">`).join(''):`<img loading="lazy" src="${p.i}" alt="${esc(p.t)}">`;
+const medio=p=>p.v?bucle(p.v,esc(p.t)):p.g?p.g.map((g,i)=>`<img${i?'':' class="on"'} loading="lazy" src="${g}" alt="${i?'':esc(p.t)}" draggable="false">`).join(''):`<img loading="lazy" src="${p.i}" alt="${esc(p.t)}"${p.pos?` style="object-position:${p.pos}"`:''}>`;
 const eq=p=>p.e?`<span class="eq"><b>Con</b> ${esc(p.e)}</span>`:'';
 const cajonero=p=>p.cr?`<button class="crb" data-cr="${p.cr}"><i></i>Créditos</button>`:'';
 const mazo=p=>p.sub==='cartas'||(p.s==='personajes'&&p.f!=='ancha');

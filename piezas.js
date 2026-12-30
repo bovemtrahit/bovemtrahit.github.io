@@ -27,6 +27,7 @@
    e    credito corto, sale debajo de la descripcion
    cr   credito largo: pone el boton Creditos y abre el cajon (los textos estan al final, en CREDITOS)
    h    recorte con transparencia y  col  color de fondo, para las tarjetas con profundidad
+   pos  que parte de la imagen se ve en la tarjeta:  '50% 17%'  (opcional)
    f    fila aparte dentro de la misma subseccion (opcional)
    r    segundo del demo reel donde sale (opcional)
    ============================================================ */
@@ -42,6 +43,7 @@ window.PIEZAS=[
 {s:'modelado',sub:'propios',gr:1,fo:'#3e3e3e',t:'Diablito',d:'Sale en El Diablo está en los detalles. Parece títere, pero es 3D',x:'El Diablito del corto El Diablo está en los detalles. Parece un títere de fieltro, pero es un modelo 3D dentro de una escena con actores.',a:'m3/diablito',m:[['Render',0],['Malla',1],['Clay',2]]},
 {s:'modelado',sub:'propios',t:'Saturno',d:'Jefe del videojuego Racoonaisance',x:'Jefe de Racoonaisance, sacado de la pintura de Goya. Lo modelé, lo texturicé, le hice el rig y todas sus animaciones, y pinté el fondo y los objetos de su nivel.',a:'m3/saturno',m:[['Animación','m3/saturno_an.mp4'],['Malla',0],['Vistas',[['m3/saturno_p01.jpg','Modelo completo'],['m3/saturno_p02.jpg','En su escenario']]]]},
 {s:'modelado',sub:'propios',t:'Autorretrato',d:'Mis rasgos, exagerados',x:'Una caricatura mía. Exageré mis rasgos y practiqué piel y ojos. En Proceso se ve cómo cambió desde la cabeza base.',a:'m3/yo',m:[['Render',0],['Malla',1],['Proceso',[['m3/yo_p01.jpg','Cabeza base'],['m3/yo_p02.jpg','Gesto y prueba de color'],['m3/yo_p03.jpg','Ojos, lentes y piel'],['m3/yo_p04.jpg','Render final']]]]},
+{s:'modelado',sub:'propios',gr:1,fo:'#b9b9b9',t:'JengToy',d:'El primer art toy que diseñé',x:'El primer art toy que diseñé, para la clase de Polímeros y compuestos en la IBERO Puebla. Sale del jenglot, una momia chiquita del folclor de Indonesia. La idea: un juguete de los 80 relleno de huesos y órganos. No se fabricó, se quedó en 3D.',m:[['Vistas',[['m3/jengtoy_v1.jpg','Frente'],['m3/jengtoy_v2.jpg','Perfil'],['m3/jengtoy_v3.jpg','Atrás'],['m3/jengtoy_v4.jpg','Otro perfil']]],['Pose',[['m3/jengtoy_q1.jpg','Frente'],['m3/jengtoy_q2.jpg','Perfil'],['m3/jengtoy_q3.jpg','Atrás'],['m3/jengtoy_q4.jpg','Otro perfil']]],['Bocetos',[['m3/jengtoy_b1.jpg','Ideas para poses'],['m3/jengtoy_b2.jpg','Hoja de giro']]]]},
 {s:'modelado',sub:'propios',t:'Cráneo con vela',d:'Asset para videojuego, con textura pintada a mano',x:'Lo esculpí en digital y le pinté la textura a mano. Lo hice como asset para un videojuego.',a:'m3/craneo',m:[['Render','m3/craneo_p01.jpg'],['Malla',0],['Vistas',[['m3/craneo_p02.jpg','Frente'],['m3/craneo_p03.jpg','Tres cuartos'],['m3/craneo_p04.jpg','Lado'],['m3/craneo_p05.jpg','Arriba']]]]},
 {s:'modelado',sub:'propios',t:'Mono mago',d:'Hecho por gusto, con rig',x:'Un mago con báculo de plátano. Lo hice por gusto: modelado, rig y un sombreado que lo hace ver de cómic.',a:'m3/mono',m:[['Giro',0]]},
 {s:'modelado',sub:'propios',t:'Caballero',d:'Hecho por gusto, con rig',x:'Un caballero con capa y armadura. Lo hice por gusto: modelado, rig y sombreado de cómic.',a:'m3/caballero',m:[['Giro',0]]},
@@ -134,8 +136,12 @@ window.PIEZAS=[
 
 /* ---------- ILUSTRACION 2D ---------- */
 {s:'ilustracion',t:'Simio Punk',d:'Personaje original. Clip Studio Paint',i:'img/simio.jpg',r:71.6},
+{s:'ilustracion',t:'Vaca Punk',d:'De la misma serie que Simio Punk',x:'Serie de animales punk con Simio Punk, Vaca Punk y Mapache Punk. Clip Studio Paint.',i:'img/vaca.jpg'},
+{s:'ilustracion',t:'Mapache Punk',d:'De la misma serie que Simio Punk',x:'Serie de animales punk con Simio Punk, Vaca Punk y Mapache Punk. Clip Studio Paint.',i:'img/mapache.jpg'},
 {s:'ilustracion',t:'Blue Demon',d:'Lucha libre. Clip Studio Paint',i:'img/demon.jpg',r:71.6},
+{s:'ilustracion',t:'Bovem Luchador',d:'La mascota de mi marca, en 2D',x:'Bovem, la mascota de mi marca, en ilustración. Clip Studio Paint.',i:'img/bovem_luchador.jpg'},
 {s:'ilustracion',t:'Santa Luchador',d:'Santa Claus en versión lucha libre',i:'img/santaclaus.jpg'},
+{s:'ilustracion',t:'Bamorcito en dibujo',d:'El personaje de mi art toy',x:'Bamorcito en ilustración. El art toy está en Artes plásticas. Clip Studio Paint.',i:'img/bamorcito2d.jpg'},
 {s:'ilustracion',t:'Me lleva el corto',d:'Cartel por encargo',i:'img/lleva.jpg'},
 {s:'ilustracion',t:'Deadpool y Wolverine luchadores',d:'Los dos en versión lucha libre',i:'img/dead.jpg'},
 {s:'ilustracion',t:'Mictlán',d:'El viaje de los muertos. Clip Studio Paint',i:'img/mictlan.jpg',r:71.6},
@@ -143,16 +149,20 @@ window.PIEZAS=[
 {s:'ilustracion',t:'Sunset Punk Genesis',d:'Portada alterna para el músico Tenma',i:'img/sunset.jpg'},
 {s:'ilustracion',t:'Simi',d:'Humor y cultura pop mexicana',i:'img/simi.jpg'},
 {s:'ilustracion',t:'Bojack',d:'Un personaje que me marcó',i:'img/bojack.jpg'},
+{s:'ilustracion',t:'Rango',d:'Un personaje que me marcó',x:'Un personaje que me marcó. Con él practiqué línea y color en Clip Studio Paint.',i:'img/rango.jpg'},
 {s:'ilustracion',t:'El Oso',d:'Retrato y expresión. MediBang Paint',i:'img/oso.jpg'},
 {s:'ilustracion',t:'Luchador Astronauta',d:'Lucha libre en el espacio. MediBang Paint',i:'img/astro.jpg'},
 {s:'ilustracion',t:'Retrato',d:'Prueba de color y línea',i:'img/retrato.jpg'},
+{s:'ilustracion',t:'Fishman',d:'Fan art de The Umbrella Academy',x:'Fan art de The Umbrella Academy. Clip Studio Paint.',i:'img/pez.jpg'},
 {s:'ilustracion',t:'Banana Cowboy',d:'Personaje original. Clip Studio Paint',i:'img/banana.jpg'},
 {s:'ilustracion',t:'El Santo y Blue Demon',d:'Lucha libre. MediBang Paint',i:'img/santo.jpg'},
 {s:'ilustracion',t:'Brócoli',d:'Personaje original. Clip Studio Paint',i:'img/brocoli.jpg'},
 {s:'ilustracion',t:'Link',d:'Un personaje que me marcó',i:'img/linki.jpg'},
+{s:'ilustracion',t:'Deadpool',d:'Práctica de línea y color',x:'Un personaje que me marcó. Con él practiqué línea y color en Clip Studio Paint.',i:'img/deadpool.jpg'},
 {s:'ilustracion',t:'Luigi',d:'Probando otro estilo',i:'img/luigi.jpg'},
 {s:'ilustracion',t:'Mamá Lucha',d:'Lo mexicano llevado a la fantasía',i:'img/mama.jpg'},
 {s:'ilustracion',t:'Autorretrato con lentes',d:'Mis rasgos, exagerados',i:'img/yo4.jpg'},
+{s:'ilustracion',t:'Retrato con corona',d:'Retrato con aureola dorada',x:'Retrato con corona y aureola dorada. Clip Studio Paint.',i:'img/retrato_corona.jpg',pos:'50% 17%'},
 {s:'ilustracion',t:'Michigan',d:'Práctica de luz y color',i:'img/michigan.jpg'},
 {s:'ilustracion',t:'Obi-Wan',d:'Práctica de retrato y luz',i:'img/obi.jpg'},
 {s:'ilustracion',t:'Jim',d:'Práctica de retrato y expresión',i:'img/jim.jpg'},
