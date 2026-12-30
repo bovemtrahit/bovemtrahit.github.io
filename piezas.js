@@ -6,12 +6,17 @@
       la pieza aparece sola en su seccion, en el contador y en el visor.
 
    s    seccion: modelado | animacion3d | animacion2d | ilustracion | plasticas | videojuegos
+        personajes | repentinas
    sub  subseccion: props o escenarios (en modelado) | dibujo o motion (en animacion2d)
+        gaten o tiktok (en personajes) | cartas (en repentinas)
    t    titulo
    d    descripcion o creditos
    i    imagen, ruta completa:  'img/archivo.jpg'
    v    video en bucle, sin extension:  'clip/tyler'  (usa clip/tyler.mp4 y clip/tyler.jpg de portada)
    g    varias vistas para girar:  ['img/a.jpg','img/b.jpg']
+   c    video completo con sonido y controles, se abre en el visor:  'video/mateo.mp4'
+   dur  duracion que se ve en la tarjeta:  '5:51'
+   f    fila aparte dentro de la misma subseccion (opcional)
    r    segundo del demo reel donde sale (opcional)
    ============================================================ */
 window.PIEZAS=[
@@ -28,6 +33,11 @@ window.PIEZAS=[
 {s:'modelado',sub:'props',t:'Chipote',d:'Modelado y render',i:'img/chipote.jpg'},
 {s:'modelado',sub:'props',t:'Espada demonio',d:'Modelado y render',i:'img/espada1.jpg'},
 {s:'modelado',sub:'props',t:'Espada dorada',d:'Modelado y render',i:'img/espada2.jpg'},
+{s:'modelado',sub:'props',t:'Casita de nieve',d:'Modelado y render',i:'img/casita.jpg'},
+{s:'modelado',sub:'escenarios',t:'Lola Bunny',d:'Set virtual y animación 3D para DI + TV. Modelo de terceros',v:'clip/lola',r:41},
+{s:'modelado',sub:'escenarios',t:'Torneo de Naciones',d:'Set virtual y personaje 3D para DI + TV',v:'clip/torneo',r:46},
+{s:'modelado',sub:'escenarios',t:'Huevo Cartoon',d:'Modelado y animación de personajes: los tlacuaches bailarines, para DI + TV',i:'img/huevo.jpg'},
+{s:'modelado',sub:'escenarios',t:'Kingdom Hearts',d:'Goofy y Baymax animados para un set de DI + TV',i:'img/goofy.jpg'},
 {s:'modelado',sub:'escenarios',t:'Summer Kamp',d:'Set y animación completos para DI + TV',i:'img/kamp.jpg'},
 {s:'modelado',sub:'escenarios',t:'Rugrats',d:'Set virtual y personajes animados para DI + TV',i:'img/rugrats.jpg'},
 {s:'modelado',sub:'escenarios',t:'Project Zomboid',d:'Set virtual y zombis animados para DI + TV',i:'img/zomboid.jpg'},
@@ -44,14 +54,35 @@ window.PIEZAS=[
 {s:'modelado',sub:'escenarios',t:'Coyote vs. Acme',d:'Set virtual para DI + TV. El personaje es un modelo de terceros',i:'img/coyote.jpg'},
 {s:'modelado',sub:'escenarios',t:'El ángel exterminador',d:'Set virtual y oveja animada para DI + TV',i:'img/oveja.jpg'},
 
+/* ---------- DISENO DE PERSONAJES ---------- (la pieza propia de cada uno sale en grande) */
+{s:'personajes',sub:'gaten',t:'Gaten, giro completo',d:'Hoja de giro animada, ocho vistas. Se gira al arrastrarlo',g:['img/gag0.jpg','img/gag1.jpg','img/gag2.jpg','img/gag3.jpg','img/gag4.jpg','img/gag5.jpg','img/gag6.jpg','img/gag7.jpg'],propio:1},
+{s:'personajes',sub:'gaten',f:'ancha',t:'Poses finales',d:'Cinco poses con su silueta',i:'img/ga_poses.jpg'},
+{s:'personajes',sub:'gaten',f:'ancha',t:'Hoja de giro',d:'Vistas alineadas por proporción',i:'img/ga_giro.jpg'},
+{s:'personajes',sub:'gaten',t:'Siluetas de cabeza',d:'Exploración de formas',i:'img/ga_cabezas.jpg'},
+{s:'personajes',sub:'gaten',t:'Siluetas de cuerpo',d:'Pruebas de complexión',i:'img/ga_siluetas.jpg'},
+{s:'personajes',sub:'gaten',t:'Bocetos',d:'Primeras versiones del personaje',i:'img/ga_bocetos.jpg'},
+{s:'personajes',sub:'gaten',t:'Expresiones',d:'Cara y actitud',i:'img/ga_expresiones.jpg'},
+{s:'personajes',sub:'gaten',t:'Formas básicas',d:'Construcción por cabezas',i:'img/ga_formas.jpg'},
+{s:'personajes',sub:'gaten',t:'Proporciones',d:'Grande, mediano y chico',i:'img/ga_proporciones.jpg'},
+{s:'personajes',sub:'gaten',t:'Línea y grises',d:'Pruebas de contorno y tono',i:'img/ga_valores.jpg'},
+{s:'personajes',sub:'gaten',t:'Poses en boceto',d:'Líneas de acción antes del limpio',i:'img/ga_poses1.jpg'},
+{s:'personajes',sub:'tiktok',t:'TikTok, versión final',d:'Criatura original en escala de grises',i:'img/tk_final.jpg',propio:1},
+{s:'personajes',sub:'tiktok',t:'Siluetas',d:'Mantis en distintas poses',i:'img/tk_siluetas.jpg'},
+{s:'personajes',sub:'tiktok',t:'Bocetos',d:'Variantes del cuerpo',i:'img/tk_bocetos.jpg'},
+{s:'personajes',sub:'tiktok',t:'Línea de acción',d:'Búsqueda de la pose',i:'img/tk_pose.jpg'},
+{s:'personajes',sub:'tiktok',t:'Estructura',d:'Armado mecánico',i:'img/tk_estructura.jpg'},
+{s:'personajes',sub:'tiktok',f:'estilo',t:'Al estilo Disney Infinity',d:'Ejercicio de estilo con el mismo personaje',i:'img/tk_infinity.jpg'},
+{s:'personajes',sub:'tiktok',f:'estilo',t:'Al estilo Gravity Falls',d:'Ejercicio de estilo con el mismo personaje',i:'img/tk_falls.jpg'},
+{s:'personajes',sub:'tiktok',f:'estilo',t:'Al estilo Hora de Aventura',d:'Ejercicio de estilo con el mismo personaje',i:'img/tk_aventura.jpg'},
+
 /* ---------- ANIMACION 3D ---------- (la primera sale en grande) */
 {s:'animacion3d',t:'Tyler',d:'Personaje, animación 3D y post. Los assets de la calle son descargados',v:'clip/tyler',r:37},
-{s:'animacion3d',t:'Lola Bunny',d:'Set virtual y animación 3D para DI + TV. Modelo de terceros',v:'clip/lola',r:41},
+{s:'animacion3d',t:'Mi mente en el camino',d:'Tráiler del corto 100% en 3D que dirigí con Víctor Cahuantzi. Concept art, diseño y modelado de personajes. Música original de Ricardo Camarillo y Tenma',v:'clip/mente',c:'video/mente.mp4',dur:'0:32'},
+{s:'animacion3d',t:'Sí o no',d:'Ejercicio de actuación y animación de personaje',v:'clip/sino',c:'video/sino.mp4',dur:'0:14'},
 {s:'animacion3d',t:'Coyote y Correcaminos',d:'Animación de personaje 3D. Modelos de terceros',v:'clip/coyote',r:48},
-{s:'animacion3d',t:'Torneo de Naciones',d:'Set virtual y personaje 3D para DI + TV',v:'clip/torneo',r:46},
 {s:'animacion3d',t:'El Diablo está en los detalles',d:'Dirección, edición y VFX. Cortometraje de IBERO TV que mezcla 3D y acción real',v:'clip/diablo',r:9},
-{s:'animacion3d',t:'Huevo Cartoon',d:'Modelado y animación de personajes: los tlacuaches bailarines, para DI + TV',i:'img/huevo.jpg'},
-{s:'animacion3d',t:'Kingdom Hearts',d:'Goofy y Baymax animados para un set de DI + TV',i:'img/goofy.jpg'},
+{s:'animacion3d',t:'Superman',d:'Animación de personaje. Fan art',v:'clip/superman'},
+{s:'animacion3d',t:'Coyote y la espada',d:'Animación de personaje. Fan art',v:'clip/espada'},
 
 /* ---------- ANIMACION 2D ---------- */
 {s:'animacion2d',sub:'dibujo',t:'Buffet',d:'Animación 2D de personaje',v:'clip/buffet',r:59},
@@ -95,4 +126,36 @@ window.PIEZAS=[
 
 /* ---------- VIDEOJUEGOS ---------- (Varado tiene su propio bloque) */
 {s:'videojuegos',t:'Varado',d:'Videojuego de aventura espacial en 3D para practicar el ahorro. Proyecto de UX/UI en equipo con Rodrigo Ramos y Víctor Cahuantzi',i:'img/v0.jpg',propio:1},
+{s:'videojuegos',t:'Racoonaisance',d:'Un mapache restaurador entra a los cuadros de un museo y pelea contra cada obra. En equipo con Ximena Hernández, Diego Huerta, Emiliano Hernández y Víctor Hugo Cahuantzi. Música de niveles de Erza (Ricardo Camarillo). Las partes del museo van sin sonido',v:'clip/racoon',c:'video/racoonaisance.mp4',dur:'4:52'},
+{s:'videojuegos',t:'Mateo',d:'Aventura isométrica en blanco y negro: el mundo solo se ve alrededor de Mateo, que camina con bastón. Gameplay completo',v:'clip/mateo',c:'video/mateo.mp4',dur:'5:51'},
+{s:'videojuegos',t:'Refugio de la Guerra',d:'Primera persona: tienes 10 minutos para juntar comida, agua y medicinas antes de que todo explote. Tráiler de Banana Cowboy',v:'clip/refugio',c:'video/refugio.mp4',dur:'1:11'},
+{s:'videojuegos',t:'Blue',d:'Recorrido interactivo de mi personaje luchador: carpeta de concepto, flipbook y caminado',v:'clip/blue',c:'video/blue.mp4',dur:'1:16'},
+
+/* ---------- REPENTINAS ---------- */
+{s:'repentinas',t:'24 Hours Animation Contest',d:'Corto animado en 24 horas con Los Batiburilloz: Emiliano Hernández Flores, Gael García Duran, Mateo López Cuspiner y Víctor Hugo Cahuantzi González',v:'clip/jam24h',c:'video/jam24h.mp4',dur:'0:30'},
+{s:'repentinas',t:'Global Game Jam 2026',d:'Plataformas 2D sobre un nadie sin nombre ni forma que cambia de cuerpo para avanzar. Con Los Batiburilloz',v:'clip/jam2026',c:'video/jam2026.mp4',dur:'0:53'},
+{s:'repentinas',t:'Global Game Jam 2024',d:'¡Dibúja-me esta!, juego de cartas para inventar historias, con A Gato Estudios',v:'clip/jam2024',c:'video/jam2024.mp4',dur:'0:27'},
+{s:'repentinas',sub:'cartas',t:'Vaquero',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_vaquero.jpg'},
+{s:'repentinas',sub:'cartas',t:'Mago',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_mago.jpg'},
+{s:'repentinas',sub:'cartas',t:'Metro',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_metro.jpg'},
+{s:'repentinas',sub:'cartas',t:'Estatua',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_estatua.jpg'},
+{s:'repentinas',sub:'cartas',t:'Inflable',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_infrable.jpg'},
+{s:'repentinas',sub:'cartas',t:'Casa del abuelo',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_casaabuelo.jpg'},
+{s:'repentinas',sub:'cartas',t:'Restaurante',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_restaurante.jpg'},
+{s:'repentinas',sub:'cartas',t:'Luchador',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_luchador.jpg'},
+{s:'repentinas',sub:'cartas',t:'Cuerno',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_cuerno.jpg'},
+{s:'repentinas',sub:'cartas',t:'Rusia',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_rusia.jpg'},
+{s:'repentinas',sub:'cartas',t:'Asia',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_asia.jpg'},
+{s:'repentinas',sub:'cartas',t:'Enano',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_enano.jpg'},
+{s:'repentinas',sub:'cartas',t:'Consultorio',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_consultorio.jpg'},
+{s:'repentinas',sub:'cartas',t:'Alien',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_alien.jpg'},
+{s:'repentinas',sub:'cartas',t:'Avión',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_avion.jpg'},
+{s:'repentinas',sub:'cartas',t:'Acapulco',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_acapulco.jpg'},
+{s:'repentinas',sub:'cartas',t:'Veracruz',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_veracruz.jpg'},
+{s:'repentinas',sub:'cartas',t:'Martillo',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_martillo.jpg'},
+{s:'repentinas',sub:'cartas',t:'Arma',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_arma.jpg'},
+{s:'repentinas',sub:'cartas',t:'Pastel',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_pastel.jpg'},
+{s:'repentinas',sub:'cartas',t:'Limpieza',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_limpieza.jpg'},
+{s:'repentinas',sub:'cartas',t:'Baño',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_bano.jpg'},
+{s:'repentinas',sub:'cartas',t:'Destapacaños',d:'Ilustración para ¡Dibúja-me esta!, Global Game Jam 2024',i:'img/jam_destapacano.jpg'},
 ];

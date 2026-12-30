@@ -47,7 +47,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 #menu .fotos{display:none}
 #menu .fotos img{border-radius:12px;aspect-ratio:1;transition:opacity .25s}
 #menu ul{list-style:none;margin:0;padding:0}
-#menu .gr a{display:block;width:fit-content;text-decoration:none;text-transform:uppercase;font-weight:850;font-size:clamp(40px,11.5vw,92px);line-height:1;font-stretch:62%;letter-spacing:-.012em;transition:font-stretch .35s var(--sal),color .2s;position:relative;white-space:nowrap}
+#menu .gr a{display:block;width:fit-content;text-decoration:none;text-transform:uppercase;font-weight:850;font-size:clamp(28px,9.8vw,84px);line-height:1;font-stretch:62%;letter-spacing:-.012em;transition:font-stretch .35s var(--sal),color .2s;position:relative;white-space:nowrap}
 #menu .gr a[aria-current=true]::after{content:"";position:absolute;left:-2%;right:-2%;top:52%;height:.16em;background:var(--oro);border-radius:9px;transform:rotate(-2deg)}
 #menu .ch{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:22px;font-weight:700}
 #menu .ch a{min-height:44px;display:inline-flex;align-items:center}
@@ -208,3 +208,36 @@ footer .cta{justify-content:center}
 #vt{text-transform:uppercase;font-size:clamp(38px,6.4vw,92px);line-height:.92;font-stretch:62%;letter-spacing:-.012em;color:var(--rosa)}
 @media(min-width:860px){.vz .pie{grid-template-columns:minmax(0,1fr) minmax(0,420px);align-items:end}}
 .quieto *,.quieto *::before,.quieto *::after{animation:none!important;transition:none!important}
+
+/* diseno de personajes: hojas blancas completas */
+.c7{--k:var(--tinta);--f:var(--oro)}.c8{--k:var(--oro);--f:var(--tinta)}
+.bl .m,.bl.mm .m{background:#fff}.bl .m img{object-fit:contain}
+.g.hojas .mm{aspect-ratio:3/4}
+.dos+.g,.dos+.lista{margin-top:clamp(34px,4.4vw,64px)}
+.sub.chi{font-size:clamp(34px,4.4vw,60px);margin-top:clamp(44px,5.4vw,80px)}
+@media(min-width:860px){.g.hojas:not(.tres){grid-template-columns:repeat(4,minmax(0,1fr))}.g.tres.hojas .mm{aspect-ratio:1}
+.g.cin{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:859px){.g.cin .ca:last-child,.g.tres.hojas .ca:last-child,.g.tres[data-l=repentinas] .ca:first-child{grid-column:1/-1}.g.anc,.g.dosc{grid-template-columns:minmax(0,1fr)}}
+
+/* duracion del video completo */
+.du{position:absolute;right:10px;bottom:10px;padding:.28em .6em;border-radius:7px;background:var(--oro);color:var(--tinta);font-weight:800;font-size:14px;line-height:1.2;font-variant-numeric:tabular-nums}
+.du::before{content:"";display:inline-block;border:solid transparent;border-width:.34em 0 .34em .56em;border-left-color:currentColor;margin-right:.45em}
+
+/* Varado jugable */
+#varado{margin-top:clamp(28px,3.6vw,52px)}
+.jg{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#2b2a55}
+.jg button{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;display:block}
+.jg button[hidden]{display:none}
+.jg img{width:100%;height:100%;object-fit:cover;transition:scale .6s var(--sal)}.jg button:hover img{scale:1.03}
+.jg .btn{position:absolute;left:6%;bottom:9%;font-size:clamp(17px,2.4vw,30px);padding:.55em 1.3em}
+.jg iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.bajo p{margin:14px 0 0;max-width:none}#ctl:not([hidden]){display:flex;flex-wrap:wrap;gap:10px}
+
+/* repentinas */
+.intro{font-size:clamp(20px,2.1vw,28px);font-weight:600;line-height:1.35;max-width:34em;margin:0 0 clamp(32px,4vw,56px)}
+.g.cartas{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px;grid-auto-flow:dense}
+.g.cartas .mm{aspect-ratio:3/4}.g.cartas .ds{display:none}.g.cartas .nt{font-size:15px;padding-top:7px}
+.g.cartas .ca:nth-child(3){grid-column:span 2}.g.cartas .ca:nth-child(3){position:relative;align-self:stretch}.g.cartas .ca:nth-child(3) .mm{position:absolute;inset:0 0 25px;aspect-ratio:auto}.g.cartas .ca:nth-child(3) .nt{position:absolute;left:0;bottom:0}
+@media(min-width:860px){.g.cartas{grid-template-columns:repeat(6,minmax(0,1fr));gap:24px 16px}}
+#vm video.co{width:min(100%,121vh);height:auto;aspect-ratio:16/9;background:#000}
+@media(min-width:860px){#menu .gr a{font-size:min(5vw,7.8vh,84px)}}

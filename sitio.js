@@ -1,17 +1,18 @@
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],quieto=document.documentElement.classList.contains('quieto'),lim=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
-const P=window.PIEZAS,SEC={modelado:['Modelado','3D'],animacion3d:['Animación','3D'],animacion2d:['Animación','2D'],ilustracion:['Ilustración','2D'],plasticas:['Artes','plásticas'],videojuegos:['Videojuegos']};
+const P=window.PIEZAS,SEC={modelado:['Modelado','3D'],personajes:['Diseño de','personajes'],animacion3d:['Animación','3D'],animacion2d:['Animación','2D'],ilustracion:['Ilustración','2D'],plasticas:['Artes','plásticas'],videojuegos:['Videojuegos'],repentinas:['Repentinas']};
 const foto=p=>p.i||(p.g?p.g[0]:p.v+'.jpg'),esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const cuenta=(s,b)=>{const n=P.filter(p=>p.s===s&&(!b||p.sub===b)).length;return n+(s==='videojuegos'?n===1?' juego':' juegos':n===1?' pieza':' piezas')};
+const cuenta=(s,b)=>{const L=P.filter(p=>p.s===s&&(!b||p.sub===b)),n=s==='personajes'?new Set(L.map(p=>p.sub)).size:s==='repentinas'?L.filter(p=>!p.sub).length:L.length,[u,v]={personajes:['personaje','personajes'],videojuegos:['juego','juegos'],repentinas:['proyecto','proyectos']}[s]||['pieza','piezas'];return n+' '+(n===1?u:v)};
 const bucle=(v,a)=>`<video muted loop playsinline preload="none" poster="${v}.jpg" data-src="${v}.mp4" aria-label="${a}"></video>`;
 
 /* ---------- piezas en su seccion ---------- */
 const medio=p=>p.v?bucle(p.v,esc(p.t)):p.g?p.g.map((g,i)=>`<img${i?'':' class="on"'} loading="lazy" src="${g}" alt="${i?'':esc(p.t)}" draggable="false">`).join(''):`<img loading="lazy" src="${p.i}" alt="${esc(p.t)}">`;
-const tarjeta=p=>`<button class="ca" data-p="${P.indexOf(p)}"><span class="mm"><span class="m tr${p.g?' gx':''}">${medio(p)}</span></span><span class="nt">${esc(p.t)}</span><span class="ds">${esc(p.d)}</span></button>`;
-$$('[data-l]').forEach(e=>{const [s,b]=e.dataset.l.split('/'),L=P.filter(p=>p.s===s&&(b?p.sub===b:!(s==='modelado'&&p.sub))&&!p.propio);
+const tarjeta=p=>`<button class="ca" data-p="${P.indexOf(p)}"><span class="mm"><span class="m tr${p.g?' gx':''}">${medio(p)}</span>${p.dur?`<span class="du">${p.dur}</span>`:''}</span><span class="nt">${esc(p.t)}</span><span class="ds">${esc(p.d)}</span></button>`;
+$$('[data-l]').forEach(e=>{const [s,b,f]=e.dataset.l.split('/'),L=P.filter(p=>p.s===s&&p.sub===b&&p.f===f&&!p.propio);
  if(!L.length){e.remove();return}
  if(e.className==='g'&&L.length%3===2)e.classList.add('cinco');
  e.innerHTML=L.map(tarjeta).join('')});
+$('#gagiro').innerHTML=medio(P.find(p=>p.t==='Gaten, giro completo'));
 $$('[data-n]').forEach(e=>{const [s,b]=e.dataset.n.split('/');e.textContent=cuenta(s,b)});
 $('#indice').innerHTML=Object.entries(SEC).map(([s,n])=>`<li><a href="#${s}" data-s="${s}"><span class="nm">${n.join(' ')}</span><span class="ct">${cuenta(s)}</span><span class="mini"><img loading="lazy" src="${foto(P.find(p=>p.s===s))}" alt=""></span></a></li>`).join('');
 
@@ -86,7 +87,7 @@ const cierra=()=>{menu.classList.remove('on');menu.inert=true;$('#abre').setAttr
 $('#abre').onclick=()=>{if(menu.classList.contains('on')){cierra();return}menu.classList.add('on');menu.inert=false;$('#abre').setAttribute('aria-expanded','true');$('#abre').setAttribute('aria-label','Cerrar menú');document.body.style.overflow='hidden';
  let act='modelado';for(const s of Object.keys(SEC))if($('#'+s).getBoundingClientRect().top<innerHeight*.5)act=s;$$('#menu .gr a').forEach(a=>a.setAttribute('aria-current',a.dataset.s===act&&$('#modelado').getBoundingClientRect().top<innerHeight*.5));fotos(act);tono();$('#menu .gr a').focus({preventScroll:true})};
 addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('on')){cierra();$('#abre').focus()}});
-const fotos=s=>{const L=P.filter(p=>p.s===s).map(foto),X=s==='plasticas'?['img/b5.jpg','img/b4.jpg','img/bootlem.webp','img/b3.jpg']:s==='videojuegos'?['img/v0.jpg','img/v2.jpg','img/v1.jpg','img/v3.jpg']:L;$$('#menu .fotos img').forEach((e,i)=>{e.src=X[i%X.length]})};
+const fotos=s=>{const L=P.filter(p=>p.s===s).map(foto),X=s==='plasticas'?['img/b5.jpg','img/b4.jpg','img/bootlem.webp','img/b3.jpg']:s==='videojuegos'?['img/v0.jpg','clip/racoon.jpg','clip/mateo.jpg','clip/blue.jpg']:s==='personajes'?['img/ga_poses.jpg','img/tk_aventura.jpg','img/gag0.jpg','img/tk_final.jpg']:s==='repentinas'?['clip/jam24h.jpg','img/jam_vaquero.jpg','img/jam_infrable.jpg','img/jam_mago.jpg']:L;$$('#menu .fotos img').forEach((e,i)=>{e.src=X[i%X.length]})};
 $$('#menu .gr a').forEach(a=>{a.addEventListener('pointerenter',()=>fotos(a.dataset.s));a.addEventListener('focus',()=>fotos(a.dataset.s))});
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();const h=a.getAttribute('href');trama(()=>{if(menu.classList.contains('on'))cierra();if(location.hash!==h)try{history.pushState(null,'',h)}catch{}llega(h)})});
 addEventListener('popstate',()=>llega(location.hash&&$(location.hash)?location.hash:'#inicio'));
@@ -106,14 +107,22 @@ $$('.gx').forEach(e=>gira(e,[...e.querySelectorAll('img')]));
 
 /* ---------- visor ---------- */
 const visor=$('#visor');let lista=[],n=0;
-const muestra=()=>{const p=lista[n];$('#vs').textContent=SEC[p.s].join(' ')+(p.sub?', '+({escenarios:'escenarios',props:'props',dibujo:'dibujo',motion:'motion graphics'}[p.sub]||p.sub):'');$('#vt').textContent=p.t;$('#vd').textContent=p.d;$('#vr').hidden=p.r==null;
- const m=$('#vm');m.innerHTML=p.v?`<video muted loop playsinline autoplay poster="${p.v}.jpg" src="${p.v}.mp4" aria-label="${esc(p.t)}"></video>`:p.g?`<div class="gx">${medio(p)}</div>`:`<img class="pe" src="${p.i}" alt="${esc(p.t)}">`;
+const muestra=()=>{const p=lista[n];$('#vs').textContent=SEC[p.s].join(' ')+(p.sub?', '+({escenarios:'escenarios',props:'props',dibujo:'dibujo',motion:'motion graphics',gaten:'Gaten',tiktok:'TikTok',cartas:'¡Dibúja-me esta!'}[p.sub]||p.sub):'');$('#vt').textContent=p.t;$('#vd').textContent=p.d;$('#vr').hidden=p.r==null;
+ const m=$('#vm');m.innerHTML=p.c?`<video class="co" controls autoplay playsinline poster="${p.v}.jpg" src="${p.c}" aria-label="${esc(p.t)}"></video>`:p.v?`<video muted loop playsinline autoplay poster="${p.v}.jpg" src="${p.v}.mp4" aria-label="${esc(p.t)}"></video>`:p.g?`<div class="gx">${medio(p)}</div>`:`<img class="pe" src="${p.i}" alt="${esc(p.t)}">`;
  const e=m.firstElementChild;if(p.g)gira(e,[...e.children]);if(!quieto){e.classList.add('pre');requestAnimationFrame(()=>requestAnimationFrame(()=>{e.classList.add('ya');setTimeout(()=>e.classList.remove('pre','ya'),1050)}))}visor.scrollTop=0};
 const abre=p=>{lista=P.filter(q=>q.s===p.s&&q.sub===p.sub);n=lista.indexOf(p);muestra();visor.showModal();document.body.style.overflow='hidden'};
 document.addEventListener('click',e=>{const c=e.target.closest('[data-p],[data-ver]');if(c)abre(c.dataset.p?P[+c.dataset.p]:P.find(p=>p.t===c.dataset.ver))});
 const otra=d=>{n=(n+d+lista.length)%lista.length;muestra()};$('#va').onclick=()=>otra(-1);$('#vn').onclick=()=>otra(1);$('#vx').onclick=()=>visor.close();
-visor.addEventListener('close',()=>{document.body.style.overflow='';$('#vm').innerHTML=''});visor.addEventListener('keydown',e=>{if(e.key==='ArrowRight')otra(1);if(e.key==='ArrowLeft')otra(-1)});
+visor.addEventListener('close',()=>{if(visor.open)return;document.body.style.overflow='';$('#vm').innerHTML=''});visor.addEventListener('keydown',e=>{if(e.key==='ArrowRight')otra(1);if(e.key==='ArrowLeft')otra(-1)});
 $('#vr').onclick=()=>{const s=lista[n].r;visor.close();alReel(s)};
+
+/* ---------- Varado: se juega en la pagina; en celular abre a pantalla completa ---------- */
+{const caja=$('#varado .jg'),por=$('#jugar'),nota=$('#nota'),ctl=$('#ctl'),U='varado/index.html',ua=navigator.userAgent||'',movil=/Android|iPhone|iPad|iPod|Mobile|Silk/i.test(ua)||(/Macintosh/i.test(ua)&&navigator.maxTouchPoints>1);let f=null;
+if(movil)nota.textContent='Se abre a pantalla completa, con el celular en horizontal. Son 65 MB: mejor con wifi.';
+$('#aparte').href=U;
+por.onclick=()=>{if(movil){location.href=U;return}$$('video').forEach(v=>v.controls&&v.pause());f=document.createElement('iframe');f.src=U;f.title='Varado';f.allow='fullscreen; autoplay; gamepad';f.allowFullscreen=true;f.onload=()=>f.focus();por.hidden=true;caja.append(f);nota.hidden=true;ctl.hidden=false};
+$('#completa').onclick=()=>{const q=f.requestFullscreen||f.webkitRequestFullscreen;q?q.call(f):open(U,'_blank');f.focus()};
+$('#salir').onclick=()=>{f.remove();f=null;por.hidden=false;ctl.hidden=true;nota.hidden=false;por.focus()}}
 
 /* ---------- Bamorcito: gira al arrastrar y revela su boceto ---------- */
 {const g=$('#giro'),im=[...g.querySelectorAll('img')],N=im.length,cv=$('#boceto'),x=cv.getContext('2d'),W=cv.width,H=cv.height,dib=new Image();dib.src='img/dibujo.webp';
