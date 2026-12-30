@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portafolio Fernando del Río</title>
+<meta name="claude:search" content="Portafolio personal en español de un artista multimedia, dividido en modelado 3D, animación 3D, animación 2D, ilustración 2D, artes plásticas y videojuegos. Tiene demo reel, menú a pantalla completa, visor de piezas y un art toy que se gira y revela su boceto. Guinda, rosa y amarillo con texturas de trama.">
+<meta name="description" content="Fernando del Río (Bovem Trahit), diseñador multimedia en Puebla: modelado 3D, animación 3D y 2D, ilustración, artes plásticas y videojuegos.">
+<meta property="og:title" content="Fernando del Río, diseñador multimedia">
+<meta property="og:description" content="Modelado 3D, animación 3D y 2D, ilustración, artes plásticas y videojuegos.">
+<meta property="og:url" content="https://bovemtrahit.github.io/">
+<link rel="canonical" href="https://bovemtrahit.github.io/">
+<meta property="og:image" content="https://bovemtrahit.github.io/img/poster.jpg">
+<link rel="preload" href="font/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="sitio.css">
+<script>{const h=document.documentElement;let si=false;try{si=localStorage.anima==='1'}catch{}if(matchMedia('(prefers-reduced-motion:reduce)').matches){h.classList.add('calma');if(!si)h.classList.add('quieto')}h.classList.add('js')}</script>
+</head>
+<body>
+<div id="grano" aria-hidden="true"></div><canvas id="paso" aria-hidden="true"></canvas>
+
+<div id="barra"><a class="lg" href="#inicio" aria-label="Bovem Trahit, ir al inicio"><span class="k">Bovem</span><span class="x">Trahit</span></a><a class="btn" href="#reel">Reel</a><button id="abre" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button></div>
+<nav id="menu" aria-label="Secciones" inert>
+<div class="fotos" aria-hidden="true"><img alt=""><img alt=""><img alt=""><img alt=""></div>
+<div><ul class="gr"><li><a href="#modelado" data-s="modelado">Modelado 3D</a></li><li><a href="#animacion3d" data-s="animacion3d">Animación 3D</a></li><li><a href="#animacion2d" data-s="animacion2d">Animación 2D</a></li><li><a href="#ilustracion" data-s="ilustracion">Ilustración 2D</a></li><li><a href="#plasticas" data-s="plasticas">Artes plásticas</a></li><li><a href="#videojuegos" data-s="videojuegos">Videojuegos</a></li></ul>
+<div class="ch"><a href="#inicio">Inicio</a><a href="#reel">Demo reel</a><a href="#otros">Otros proyectos</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></div></div>
+</nav>
+
+<header id="inicio">
+<div class="tex" data-m="2" data-a="#96242f" data-b="#4f1737"></div><div class="piso"></div>
+<h1 aria-label="Fernando del Río"><span class="n1" aria-hidden="true"><i>Fernando</i></span><span class="n2" aria-hidden="true"><i>del</i></span><span class="n3" aria-hidden="true"><i>Río</i></span></h1>
+<div id="giro" tabindex="0" role="img" aria-label="Bamorcito, art toy guinda con corazón rojo y cejas amarillas. Gíralo con las flechas del teclado."><img class="on" src="img/giro1.webp" alt="" draggable="false"><img src="img/giro0.webp" alt="" draggable="false"><img src="img/giro2.webp" alt="" draggable="false"><img src="img/giro3.webp" alt="" draggable="false"><img src="img/giro4.webp" alt="" draggable="false"><img src="img/giro5.webp" alt="" draggable="false"><img src="img/giro6.webp" alt="" draggable="false"><canvas id="boceto" width="540" height="600"></canvas></div>
+<div class="pres"><p>Diseñador multimedia en Puebla. Modelo, animo, dibujo y esculpo personajes con carácter.</p><div class="cta"><a class="btn" href="#secciones">Ver portafolio</a><a class="btn b" href="#contacto">Escríbeme</a><button class="btn b" id="anima">Activar animaciones</button></div></div>
+<p class="pista">Bamorcito, mi art toy. Arrástralo para girarlo.</p>
+</header>
+
+<section id="reel"><div class="in">
+<h2 class="sub k">Demo reel</h2>
+<video id="v" src="reel.mp4" poster="img/poster.jpg" controls playsinline preload="metadata" aria-label="Demo reel de Fernando del Río, 90 segundos"></video>
+<div class="saltos" id="cap"><button data-t="7.4">Video <span>0:08</span></button><button data-t="34.6">Animación 3D <span>0:35</span></button><button data-t="54.6">Animación 2D <span>0:55</span></button><button data-t="69.6">Ilustración y diseño de personajes <span>1:10</span></button></div>
+<a class="yt" href="https://youtu.be/ItrDKMF36k8">Ver en YouTube</a>
+</div></section>
+
+<section id="secciones"><div class="in"><h2 class="sub k">Portafolio</h2><ul id="indice"></ul></div></section>
+
+<section id="modelado" data-c="#f4ede4">
+<div class="cap c1"><div class="tex" data-m="1" data-a="#f4ede4" data-b="#17101a"></div><div class="in"><h2 class="et"><span><i>Modelado 3D</i></span></h2><p class="cu" data-n="modelado"></p></div></div>
+<div class="cont" data-c="#f4ede4" style="--bg:#f4ede4;--ink:var(--tinta)"><div class="in"><div class="g q" data-l="modelado"></div>
+<div class="bloque"><h3 class="sub k">Props</h3><div class="g q" data-l="modelado/props"></div></div></div></div>
+<div class="cont" data-c="#120a10" style="--bg:#120a10;--ink:#f3e4e2"><div class="in"><h3 class="sub k">Escenarios virtuales para televisión</h3>
+<div class="dos" style="margin-bottom:clamp(32px,4vw,56px)"><p>De junio a octubre de 2026 hice prácticas en Concepto Post, en un equipo de dos personas para los programas de DI + TV. Modelé, texturicé y animé sets que los conductores usan al aire, y una semana me quedé a cargo del área.</p><ul class="num"><li><b>16</b>escenarios</li><li><b>7</b>personajes animados</li><li><b>420</b>horas de prácticas</li></ul></div>
+<div class="g tres" data-l="modelado/escenarios"></div><p style="font-size:14px;margin-top:28px">Personajes y marcas pertenecen a sus dueños.</p></div></div>
+</section>
+
+<section id="animacion3d" data-c="#b3193a">
+<div class="cap c2"><div class="tex" data-m="0" data-a="#b3193a" data-b="#43163a"></div><div class="in"><h2 class="et"><span><i>Animación 3D</i></span></h2><p class="cu" data-n="animacion3d"></p></div></div>
+<div class="cont" data-c="#120a10" style="--bg:#120a10;--ink:#f3e4e2"><div class="in"><div class="g uno" data-l="animacion3d"></div></div></div>
+</section>
+
+<section id="animacion2d" data-c="#f7c9c3">
+<div class="cap c3"><div class="tex" data-m="0" data-a="#f7c9c3" data-b="#b3193a"></div><div class="in"><h2 class="et"><span><i>Animación 2D</i></span></h2><p class="cu" data-n="animacion2d"></p></div></div>
+<div class="cont" data-c="#f7c9c3" style="--bg:#f7c9c3;--ink:var(--tinta)"><div class="in">
+<div class="va2"><a href="#dibujo">Dibujo</a><a href="#motion">Motion graphics</a></div>
+<div class="bloque" id="dibujo"><h3 class="sub k">Dibujo</h3><div class="g" data-l="animacion2d/dibujo"></div></div>
+<div class="bloque" id="motion"><h3 class="sub k">Motion graphics</h3><div class="g" data-l="animacion2d/motion"></div></div>
+</div></div>
+</section>
+
+<section id="ilustracion" data-c="#43163a">
+<div class="cap c4"><div class="tex" data-m="3" data-a="#43163a" data-b="#b3193a"></div><div class="in"><h2 class="et"><span><i>Ilustración 2D</i></span></h2><p class="cu" data-n="ilustracion"></p></div></div>
+<div class="cont" data-c="#43163a" style="--bg:#43163a;--ink:#fff"><div class="in"><div class="g q" data-l="ilustracion"></div></div></div>
+</section>
+
+<section id="plasticas" data-c="#7a1f2c">
+<div class="cap c5"><div class="tex" data-m="0" data-a="#7a1f2c" data-b="#c0293a"></div><div class="in"><h2 class="et"><span><i>Artes plásticas</i></span></h2><p class="cu" data-n="plasticas"></p></div></div>
+<div class="cont" data-c="#7a1f2c" style="--bg:#7a1f2c;--ink:var(--rosa)"><div class="in">
+<div class="dos"><button class="ca" data-ver="Bamorcito"><span class="mm" style="aspect-ratio:1"><span class="m tr"><img loading="lazy" src="img/b5.jpg" alt="Bamorcito, art toy terminado"></span></span></button>
+<div class="txto"><h3 class="obra">Bamorcito</h3><p>Entre hermanos hechos de odio, es un demonio que defiende lo único que lo hace diferente: el amor. Intervine la figura Barroquito con plastilina epóxica, aerosol y detalles en acrílico a mano para Design Week Puebla 2026.</p><button class="ir" data-t="76.6">Ver en el reel</button></div></div>
+<div class="proc">
+<figure><span class="mm"><img class="tr" loading="lazy" src="img/b1.jpg" alt="Boceto a lápiz de la cara"></span><figcaption>Boceto</figcaption></figure>
+<figure class="w"><span class="mm"><img class="tr" loading="lazy" src="img/b2.jpg" alt="Hoja de giro a color con cuatro vistas"></span><figcaption>Hoja de giro</figcaption></figure>
+<figure><span class="mm"><img class="tr" loading="lazy" src="img/b3.jpg" alt="Figura blanca con piezas de plastilina"></span><figcaption>Modelado</figcaption></figure>
+<figure><span class="mm"><img class="tr" loading="lazy" src="img/b4.jpg" alt="Figura pintada de morado junto a latas de aerosol"></span><figcaption>Pintura base</figcaption></figure>
+</div></div></div>
+<div class="cont" data-c="#f5c8c6" style="--bg:#f5c8c6;--ink:var(--tinta)"><div class="in">
+<div class="dos"><img class="toy" loading="lazy" src="img/bootlem.webp" width="900" height="831" alt="Bootlem, art toy con cabeza de toro, cuerpo translúcido y brazos rojos"><div class="txto"><h3 class="obra" style="color:#4d1038">Bootlem</h3><p>Personaje original y art toy. Lo modelé, lo esculpí y lo pinté.</p><div class="cta"><button class="btn" data-ver="Bootlem en 3D">Ver el modelo 3D</button><button class="btn b" data-t="80.6">Ver en el reel</button></div></div></div>
+<div class="g tres" data-l="plasticas" style="margin-top:clamp(40px,6vw,80px)"></div>
+</div></div>
+</section>
+
+<section id="videojuegos" data-c="#120a10">
+<div class="cap c6"><div class="tex" data-m="0" data-a="#120a10" data-b="#f5c400"></div><div class="in"><h2 class="et"><span><i>Videojuegos</i></span></h2><p class="cu" data-n="videojuegos"></p></div></div>
+<div class="cont" data-c="#120a10" style="--bg:#120a10;--ink:#f3e4e2"><div class="in">
+<div class="dos"><button class="ca" data-ver="Varado"><span class="mm" style="aspect-ratio:16/9"><span class="m tr"><img loading="lazy" src="img/v0.jpg" alt="Portada de VARADO con astronauta, televisión y robot"></span></span></button><div class="txto"><h3 class="obra">Varado</h3><p>Videojuego de aventura espacial en 3D para practicar el ahorro. Tu nave cayó en un planeta, la estrella explota en 15 días y cada fragmento que gastas o guardas decide si vuelves a casa.</p><p>Proyecto de UX/UI en equipo con Rodrigo Ramos y Víctor Cahuantzi: investigación, narrativa, modelado, interfaz y pruebas con usuarios.</p></div></div>
+<div class="g tres">
+<figure><span class="mm"><img class="tr" loading="lazy" src="img/v1.jpg" alt="El planeta del juego de día y de noche"></span><figcaption class="nt">Día y noche</figcaption></figure>
+<figure><span class="mm"><img class="tr" loading="lazy" src="img/v2.jpg" alt="Modelos 3D de locales y personajes"></span><figcaption class="nt">Locales y personajes</figcaption></figure>
+<figure><span class="mm"><img class="tr" loading="lazy" src="img/v3.jpg" alt="Íconos, controles y tres menús de inicio"></span><figcaption class="nt">Interfaz</figcaption></figure>
+</div>
+<ul class="lista"><li><h3 class="k">Global Game Jam</h3><p>Cuatro ediciones como ilustrador y programador, con assets 2D y 3D en Blender y Unity en 48 horas.</p></li></ul>
+<div class="g tres" data-l="videojuegos" style="margin-top:clamp(40px,6vw,80px)"></div>
+</div></div>
+</section>
+
+<section id="otros" data-c="#f5c400"><div class="cont" style="--bg:#f5c400;--ink:var(--tinta)"><div class="in">
+<h2 class="sub k">Otros proyectos</h2>
+<ul class="lista">
+<li><h3 class="k">Mi mente en el camino</h3><p>Corto 100% en 3D, hecho entre dos. Dirección, animación, edición, personajes y escenarios.</p></li>
+<li><h3 class="k">MUNIO</h3><p>Identidad visual, logotipo animado y redes para una conferencia de más de 200 delegados. Coordiné a 5 fotógrafos y 2 diseñadores.</p></li>
+</ul></div></div></section>
+
+<section id="sobre-mi" data-c="#f4ede4"><div class="cont" style="--bg:#f4ede4;--ink:var(--tinta)"><div class="in">
+<div class="dos"><span class="mm yo"><span class="m tr"><video muted loop playsinline preload="none" poster="clip/yo.jpg" data-src="clip/yo.mp4" aria-label="Autorretrato animado: cara verde con lentes"></video></span></span>
+<div class="txto"><h2 class="obra" style="color:var(--rojo)">Sobre mí</h2><p>Tomo lo cotidiano y lo llevo a la fantasía, con movimiento, rasgos exagerados y detalles que le dan carácter a cada pieza. Estudié Diseño de Interacción y Animación en la IBERO Puebla (2022 a 2026).</p><p>También escribo y dirijo: hice dos cortometrajes, y he coordinado equipos de foto y diseño.</p></div></div>
+<div class="exp">
+<dl><div><dt>Concepto Post, prácticas de 3D</dt><dd>Junio a octubre de 2026</dd></div><div><dt>IBERO TV, servicio social en video</dt><dd>Enero a mayo de 2026</dd></div><div><dt>Freelance en ilustración, animación y logotipos</dt><dd>2022 a 2026</dd></div><div><dt>MUNIO, coordinación de diseño</dt><dd>2021 a 2022</dd></div><div><dt>Asistente de diseño gráfico</dt><dd>2020 a 2021</dd></div></dl>
+<dl><div><dt>3D</dt><dd>Blender, Unreal Engine, Unity</dd></div><div><dt>Video y animación</dt><dd>After Effects, Premiere Pro, CapCut</dd></div><div><dt>Diseño y otros</dt><dd>Figma, Illustrator, Photoshop, Clip Studio Paint, GitHub</dd></div><div><dt>Idiomas</dt><dd>Español nativo, inglés B2+</dd></div></dl>
+</div></div></div></section>
+
+<footer id="contacto" data-c="#000000"><div class="in">
+<svg class="firma" viewBox="0 0 434 539" aria-hidden="true"><path pathLength="1" style="--n:0" d="M75 118L74 250L88 448"/><path pathLength="1" style="--n:1" d="M75 118C120 95 165 78 200 86C246 98 226 152 172 203C150 224 130 234 98 246"/><path pathLength="1" style="--n:2" d="M10 274L408 130"/><path pathLength="1" style="--n:3" d="M88 448C205 370 335 262 396 150"/><path pathLength="1" style="--n:4" d="M227 40L334 524"/><path pathLength="1" style="--n:5" d="M334 524L422 10"/></svg>
+<h2 class="k">¿Trabajamos juntos?</h2>
+<div class="toro"><video muted loop playsinline preload="none" poster="clip/toro.jpg" data-src="clip/toro.mp4" aria-label="Personaje de toro peludo bailando bajo un reflector"></video></div>
+<a class="correo" href="mailto:fernando.delrioc@outlook.com">fernando.delrioc@outlook.com</a>
+<div class="cta"><button class="btn" id="copiar">Copiar correo</button></div>
+<div class="cols"><a href="#modelado">Modelado 3D</a><a href="#animacion3d">Animación 3D</a><a href="#animacion2d">Animación 2D</a><a href="#ilustracion">Ilustración 2D</a><a href="#plasticas">Artes plásticas</a><a href="#videojuegos">Videojuegos</a><a href="https://www.instagram.com/bovem_trahit/">Instagram</a><a href="https://www.artstation.com/bovem">ArtStation</a><a href="https://youtu.be/ItrDKMF36k8">YouTube</a></div>
+<div class="fin"><span>Fernando del Río Camacho, Bovem Trahit</span><span>Puebla, México, 2026</span></div>
+</div></footer>
+
+<dialog id="visor" aria-labelledby="vt"><div class="vz"><div class="ar"><span id="vs"></span><button class="bt" id="va" aria-label="Pieza anterior">←</button><button class="bt" id="vn" aria-label="Pieza siguiente">→</button><button class="bt" id="vx" aria-label="Cerrar">×</button></div><div id="vm"></div><div class="pie"><h2 id="vt"></h2><div style="display:grid;gap:12px;justify-items:start"><p id="vd"></p><button class="btn" id="vr">Ver en el reel</button></div></div></div></dialog>
+
+<script src="piezas.js"></script>
+<script src="sitio.js"></script>
+</body>
+</html>
