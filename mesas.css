@@ -56,3 +56,8 @@
 .gira3{font-size:15px;text-align:center;max-width:none}
 @media(min-width:860px){#vm>.taller{grid-template-columns:minmax(0,1fr) minmax(0,1fr);justify-items:stretch}.taller .mm{justify-self:end;width:min(100%,64svh)}.taller .modos{justify-content:flex-start}.gira3{text-align:left}}
 @media(max-width:859px){.tirap{display:flex;overflow-x:auto;margin-inline:calc(-1*var(--lado));padding:0 var(--lado) 6px;scrollbar-width:none;width:100vw}.tirap::-webkit-scrollbar{display:none}.tirap li{flex:0 0 76px}.taller .lado3{max-width:none}}
+
+/* video vertical en el visor, parejas de laminas y trios en celular */
+#vm video.co.alto{width:auto;height:min(68svh,900px);min-width:0;max-width:100%;aspect-ratio:9/16}
+.g.hojas.par{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:859px){.g.tres[data-l="animacion2d/motion"] .ca:first-child{grid-column:1/-1}}

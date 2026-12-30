@@ -14,7 +14,7 @@
 <link rel="preload" href="font/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="sitio.css?v=11">
 <link rel="stylesheet" href="efectos.css?v=4">
-<link rel="stylesheet" href="mesas.css?v=1">
+<link rel="stylesheet" href="mesas.css?v=2">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -76,7 +76,7 @@
 <div class="dos"><button class="ca" data-ver="TikTok, versión final"><span class="mm bl" style="aspect-ratio:1"><span class="m tr"><img loading="lazy" src="img/tk_final.jpg" alt="Criatura mecánica con patas de insecto y cabeza de calavera"></span></span></button>
 <div class="txto"><h3 class="obra" style="color:var(--oro)">TikTok</h3><p>¿Y si la app fuera un insecto? Partí de siluetas de mantis hasta llegar a una criatura mecánica, y luego la redibujé con el estilo de otras series.</p></div></div>
 <div class="g hojas bl" data-l="personajes/tiktok"></div>
-<h4 class="sub k chi">En otros estilos</h4><div class="g tres hojas bl" data-l="personajes/tiktok/estilo"></div>
+<h4 class="sub k chi">En otros estilos</h4><div class="g hojas par bl" data-l="personajes/tiktok/estilo"></div>
 </div></div>
 </section>
 
@@ -90,7 +90,7 @@
 <div class="cont" data-c="#f7c9c3" style="--bg:#f7c9c3;--ink:var(--tinta)"><div class="in">
 <div class="va2"><a href="#dibujo">Dibujo</a><a href="#motion">Motion graphics</a></div>
 <div class="bloque" id="dibujo"><h3 class="sub k">Dibujo</h3><div class="g" data-l="animacion2d/dibujo"></div></div>
-<div class="bloque" id="motion"><h3 class="sub k">Motion graphics</h3><div class="g" data-l="animacion2d/motion"></div></div>
+<div class="bloque" id="motion"><h3 class="sub k">Motion graphics</h3><div class="g tres" data-l="animacion2d/motion"></div></div>
 </div></div>
 </section>
 
@@ -142,8 +142,12 @@
 
 <section id="otros" data-c="#f5c400"><div class="cont" style="--bg:#f5c400;--ink:var(--tinta)"><div class="in">
 <h2 class="sub k">Otros proyectos</h2>
+<h3 class="sub k chi" id="cortos">Cortos animados</h3>
 <div class="corto" id="diablo"><div class="dos va"><h3 class="obra">El Diablo está en los detalles</h3><div class="txto"><p>Cortometraje completo, de casi 4 minutos, sobre la ansiedad en la universidad. Mezcla acción real con títeres y 3D.</p><p>Lo escribí y dirigí, e hice la animación, los VFX y la composición sonora.</p><button class="crb" data-cr="diablo"><i></i>Créditos</button></div></div>
 <video src="video/diablo.mp4" poster="img/diablo.jpg" controls playsinline preload="none" aria-label="Cortometraje El Diablo está en los detalles, 3 minutos 53 segundos"></video>
+</div>
+<div class="corto" id="papa"><div class="dos va"><h3 class="obra">Papá, no soy de plastilina</h3><div class="txto"><p>Cortometraje completo en stop motion, de 48 segundos, con papel recortado, tinta y una figura moldeada a mano.</p><p>Lo dirigí, lo animé junto con Elisa Alonso y Ricardo Ramírez, y lo edité.</p><button class="crb" data-cr="papa"><i></i>Créditos</button></div></div>
+<video src="video/papa.mp4" poster="img/papa.jpg" controls playsinline preload="none" aria-label="Cortometraje Papá, no soy de plastilina, 48 segundos"></video>
 </div>
 <ul class="lista">
 <li><h3 class="k">Mi mente en el camino</h3><p>Corto 100% en 3D, hecho entre dos. Dirección, animación, edición, personajes y escenarios.</p><button class="ir" data-ver="Mi mente en el camino">Ver el tráiler</button></li>
@@ -172,9 +176,9 @@
 <dialog id="cajon" aria-labelledby="cjt" data-lenis-prevent><div class="frente"><button id="cjx" aria-label="Cerrar créditos"><i></i></button><p id="cjn"></p><h2 id="cjt" class="k"></h2></div><div class="dentro" id="cjl"></div></dialog>
 <dialog id="visor" data-lenis-prevent aria-labelledby="vt"><div class="vz"><div class="ar"><span id="vs"></span><button class="bt" id="va" aria-label="Pieza anterior">←</button><button class="bt" id="vn" aria-label="Pieza siguiente">→</button><button class="bt" id="vx" aria-label="Cerrar">×</button></div><div id="vm"></div><div class="pie"><h2 id="vt"></h2><div style="display:grid;gap:12px;justify-items:start"><p id="vd"></p><button class="btn" id="vr">Ver en el reel</button></div></div></div></dialog>
 
-<script src="piezas.js?v=8"></script>
+<script src="piezas.js?v=9"></script>
 <script src="mesas.js?v=1"></script>
-<script src="sitio.js?v=9"></script>
+<script src="sitio.js?v=10"></script>
 <script src="lenis.min.js"></script>
 <script src="efectos.js?v=4"></script>
 </body>

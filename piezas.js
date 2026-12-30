@@ -23,6 +23,7 @@
    gr   1 para que salga en grande;  fo  color de fondo de esa tarjeta
    c    video completo con sonido y controles, se abre en el visor:  'video/mateo.mp4'
    dur  duracion que se ve en la tarjeta:  '5:51'
+   alto 1 si el video completo es vertical
    e    credito corto, sale debajo de la descripcion
    cr   credito largo: pone el boton Creditos y abre el cajon (los textos estan al final, en CREDITOS)
    h    recorte con transparencia y  col  color de fondo, para las tarjetas con profundidad
@@ -76,23 +77,23 @@ window.PIEZAS=[
 /* escenarios */
 {s:'modelado',sub:'escenarios',t:'Lola Bunny',d:'Set virtual y animación 3D para DI + TV. Modelo de terceros',v:'clip/lola',r:41},
 {s:'modelado',sub:'escenarios',t:'Torneo de Naciones',d:'Set virtual y personaje 3D para DI + TV',v:'clip/torneo',r:46},
-{s:'modelado',sub:'escenarios',t:'Huevo Cartoon',d:'Modelado y animación de personajes: los tlacuaches bailarines, para DI + TV',i:'img/huevo.jpg'},
-{s:'modelado',sub:'escenarios',t:'Kingdom Hearts',d:'Goofy y Baymax animados para un set de DI + TV',i:'img/goofy.jpg'},
-{s:'modelado',sub:'escenarios',t:'Summer Kamp',d:'Set y animación completos para DI + TV',i:'img/kamp.jpg'},
-{s:'modelado',sub:'escenarios',t:'Rugrats',d:'Set virtual y personajes animados para DI + TV',i:'img/rugrats.jpg'},
-{s:'modelado',sub:'escenarios',t:'Project Zomboid',d:'Set virtual y zombis animados para DI + TV',i:'img/zomboid.jpg'},
-{s:'modelado',sub:'escenarios',t:'Medianoche en París',d:'Set virtual para la sección Radiografía de DI + TV',i:'img/paris.jpg'},
-{s:'modelado',sub:'escenarios',t:'South of Midnight',d:'Set virtual, pez y animación para DI + TV',i:'img/midnight.jpg'},
-{s:'modelado',sub:'escenarios',t:'Meccha Chameleon',d:'Set virtual para DI + TV',i:'img/meccha.jpg'},
-{s:'modelado',sub:'escenarios',t:'La ladrona de libros',d:'Set virtual para DI + TV',i:'img/ladrona.jpg'},
-{s:'modelado',sub:'escenarios',t:'El príncipe de Egipto',d:'Set virtual para la sección Radiografía de DI + TV',i:'img/egipto.jpg'},
-{s:'modelado',sub:'escenarios',t:'Halo',d:'Set virtual para DI + TV',i:'img/halo.jpg'},
-{s:'modelado',sub:'escenarios',t:'Botica Saurio',d:'Set virtual para la sección Radiografía de DI + TV',i:'img/botica.jpg'},
-{s:'modelado',sub:'escenarios',t:'Zeitgeist',d:'Planetario con un mundo en forma de ojo que parpadea, para DI + TV',i:'img/zeitgeist.jpg'},
-{s:'modelado',sub:'escenarios',t:'Doom: The Dark Ages',d:'Set virtual para DI + TV',i:'img/doom.jpg'},
-{s:'modelado',sub:'escenarios',t:'Rayman Legends',d:'Parte de la naturaleza del set y dragón animado para DI + TV',i:'img/rayman.jpg'},
-{s:'modelado',sub:'escenarios',t:'Coyote vs. Acme',d:'Set virtual para DI + TV. El personaje es un modelo de terceros',i:'img/coyote.jpg'},
-{s:'modelado',sub:'escenarios',t:'El ángel exterminador',d:'Set virtual y oveja animada para DI + TV',i:'img/oveja.jpg'},
+{s:'modelado',sub:'escenarios',t:'Huevo Cartoon',d:'Modelado y animación de personajes: los tlacuaches bailarines, para DI + TV',v:'clip/set_huevo'},
+{s:'modelado',sub:'escenarios',t:'Kingdom Hearts',d:'Goofy y Baymax animados para un set de DI + TV',v:'clip/set_kh'},
+{s:'modelado',sub:'escenarios',t:'Summer Kamp',d:'Set y animación completos para DI + TV',v:'clip/set_kamp'},
+{s:'modelado',sub:'escenarios',t:'Rugrats',d:'Set virtual y personajes animados para DI + TV',v:'clip/set_rugrats'},
+{s:'modelado',sub:'escenarios',t:'Project Zomboid',d:'Set virtual y zombis animados para DI + TV',v:'clip/set_zomboid'},
+{s:'modelado',sub:'escenarios',t:'Medianoche en París',d:'Set virtual para la sección Radiografía de DI + TV',v:'clip/set_paris'},
+{s:'modelado',sub:'escenarios',t:'South of Midnight',d:'Set virtual, pez y animación para DI + TV',v:'clip/set_midnight'},
+{s:'modelado',sub:'escenarios',t:'Meccha Chameleon',d:'Set virtual para DI + TV',v:'clip/set_meccha'},
+{s:'modelado',sub:'escenarios',t:'La ladrona de libros',d:'Set virtual para DI + TV',v:'clip/set_ladrona'},
+{s:'modelado',sub:'escenarios',t:'El príncipe de Egipto',d:'Set virtual para la sección Radiografía de DI + TV',v:'clip/set_egipto'},
+{s:'modelado',sub:'escenarios',t:'Halo',d:'Set virtual para DI + TV',v:'clip/set_halo'},
+{s:'modelado',sub:'escenarios',t:'Botica Saurio',d:'Set virtual para la sección Radiografía de DI + TV',v:'clip/set_botica'},
+{s:'modelado',sub:'escenarios',t:'Zeitgeist',d:'Planetario con un mundo en forma de ojo que parpadea, para DI + TV',v:'clip/set_zeitgeist'},
+{s:'modelado',sub:'escenarios',t:'Doom: The Dark Ages',d:'Set virtual para DI + TV',v:'clip/set_doom'},
+{s:'modelado',sub:'escenarios',t:'Rayman Legends',d:'Parte de la naturaleza del set y dragón animado para DI + TV',v:'clip/set_rayman'},
+{s:'modelado',sub:'escenarios',t:'Coyote vs. Acme',d:'Set virtual para DI + TV. El personaje es un modelo de terceros',v:'clip/set_coyote'},
+{s:'modelado',sub:'escenarios',t:'El ángel exterminador',d:'Set virtual y oveja animada para DI + TV',v:'clip/set_oveja'},
 
 /* ---------- DISENO DE PERSONAJES ---------- (la pieza propia de cada uno sale en grande) */
 {s:'personajes',sub:'gaten',t:'Gaten, giro completo',d:'Hoja de giro animada, ocho vistas. Se gira al arrastrarlo',g:['img/gag0.jpg','img/gag1.jpg','img/gag2.jpg','img/gag3.jpg','img/gag4.jpg','img/gag5.jpg','img/gag6.jpg','img/gag7.jpg'],propio:1},
@@ -111,12 +112,11 @@ window.PIEZAS=[
 {s:'personajes',sub:'tiktok',t:'Bocetos',d:'Variantes del cuerpo',i:'img/tk_bocetos.jpg'},
 {s:'personajes',sub:'tiktok',t:'Línea de acción',d:'Búsqueda de la pose',i:'img/tk_pose.jpg'},
 {s:'personajes',sub:'tiktok',t:'Estructura',d:'Armado mecánico',i:'img/tk_estructura.jpg'},
-{s:'personajes',sub:'tiktok',f:'estilo',t:'Al estilo Disney Infinity',d:'Ejercicio de estilo con el mismo personaje',i:'img/tk_infinity.jpg'},
 {s:'personajes',sub:'tiktok',f:'estilo',t:'Al estilo Gravity Falls',d:'Ejercicio de estilo con el mismo personaje',i:'img/tk_falls.jpg'},
 {s:'personajes',sub:'tiktok',f:'estilo',t:'Al estilo Hora de Aventura',d:'Ejercicio de estilo con el mismo personaje',i:'img/tk_aventura.jpg'},
 
 /* ---------- ANIMACION 3D ---------- (la primera sale en grande) */
-{s:'animacion3d',t:'Tyler',d:'Personaje, animación 3D y post. Los assets de la calle son descargados',v:'clip/tyler',r:37},
+{s:'animacion3d',t:'Tyler',d:'Personaje, animación 3D y post. Los assets de la calle son descargados',v:'clip/tyler',c:'video/tyler.mp4',alto:1,dur:'3:23',r:37},
 {s:'animacion3d',t:'Mi mente en el camino',d:'Tráiler del corto 100% en 3D. Codirección, concept art, diseño y modelado de personajes',cr:'mente',v:'clip/mente',c:'video/mente.mp4',dur:'0:32'},
 {s:'animacion3d',t:'Sí o no',d:'Ejercicio de actuación y animación de personaje',v:'clip/sino',c:'video/sino.mp4',dur:'0:14'},
 {s:'animacion3d',t:'Coyote y Correcaminos',d:'Animación y animatic. Modelos de terceros',v:'clip/coyote',r:48},
@@ -130,11 +130,9 @@ window.PIEZAS=[
 {s:'animacion2d',sub:'dibujo',t:'El Piso',d:'Animación 2D',v:'clip/piso',r:57},
 {s:'animacion2d',sub:'dibujo',t:'Ratón',d:'Animación 2D',v:'clip/raton',r:63},
 {s:'animacion2d',sub:'dibujo',t:'Cuphead',d:'Pixel art y animación. Fan art',v:'clip/cuphead',r:65},
-{s:'animacion2d',sub:'dibujo',t:'Papá, no soy de plastilina',d:'Dirección, animación y edición. Stop motion con Elisa Alonso y Ricardo Ramírez',v:'clip/papa',r:68},
 {s:'animacion2d',sub:'motion',t:'Alianza de Maestros',d:'Motion graphics y edición del video institucional',v:'clip/alianza',r:19},
 {s:'animacion2d',sub:'motion',t:'Neblux',d:'Producción, edición y logo. IBERO Puebla',v:'clip/neblux',r:25},
 {s:'animacion2d',sub:'motion',t:'Vox pop',d:'Producción, edición y motion. IBERO Puebla',v:'clip/vox',r:31},
-{s:'animacion2d',sub:'motion',t:'Jornadas de Deportes',d:'Gráficos animados de cada jornada para el set de Deportes de DI + TV',i:'img/deportes.jpg'},
 
 /* ---------- ILUSTRACION 2D ---------- */
 {s:'ilustracion',t:'Simio Punk',d:'Clip Studio Paint',i:'img/simio.jpg',r:71.6},
@@ -301,6 +299,17 @@ window.CREDITOS={
    ["Supervisión técnica", "Edgar David Pérez Rodríguez y Byron Eduardo Lechuga Arriaga"],
    ["Música", "Ricardo Camarillo Ahuantzin"],
    ["Producción", "IBERO TV"]
+  ]
+ },
+ "papa": {
+  "t": "Papá, no soy de plastilina",
+  "n": "Corto en stop motion",
+  "l": [
+   ["Dirección", "Fernando del Río Camacho"],
+   ["Producción", "Elisa Alonso Segura"],
+   ["Dirección de arte", "Ricardo Ramírez Rojas"],
+   ["Animación", "Fernando del Río Camacho, Elisa Alonso Segura y Ricardo Ramírez Rojas"],
+   ["Edición", "Fernando del Río Camacho"]
   ]
  },
  "mente": {
