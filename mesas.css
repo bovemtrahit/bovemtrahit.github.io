@@ -30,7 +30,6 @@
 .g.m3>.gr .modos button{min-height:42px;padding:0 16px;font-size:16px}
 .cinco5>.ca{display:flex;flex-direction:column}.cinco5 .modos{order:3}.cinco5 .modos button{padding:0 9px;font-size:13.5px}
 .g.q.m3.cinco5{grid-template-columns:repeat(5,minmax(0,1fr))}
-.g.q.seis{grid-template-columns:repeat(6,minmax(0,1fr))}
 }
 @media(max-width:859px){
 .solo-dedo{display:inline}.solo-mouse{display:none}

@@ -62,7 +62,6 @@ window.PIEZAS=[
 {s:'modelado',sub:'props',t:'Espada demonio',d:'De cuando empezaba en Blender',x:'La modelé cuando empezaba en Blender, pensada como asset para videojuego.',g:['img/espada1.jpg','m3/espada1b.jpg']},
 {s:'modelado',sub:'props',t:'Espada dorada',d:'De cuando empezaba en Blender',x:'La modelé cuando empezaba en Blender, pensada como asset para videojuego.',g:['img/espada2.jpg','m3/espada2b.jpg']},
 {s:'modelado',sub:'props',t:'Casita de nieve',d:'Mi primer modelo en Maya',x:'Mi primer modelo en Maya, hecho en un curso.',i:'img/casita.jpg'},
-{s:'modelado',sub:'props',t:'Primeros estudios',d:'Manos y plátano a partir de cubos',x:'Mis primeras prácticas en Blender: unas manos y un plátano armados a partir de cubos.',g:['m3/manos.jpg','m3/banana.jpg']},
 /* personajes de Varado */
 {s:'modelado',sub:'m-varado',t:'Astronauta',d:'Protagonista',x:'Protagonista. El diseño, el modelado low poly, el color y el rig son míos.',a:'m3/v_astronauta',m:[['Render',0],['Malla',1],['Clay',2],['Animación','clip/va_dia.mp4'],['Proceso',[['m3/v_astronauta_p01.jpg','Primer modelo'],['m3/v_astronauta_p02.jpg','Tres cuartos'],['m3/v_astronauta.jpg','Versión del juego']]]]},
 {s:'modelado',sub:'m-varado',t:'IO',d:'La inteligencia artificial de la nave',x:'La inteligencia artificial de la nave. El diseño, el modelado low poly, el color y el rig son míos.',a:'m3/v_io',m:[['Render',0],['Malla',1],['Clay',2],['Proceso',[['m3/v_io_p01.jpg','Primer modelo'],['m3/v_io.jpg','Versión del juego']]]]},
