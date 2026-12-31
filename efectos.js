@@ -56,7 +56,8 @@ if(fino){cur=document.createElement('div');cur.id='cur';cur.setAttribute('aria-h
 
 /* ---------- cielo de Varado ---------- */
 const cont=$('#videojuegos .cont'),cielo=document.createElement('div');cielo.className='cielo';cielo.innerHTML='<canvas aria-hidden="true"></canvas>';cont.prepend(cielo);
-const cz=cielo.firstChild,cx=cz.getContext('2d');let est=[];
+const cz=cielo.firstChild,cx=cz.getContext('2d');let est=[],estr='#fff';
+{const l=()=>{estr=getComputedStyle(document.documentElement).getPropertyValue('--est').trim()};l();matchMedia('(prefers-color-scheme:dark)').addEventListener('change',l)}
 const siembra=()=>{cz.width=innerWidth;cz.height=innerHeight;est=Array.from({length:Math.round(innerWidth*innerHeight/9000)},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,z:.15+Math.random()**2*.85,f:Math.random()*6}))};siembra();
 
 /* ---------- palabras de Sobre mi ---------- */
@@ -110,7 +111,7 @@ const cuadro=t=>{requestAnimationFrame(cuadro);if(lenis)lenis.raf(t);const dt=Ma
  /* pared de sets */
  if(pin){const r=pared.getBoundingClientRect();if(r.top<H&&r.bottom>0){const q=lim(-r.top/(r.height-H));[...tira.children].forEach((f,i)=>{const l=f.scrollWidth-W;f.style.transform=`translate3d(${(i?-l*(1-(1-q)**1.12):-l*q).toFixed(1)}px,0,0)`});pared.style.setProperty('--av',q.toFixed(4))}}
  /* estrellas */
- {const r=cont.getBoundingClientRect();if(r.top<H&&r.bottom>0){cx.clearRect(0,0,cz.width,cz.height);cx.fillStyle='#fff';for(const e of est){let q=(e.y-y*e.z*.35)%H;if(q<0)q+=H;const a=.28+.5*e.z+.2*Math.sin(t/700+e.f);cx.globalAlpha=lim(a);const z=.6+e.z*1.7;cx.fillRect(e.x-mx*22*e.z,q,z,z+Math.min(16,Math.abs(vel)*e.z*.35))}}}
+ {const r=cont.getBoundingClientRect();if(r.top<H&&r.bottom>0){cx.clearRect(0,0,cz.width,cz.height);cx.fillStyle=estr;for(const e of est){let q=(e.y-y*e.z*.35)%H;if(q<0)q+=H;const a=.28+.5*e.z+.2*Math.sin(t/700+e.f);cx.globalAlpha=lim(a);const z=.6+e.z*1.7;cx.fillRect(e.x-mx*22*e.z,q,z,z+Math.min(16,Math.abs(vel)*e.z*.35))}}}
  /* sobre mi */
  if(pal.length){const r=luz.getBoundingClientRect();if(r.top<H&&r.bottom>0){const q=lim((H*.92-r.top)/(H*.5));pal.forEach((s,i)=>s.style.setProperty('--o',lim(q*(pal.length+8)-i,.22,1).toFixed(2)))}}
 };

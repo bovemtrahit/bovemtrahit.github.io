@@ -13,8 +13,7 @@
 .modos button{min-height:34px;padding:0 11px;border:2px solid currentColor;border-radius:8px;background:none;font:700 14px/1 Archivo,sans-serif;transition:background .2s,color .2s,border-color .2s}
 .modos button:hover{background:#0000001a}
 .modos [aria-pressed=true]{background:var(--rojo);border-color:var(--rojo);color:#fff}
-[style*="#43163a"] .modos button:hover{background:#ffffff26}
-[style*="#43163a"] .modos [aria-pressed=true],#visor .modos [aria-pressed=true]{background:var(--oro);border-color:var(--oro);color:var(--tinta)}
+#visor .modos [aria-pressed=true]{background:var(--oro);border-color:var(--oro);color:var(--tinta)}
 .fic .nt{padding-top:9px}
 .fic .trae{display:none;padding-top:5px;font-weight:700;font-size:14px;line-height:1.3}
 .rot{display:grid;gap:4px 40px;margin-bottom:clamp(20px,2.6vw,36px)}

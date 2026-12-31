@@ -13,3 +13,7 @@ Los videos completos van en `video` y se enlazan con `c`. El juego Varado está 
 ## Modelos 3D
 
 Los giros, procesos y vistas de los modelos están en `m3`. Cada video de giro es cuadrado y trae sus vistas apiladas (render, malla, clay), para que siempre vayan en el mismo ángulo. `mesas.js` y `mesas.css` los hacen girar, arrastrar y mostrar la malla con el cursor. Qué botones trae cada modelo se define con `m` en su línea de `piezas.js`.
+
+## Modo luminoso y obscuro
+
+`tema.css` tiene los colores de los dos modos. La página usa el que tenga configurado el celular, la computadora o el navegador (`prefers-color-scheme`).

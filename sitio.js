@@ -33,15 +33,18 @@ $('#indice').innerHTML=Object.entries(SEC).map(([s,n])=>`<li><a href="#${s}" dat
 {const c=document.createElement('canvas');c.width=c.height=160;const x=c.getContext('2d'),d=x.createImageData(160,160);for(let i=0;i<d.data.length;i+=4){d.data[i]=d.data[i+1]=d.data[i+2]=Math.random()<.5?0:255;d.data[i+3]=Math.random()*190}x.putImageData(d,0,0);$('#grano').style.background=`url(${c.toDataURL()})`}
 
 /* ---------- bordes de trama: los puntos crecen con el scroll ---------- */
-const bordes=$$('[data-c]').map(s=>{const c=document.createElement('canvas');c.className='borde';c.setAttribute('aria-hidden','true');s.append(c);return{s,c,x:c.getContext('2d'),p:-1,w:0}});
+const bordes=$$('[data-c]').map(s=>{const c=document.createElement('canvas');c.className='borde';c.setAttribute('aria-hidden','true');s.append(c);return{s,c,x:c.getContext('2d'),p:-1,w:0,col:'#000'}});
 const pintaBordes=()=>{const vh=innerHeight,q=Math.min(devicePixelRatio||1,2);for(const b of bordes){const top=b.s.getBoundingClientRect().top;if(top<-20||top>vh+260)continue;
  const p=lim(1-top/vh),w=b.c.clientWidth,h=b.c.clientHeight;if(Math.abs(p-b.p)<.008&&w===b.w)continue;if(w!==b.w||b.c.height!==Math.round(h*q)){b.c.width=w*q;b.c.height=h*q;b.w=w}
- b.p=p;const g=Math.max(13,w/84),x=b.x,e=3.4-2.5*p;x.setTransform(q,0,0,q,0,0);x.clearRect(0,0,w,h);x.fillStyle=b.s.dataset.c;x.beginPath();
+ b.p=p;const g=Math.max(13,w/84),x=b.x,e=3.4-2.5*p;x.setTransform(q,0,0,q,0,0);x.clearRect(0,0,w,h);x.fillStyle=b.col;x.beginPath();
  for(let j=0,y=h;y>-g;y-=g/2,j++)for(let i=(j%2)*g/2;i<w+g;i+=g){const r=g*.56*Math.pow(lim(y/h),e);if(r>.35){x.moveTo(i+r,y);x.arc(i,y,r,0,7)}}
  x.fill();x.fillRect(0,h-2,w,2)}};
 
 /* ---------- texturas vivas: trama, liquido y nube, un solo contexto WebGL ---------- */
-const tex=$$('.tex').map(e=>{const c=document.createElement('canvas');c.setAttribute('aria-hidden','true');e.append(c);const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255);return{e,c,x:c.getContext('2d'),m:+e.dataset.m,a:rgb(e.dataset.a),b:rgb(e.dataset.b),v:false,k:Math.random()*40}});
+const tex=$$('.tex').map(e=>{const c=document.createElement('canvas');c.setAttribute('aria-hidden','true');e.append(c);return{e,c,x:c.getContext('2d'),m:+e.dataset.m,a:[0,0,0],b:[0,0,0],v:false,k:Math.random()*40}});
+/* modo luminoso u obscuro: los lienzos toman sus colores de tema.css y se repintan si el aparato cambia de modo */
+const obscuro=matchMedia('(prefers-color-scheme:dark)'),color=(e,k)=>getComputedStyle(e).getPropertyValue(k).trim(),tema=()=>{const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255);for(const b of bordes){b.col=color(b.s,'--c');b.p=-1}for(const o of tex){o.a=rgb(color(o.e,'--a'));o.b=rgb(color(o.e,'--b'))}};
+tema();obscuro.addEventListener('change',tema);
 const lienzo=document.createElement('canvas'),gl=lienzo.getContext('webgl',{antialias:false,alpha:false,preserveDrawingBuffer:true});
 let pintaTex=()=>{};
 if(gl){
@@ -56,7 +59,7 @@ void main(){vec2 f=gl_FragCoord.xy,p=f/S;vec3 c;
 if(M<.5)c=mix(A,B,puntos(f,.78));
 else if(M<1.5){float v=sin(w(p*.95)*19.);c=mix(A,B,smoothstep(-.09,.09,v-.12-1.4*(1.-sube())));}
 else if(M<2.5)c=mix(A,B,smoothstep(.15,.85,w(p*.55)));
-else{float v=w(p*.6);c=mix(A,B,smoothstep(.2,.8,v)*sube());c=mix(c,A*.72,puntos(f,.6));}
+else{float v=w(p*.6);c=mix(A,B,smoothstep(.2,.8,v)*sube());c=mix(c,dot(A,vec3(.333))>.5?B:A*.72,puntos(f,.6));}
 gl_FragColor=vec4(c,1);}`;
 const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o},R=gl.createProgram();
 gl.attachShader(R,sh(gl.VERTEX_SHADER,'attribute vec2 p;void main(){gl_Position=vec4(p,0,1);}'));gl.attachShader(R,sh(gl.FRAGMENT_SHADER,F));gl.linkProgram(R);
@@ -91,7 +94,7 @@ const puntos=(k,W,H,g)=>{px.clearRect(0,0,W,H);px.beginPath();for(let j=0,y=0;y<
 const letrero=$('#paso-t'),trama=(hacer,desde=0,txt='')=>{if(ocupado){hacer();return}ocupado=true;const W=paso.width=innerWidth,H=paso.height=innerHeight,g=Math.max(24,W/30),A=desde?0:txt?560:430,B=txt?620:560;if(txt){letrero.firstChild.textContent=txt;letrero.style.color=({'#f5c400':'#1d0c16','#b3193a':'#f7c9c3','#f7c9c3':'#43163a','#43163a':'#f5c400'})[tintas[(nt)%4]];letrero.className='';void letrero.offsetWidth;letrero.className='va';setTimeout(()=>letrero.className='',1050)}let ok=false;const ya=()=>{if(!ok){ok=true;hacer()}};px.fillStyle=desde||tintas[nt++%4];if(!desde)paso.style.display='block';const t0=performance.now();setTimeout(ya,A+160);
  const f=()=>{const t=performance.now()-t0;if(t>=A)ya();if(t>A+B){paso.style.display='none';ocupado=false;return}puntos(d=>t<A?lim(t/A*1.65-d):1-lim((t-A)/B*1.65-d),W,H,g);requestAnimationFrame(f)};f()};
 /* entrada */
-{const raiz=document.documentElement,abre=()=>{paso.style.display='block';trama(()=>{},'#43163a');raiz.classList.remove('js')};const gi=$('#giro img');Promise.race([gi.decode().catch(()=>{}),new Promise(r=>setTimeout(r,1500))]).then(abre)}
+{const raiz=document.documentElement,abre=()=>{paso.style.display='block';trama(()=>{},color(raiz,'--telon'));raiz.classList.remove('js')};const gi=$('#giro img');Promise.race([gi.decode().catch(()=>{}),new Promise(r=>setTimeout(r,1500))]).then(abre)}
 
 /* ---------- navegacion ---------- */
 const llega=h=>{if(h==='#inicio')scrollTo({top:0,behavior:'instant'});else $(h).scrollIntoView({behavior:'instant'});tono()};
