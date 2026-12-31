@@ -59,7 +59,7 @@ window.PIEZAS=[
 {s:'modelado',sub:'fanart',t:'Superman',d:'Busto modelado desde cero, con trama de cómic',x:'Lo hice por gusto. Modelé el busto desde cero y le armé un sombreado con trama para que pareciera cómic impreso.',a:'m3/superman',m:[['Render',0],['Malla',1],['Vistas',[['m3/superman_p01.jpg','Frente'],['m3/superman_p02.jpg','Tres cuartos']]]]},
 {s:'modelado',sub:'fanart',t:'Hellboy',d:'Modelado, rig y ciclo de caminado',x:'Lo modelé completo, le hice el rig y lo puse a caminar, con un sombreado de cómic en rojo y negro.',a:'m3/hellboy',m:[['Animación','m3/hellboy_an.mp4'],['Malla',0],['Render','m3/hellboy_p01.jpg']]},
 {s:'modelado',sub:'fanart',t:'Stitch',d:'Modelado completo, con pelo',x:'Lo modelé completo y le hice el pelo.',a:'m3/stitch',m:[['Render',0],['Vistas',[['m3/stitch_p01.jpg','Frente'],['m3/stitch_p02.jpg','Tres cuartos'],['m3/stitch_p03.jpg','Espalda'],['m3/stitch_p04.jpg','Arriba'],['m3/stitch_p05.jpg','Detalle'],['m3/stitch_p06.jpg','Atrás']]]]},
-{s:'modelado',sub:'fanart',t:'MJ',d:'Cabeza en 3D con el pelo dibujado en 2D',x:'Esculpí la cabeza desde cero y le hice la textura pintada y la trama. El pelo va dibujado en 2D, encima del modelo. Es de un proyecto que se quedó enlatado.',m:[['Final','img/mj.jpg'],['Proceso',[['m3/mj_p1.jpg','La cabeza en 3D'],['img/mj.jpg','Con el pelo en 2D']]]]},
+{s:'modelado',sub:'fanart',t:'MJ',d:'Cabeza en 3D, con textura y pelo en 2D',x:'Esculpí la cabeza desde cero en 3D. La textura, la trama y también el pelo son 2D. Es de un proyecto que se quedó enlatado.',m:[['Final','img/mj.jpg'],['Proceso',[['m3/mj_p1.jpg','Textura y trama en 2D'],['img/mj.jpg','El pelo, también en 2D']]]]},
 /* props */
 {s:'modelado',sub:'props',t:'Cuphead',d:'De cuando empezaba en Blender',x:'La taza de Cuphead, con y sin humo. La hice para la universidad, cuando empezaba en Blender.',g:['img/taza.jpg','m3/tazah.jpg']},
 {s:'modelado',sub:'props',t:'Chipote',d:'De cuando empezaba en Blender',x:'El Chipote Chillón. Lo hice para la universidad, cuando empezaba en Blender.',g:['img/chipote.jpg','m3/chipote2.jpg']},
@@ -147,7 +147,7 @@ window.PIEZAS=[
 {s:'ilustracion',t:'Kendrick Lamar',d:'Retrato en blanco y negro',x:'Retrato de Kendrick Lamar en blanco y negro, con corona de espinas.',i:'img/kendrick.jpg'},
 {s:'ilustracion',t:'Bovem Luchador',d:'La mascota de mi marca, en 2D',x:'Bovem, la mascota de mi marca, en ilustración. Clip Studio Paint.',i:'img/bovem_luchador.jpg'},
 {s:'ilustracion',t:'Santa Luchador',d:'Santa Claus en versión lucha libre',i:'img/santaclaus.jpg'},
-{s:'ilustracion',t:'Luchador azul',d:'Lucha libre',i:'img/luchador_azul.jpg'},
+{s:'ilustracion',t:'Blue Demon gritando',d:'Lucha libre',i:'img/luchador_azul.jpg'},
 {s:'ilustracion',t:'Bamorcito en dibujo',d:'El personaje de mi art toy',x:'Bamorcito en ilustración. El art toy está en Artes plásticas. Clip Studio Paint.',i:'img/bamorcito2d.jpg'},
 {s:'ilustracion',t:'Me lleva el corto',d:'Cartel por encargo',i:'img/lleva.jpg',pos:'50% 8%'},
 {s:'ilustracion',t:'Deadpool y Wolverine luchadores',d:'Los dos en versión lucha libre',i:'img/dead.jpg'},
