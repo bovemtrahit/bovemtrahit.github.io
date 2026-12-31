@@ -59,7 +59,7 @@ window.PIEZAS=[
 {s:'modelado',sub:'fanart',t:'Superman',d:'Busto modelado desde cero, con trama de cómic',x:'Lo hice por gusto. Modelé el busto desde cero y le armé un sombreado con trama para que pareciera cómic impreso.',a:'m3/superman',m:[['Render',0],['Malla',1],['Vistas',[['m3/superman_p01.jpg','Frente'],['m3/superman_p02.jpg','Tres cuartos']]]]},
 {s:'modelado',sub:'fanart',t:'Hellboy',d:'Modelado, rig y ciclo de caminado',x:'Lo modelé completo, le hice el rig y lo puse a caminar, con un sombreado de cómic en rojo y negro.',a:'m3/hellboy',m:[['Animación','m3/hellboy_an.mp4'],['Malla',0],['Render','m3/hellboy_p01.jpg']]},
 {s:'modelado',sub:'fanart',t:'Stitch',d:'Modelado completo, con pelo',x:'Lo modelé completo y le hice el pelo.',a:'m3/stitch',m:[['Render',0],['Vistas',[['m3/stitch_p01.jpg','Frente'],['m3/stitch_p02.jpg','Tres cuartos'],['m3/stitch_p03.jpg','Espalda'],['m3/stitch_p04.jpg','Arriba'],['m3/stitch_p05.jpg','Detalle'],['m3/stitch_p06.jpg','Atrás']]]]},
-{s:'modelado',sub:'fanart',t:'MJ',d:'Cabeza en 3D, con textura y pelo en 2D',x:'Esculpí la cabeza desde cero en 3D. La textura, la trama y también el pelo son 2D. Es de un proyecto que se quedó enlatado.',m:[['Final','img/mj.jpg'],['Proceso',[['m3/mj_p1.jpg','Textura y trama en 2D'],['img/mj.jpg','El pelo, también en 2D']]]]},
+{s:'modelado',sub:'fanart',t:'MJ',d:'Busto 3D con trama de cómic y pelo',x:'Todo es 3D. Esculpí la cabeza desde cero y le hice la textura, la trama y el pelo. Es de un proyecto que se quedó enlatado. En Dibujo 2D está la versión ilustrada.',m:[['Render 3D','img/mj.jpg'],['Dibujo 2D','img/retrato.jpg'],['Proceso',[['m3/mj_p1.jpg','Cabeza, textura y trama'],['img/mj.jpg','Con el pelo']]]]},
 /* props */
 {s:'modelado',sub:'props',t:'Cuphead',d:'De cuando empezaba en Blender',x:'La taza de Cuphead, con y sin humo. La hice para la universidad, cuando empezaba en Blender.',g:['img/taza.jpg','m3/tazah.jpg']},
 {s:'modelado',sub:'props',t:'Chipote',d:'De cuando empezaba en Blender',x:'El Chipote Chillón. Lo hice para la universidad, cuando empezaba en Blender.',g:['img/chipote.jpg','m3/chipote2.jpg']},
@@ -160,7 +160,7 @@ window.PIEZAS=[
 {s:'ilustracion',t:'Rango',d:'Un personaje que me marcó',x:'Un personaje que me marcó. Con él practiqué línea y color en Clip Studio Paint.',i:'img/rango.jpg'},
 {s:'ilustracion',t:'El Oso',d:'Retrato y expresión. MediBang Paint',i:'img/oso.jpg'},
 {s:'ilustracion',t:'Luchador Astronauta',d:'Lucha libre en el espacio. MediBang Paint',i:'img/astro.jpg'},
-{s:'ilustracion',t:'Retrato',d:'Prueba de color y línea',i:'img/retrato.jpg'},
+{s:'ilustracion',t:'MJ en dibujo',d:'También lo hice en 3D',x:'MJ en ilustración, con trama de puntos y línea. La versión 3D está en Modelado 3D, en Fan art.',i:'img/retrato.jpg'},
 {s:'ilustracion',t:'Fishman',d:'Fan art de The Umbrella Academy',x:'Fan art de The Umbrella Academy. Clip Studio Paint.',i:'img/pez.jpg'},
 {s:'ilustracion',t:'Banana Cowboy',d:'Personaje original. Clip Studio Paint',i:'img/banana.jpg'},
 {s:'ilustracion',t:'El Santo y Blue Demon',d:'Lucha libre. MediBang Paint',i:'img/santo.jpg'},
