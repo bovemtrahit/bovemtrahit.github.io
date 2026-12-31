@@ -87,3 +87,4 @@ h1{color:var(--nombre)}.pres,.pista,#barra{color:var(--texto)}
 .ficha,.mas3 li{border-color:var(--raya)}.ficha b{color:var(--acc)}
 #otros .crb:hover{background:var(--ink);border-color:var(--ink);color:var(--c)}
 :focus-visible{outline-color:var(--foco)}#cjx:focus-visible,footer :focus-visible{outline-color:var(--oro)}
+.tex{background:var(--a)}
