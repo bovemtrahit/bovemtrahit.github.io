@@ -171,4 +171,11 @@ document.addEventListener('play',e=>{if(e.target.controls)document.querySelector
 
 /* la vista previa de Instagram avisa cuanto mide */
 addEventListener('message',e=>{if(e.origin!=='https://www.instagram.com')return;let d=e.data;try{if(typeof d==='string')d=JSON.parse(d)}catch{return}
-const f=[...document.querySelectorAll('iframe.ig')].find(i=>i.contentWindow===e.source),h=d&&d.type==='MEASURE'&&d.details&&+d.details.height;if(f&&h>200&&h<1400){f.style.aspectRatio='auto';f.style.height=Math.ceil(h)+'px'}});
+const f=[...document.querySelectorAll('iframe.ig')].find(i=>i.contentWindow===e.source),h=d&&d.type==='MEASURE'&&d.details&&+d.details.height;if(f&&h>200&&h<1400){f.style.height=Math.ceil(h)+'px';f.parentNode.classList.add('ok')}});
+
+/* un video que esta corriendo se pausa cuando lo dejas atras al deslizar */
+{const vistos=new WeakSet(),parte=v=>{const r=v.getBoundingClientRect(),a=Math.min(r.bottom,innerHeight)-Math.max(r.top,0);return a/Math.max(1,Math.min(r.height,innerHeight))};
+let pend=0;const mira=()=>{pend=0;document.querySelectorAll('video[controls]').forEach(v=>{if(v.paused){vistos.delete(v);return}
+ if(document.fullscreenElement||v.webkitDisplayingFullscreen||document.pictureInPictureElement===v)return;
+ const p=parte(v);if(p>=.6)vistos.add(v);else if(p<.4&&vistos.has(v)){vistos.delete(v);v.pause()}})},pide=()=>{pend||(pend=requestAnimationFrame(mira))};
+addEventListener('scroll',pide,{passive:true});addEventListener('resize',pide);document.addEventListener('play',e=>{if(e.target.controls)pide()},true)}
