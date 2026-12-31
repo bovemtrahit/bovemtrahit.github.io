@@ -36,3 +36,5 @@
 #fiesta canvas{z-index:2}#fiesta button{z-index:3}#fiesta b{z-index:1;left:0;right:0;top:max(3vh,72px);text-align:center;text-transform:uppercase;font-weight:850;font-size:min(17vw,15vh);line-height:.84;letter-spacing:-.012em;animation:late 1s ease-in-out infinite alternate}#fiesta b span:last-child{color:var(--rosa)}
 @keyframes late{to{transform:scale(1.045) rotate(-1deg)}}
 #fiesta button{right:14px;top:14px;width:48px;height:48px;border:2px solid #fff;border-radius:10px;background:#0008;color:#fff;font:700 22px/1 Archivo,sans-serif}
+
+.cvj{justify-content:center;margin-top:clamp(28px,5vw,56px)}
