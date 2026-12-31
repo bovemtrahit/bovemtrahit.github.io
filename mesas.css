@@ -63,3 +63,5 @@
 
 /* descripciones completas en el visor */
 @media(min-width:860px){#visor .pie{grid-template-columns:minmax(0,1fr) minmax(0,620px);gap:14px 48px}#vd{max-width:none}#vm video.co.alto{height:min(56svh,820px)}}
+
+.g.q .ca.an{grid-column:span 2}.g.q .ca.an .mm{aspect-ratio:2.07}

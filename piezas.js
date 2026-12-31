@@ -27,27 +27,29 @@
    e    credito corto, sale debajo de la descripcion
    cr   credito largo: pone el boton Creditos y abre el cajon (los textos estan al final, en CREDITOS)
    h    recorte con transparencia y  col  color de fondo, para las tarjetas con profundidad
+   an   1 para que la tarjeta salga ancha, para imagenes horizontales
    pos  que parte de la imagen se ve en la tarjeta:  '50% 17%'  (opcional)
    f    fila aparte dentro de la misma subseccion (opcional)
    r    segundo del demo reel donde sale (opcional)
    ============================================================ */
 window.PIEZAS=[
 /* ---------- MODELADO 3D ---------- */
-{s:'modelado',sub:'propios',gr:1,fo:'#373737',t:'Ratón',d:'Del corto Mi mente en el camino',x:'Personaje del corto Mi mente en el camino. Lo hice completo: concept art, modelado, textura pintada, rig y animación.',a:'m3/raton',m:[['Render',0],['Malla',1]]},
-{s:'modelado',sub:'propios',t:'Rata vieja',d:'Del corto Mi mente en el camino',x:'Del corto Mi mente en el camino. La diseñé, la modelé, le pinté la textura, le hice el rig y la animé.',a:'m3/rata',m:[['Render',0],['Malla',1]]},
-{s:'modelado',sub:'propios',t:'Cuervo',d:'Del corto Mi mente en el camino',x:'Del corto Mi mente en el camino. Lo diseñé, lo modelé, le pinté la textura, le hice el rig y lo animé.',a:'m3/cuervo',m:[['Render',0],['Malla',1]]},
-{s:'modelado',sub:'propios',t:'Ratón búho',d:'Del corto Mi mente en el camino, con ojos en las alas',x:'También sale en Mi mente en el camino. Sus alas llevan pintados unos ojos.',a:'m3/buho',m:[['Render',0],['Malla',1]]},
+{s:'modelado',sub:'propios',gr:1,fo:'#373737',t:'Ratón',d:'Del corto Mi mente en el camino',x:'Personaje del corto Mi mente en el camino. Lo hice completo: concept art, modelado, textura pintada, rig y animación.',a:'m3/raton',m:[['Render',0],['Malla',1],['Poses',[['m3/raton_q1.jpg','Corriendo'],['m3/raton_q2.jpg','De cabeza']]],['Elenco','m3/mente_elenco.jpg']]},
+{s:'modelado',sub:'propios',t:'Rata vieja',d:'Del corto Mi mente en el camino',x:'Del corto Mi mente en el camino. La diseñé, la modelé, le pinté la textura, le hice el rig y la animé.',a:'m3/rata',m:[['Render',0],['Malla',1],['Elenco','m3/mente_elenco.jpg']]},
+{s:'modelado',sub:'propios',t:'Cuervo',d:'Del corto Mi mente en el camino',x:'Del corto Mi mente en el camino. Lo diseñé, lo modelé, le pinté la textura, le hice el rig y lo animé.',a:'m3/cuervo',m:[['Render',0],['Malla',1],['Elenco','m3/mente_elenco.jpg']]},
+{s:'modelado',sub:'propios',t:'Ratón búho',d:'Del corto Mi mente en el camino, con ojos en las alas',x:'También sale en Mi mente en el camino. Sus alas llevan pintados unos ojos.',a:'m3/buho',m:[['Render',0],['Malla',1],['Elenco','m3/mente_elenco.jpg']]},
 {s:'modelado',sub:'propios',t:'Bovem',d:'La mascota de mi marca',x:'Es la mascota de mi marca, Bovem Trahit. Lo modelé, le puse pelo y lo animé.',a:'m3/bovem',m:[['Animación','m3/bovem_an.mp4'],['Malla',0],['Render','img/bovem.jpg']],r:52},
 {s:'modelado',sub:'propios',t:'Bootlem en 3D',d:'El modelo del que salió el art toy',x:'De aquí salió el art toy. Lo modelé para ver cómo iba a quedar y para imprimirlo en 3D. Se gira al arrastrarlo.',g:['img/boot0.jpg','img/boot1.jpg','img/boot2.jpg','img/boot3.jpg'],r:80.6},
 {s:'modelado',sub:'propios',t:'Lata Ansiosa',d:'Sale en El Diablo está en los detalles',x:'Sale en el corto El Diablo está en los detalles. Parece un títere, pero es un modelo 3D dentro de una escena con actores.',a:'m3/lata',m:[['Render',0],['Malla',1],['Clay',2]]},
-{s:'modelado',sub:'propios',gr:1,fo:'#3e3e3e',t:'Diablito',d:'Sale en El Diablo está en los detalles. Parece títere, pero es 3D',x:'El Diablito del corto El Diablo está en los detalles. Parece un títere de fieltro, pero es un modelo 3D dentro de una escena con actores.',a:'m3/diablito',m:[['Render',0],['Malla',1],['Clay',2]]},
 {s:'modelado',sub:'propios',t:'Saturno',d:'Jefe del videojuego Racoonaisance',x:'Jefe de Racoonaisance, sacado de la pintura de Goya. Lo modelé, lo texturicé, le hice el rig y todas sus animaciones, y pinté el fondo y los objetos de su nivel.',a:'m3/saturno',m:[['Animación','m3/saturno_an.mp4'],['Malla',0],['Vistas',[['m3/saturno_p01.jpg','Modelo completo'],['m3/saturno_p02.jpg','En su escenario']]]]},
 {s:'modelado',sub:'propios',t:'Autorretrato',d:'Mis rasgos, exagerados',x:'Una caricatura mía. Exageré mis rasgos y practiqué piel y ojos. En Proceso se ve cómo cambió desde la cabeza base.',a:'m3/yo',m:[['Render',0],['Malla',1],['Proceso',[['m3/yo_p01.jpg','Cabeza base'],['m3/yo_p02.jpg','Gesto y prueba de color'],['m3/yo_p03.jpg','Ojos, lentes y piel'],['m3/yo_p04.jpg','Render final']]]]},
+{s:'modelado',sub:'propios',gr:1,fo:'#3e3e3e',t:'Diablito',d:'Sale en El Diablo está en los detalles. Parece títere, pero es 3D',x:'El Diablito del corto El Diablo está en los detalles. Parece un títere de fieltro, pero es un modelo 3D dentro de una escena con actores.',a:'m3/diablito',m:[['Render',0],['Malla',1],['Clay',2]]},
 {s:'modelado',sub:'propios',gr:1,fo:'#b9b9b9',t:'JengToy',d:'El primer art toy que diseñé',x:'El primer art toy que diseñé, para la clase de Polímeros y compuestos en la IBERO Puebla. Sale del jenglot, una momia chiquita del folclor de Indonesia. La idea: un juguete de los 80 relleno de huesos y órganos. No se fabricó, se quedó en 3D.',m:[['Vistas',[['m3/jengtoy_v1.jpg','Frente'],['m3/jengtoy_v2.jpg','Perfil'],['m3/jengtoy_v3.jpg','Atrás'],['m3/jengtoy_v4.jpg','Otro perfil']]],['Pose',[['m3/jengtoy_q1.jpg','Frente'],['m3/jengtoy_q2.jpg','Perfil'],['m3/jengtoy_q3.jpg','Atrás'],['m3/jengtoy_q4.jpg','Otro perfil']]],['Bocetos',[['m3/jengtoy_b1.jpg','Ideas para poses'],['m3/jengtoy_b2.jpg','Hoja de giro']]]]},
+{s:'modelado',sub:'propios',gr:1,fo:'#3c3c3c',t:'Beat ’em up',d:'Conceptos de personajes para un videojuego',x:'Conceptos de personajes para un videojuego de peleas callejeras, un beat ’em up: un campesino, un luchador, un perro y un charro.',m:[['Render','m3/beatemup.jpg']]},
 {s:'modelado',sub:'propios',t:'Cráneo con vela',d:'Asset para videojuego, con textura pintada a mano',x:'Lo esculpí en digital y le pinté la textura a mano. Lo hice como asset para un videojuego.',a:'m3/craneo',m:[['Render','m3/craneo_p01.jpg'],['Malla',0],['Vistas',[['m3/craneo_p02.jpg','Frente'],['m3/craneo_p03.jpg','Tres cuartos'],['m3/craneo_p04.jpg','Lado'],['m3/craneo_p05.jpg','Arriba']]]]},
-{s:'modelado',sub:'propios',t:'Mono mago',d:'Hecho por gusto, con rig',x:'Un mago con báculo de plátano. Lo hice por gusto: modelado, rig y un sombreado que lo hace ver de cómic.',a:'m3/mono',m:[['Giro',0]]},
-{s:'modelado',sub:'propios',t:'Caballero',d:'Hecho por gusto, con rig',x:'Un caballero con capa y armadura. Lo hice por gusto: modelado, rig y sombreado de cómic.',a:'m3/caballero',m:[['Giro',0]]},
-{s:'modelado',sub:'propios',t:'Skelly',d:'Hecho por gusto, con rig',x:'Un esqueleto con camisa y fajín. Lo hice por gusto: modelado, rig y sombreado de cómic.',a:'m3/skelly',m:[['Giro',0]]},
+{s:'modelado',sub:'propios',t:'Mono mago',d:'Hecho por gusto, con rig',x:'Un mago con báculo de plátano. Lo hice por gusto: modelado, rig y un sombreado que lo hace ver de cómic. Es del mismo proyecto que Caballero y Skelly.',a:'m3/mono',m:[['Giro',0],['Grupo','m3/trio.jpg']]},
+{s:'modelado',sub:'propios',t:'Caballero',d:'Hecho por gusto, con rig',x:'Un caballero con capa y armadura. Lo hice por gusto: modelado, rig y sombreado de cómic. Es del mismo proyecto que Mono mago y Skelly.',a:'m3/caballero',m:[['Giro',0],['Grupo','m3/trio.jpg']]},
+{s:'modelado',sub:'propios',t:'Skelly',d:'Hecho por gusto, con rig',x:'Un esqueleto con camisa y fajín. Lo hice por gusto: modelado, rig y sombreado de cómic. Es del mismo proyecto que Caballero y Mono mago.',a:'m3/skelly',m:[['Giro',0],['Grupo','m3/trio.jpg']]},
 /* fan art */
 {s:'modelado',sub:'fanart',gr:1,fo:'#695c53',t:'Link',d:'Un busto 3D que parece ilustración',x:'Esculpí la cabeza desde cero y le pinté la textura a mano, porque quería que un modelo 3D se viera como ilustración. En Proceso están los 12 pasos.',a:'m3/link',m:[['Render',0],['Malla',1],['UV','m3/link_uv.jpg'],['Proceso',[['m3/link_p01.jpg','Cabeza base'],['m3/link_p02.jpg','Orejas y color'],['m3/link_p03.jpg','Pintura de la piel'],['m3/link_p04.jpg','Líneas y sombras'],['m3/link_p05.jpg','Ojos'],['m3/link_p06.jpg','Boceto del cabello'],['m3/link_p07.jpg','Primer cabello'],['m3/link_p08.jpg','Mechones'],['m3/link_p09.jpg','Coleta'],['m3/link_p10.jpg','Aretes y contorno'],['m3/link_p11.jpg','Cabello con textura'],['m3/link_p12.jpg','Render final']]]],r:52},
 {s:'modelado',sub:'fanart',t:'Darth Maul',d:'Esculpido desde cero y pintado a mano',x:'Esculpí la cabeza desde cero y le pinté la textura a mano, con la misma idea que Link: que el 3D se viera como ilustración.',a:'m3/maul',m:[['Render',0],['Malla',1],['UV','m3/maul_uv.jpg'],['Proceso',[['m3/maul_p01.jpg','Escultura'],['m3/maul_p02.jpg','Textura pintada'],['m3/maul_p03.jpg','Contorno'],['m3/maul_p04.jpg','Ojos y render final']]]]},
@@ -57,7 +59,7 @@ window.PIEZAS=[
 {s:'modelado',sub:'fanart',t:'Superman',d:'Busto modelado desde cero, con trama de cómic',x:'Lo hice por gusto. Modelé el busto desde cero y le armé un sombreado con trama para que pareciera cómic impreso.',a:'m3/superman',m:[['Render',0],['Malla',1],['Vistas',[['m3/superman_p01.jpg','Frente'],['m3/superman_p02.jpg','Tres cuartos']]]]},
 {s:'modelado',sub:'fanart',t:'Hellboy',d:'Modelado, rig y ciclo de caminado',x:'Lo modelé completo, le hice el rig y lo puse a caminar, con un sombreado de cómic en rojo y negro.',a:'m3/hellboy',m:[['Animación','m3/hellboy_an.mp4'],['Malla',0],['Render','m3/hellboy_p01.jpg']]},
 {s:'modelado',sub:'fanart',t:'Stitch',d:'Modelado completo, con pelo',x:'Lo modelé completo y le hice el pelo.',a:'m3/stitch',m:[['Render',0],['Vistas',[['m3/stitch_p01.jpg','Frente'],['m3/stitch_p02.jpg','Tres cuartos'],['m3/stitch_p03.jpg','Espalda'],['m3/stitch_p04.jpg','Arriba'],['m3/stitch_p05.jpg','Detalle'],['m3/stitch_p06.jpg','Atrás']]]]},
-{s:'modelado',sub:'fanart',t:'MJ',d:'Busto con textura pintada y trama',x:'Esculpí la cabeza desde cero y le hice la textura pintada y la trama. Es de un proyecto que se quedó enlatado.',i:'img/mj.jpg'},
+{s:'modelado',sub:'fanart',t:'MJ',d:'Cabeza en 3D con el pelo dibujado en 2D',x:'Esculpí la cabeza desde cero y le hice la textura pintada y la trama. El pelo va dibujado en 2D, encima del modelo. Es de un proyecto que se quedó enlatado.',m:[['Final','img/mj.jpg'],['Proceso',[['m3/mj_p1.jpg','La cabeza en 3D'],['img/mj.jpg','Con el pelo en 2D']]]]},
 /* props */
 {s:'modelado',sub:'props',t:'Cuphead',d:'De cuando empezaba en Blender',x:'La taza de Cuphead, con y sin humo. La hice para la universidad, cuando empezaba en Blender.',g:['img/taza.jpg','m3/tazah.jpg']},
 {s:'modelado',sub:'props',t:'Chipote',d:'De cuando empezaba en Blender',x:'El Chipote Chillón. Lo hice para la universidad, cuando empezaba en Blender.',g:['img/chipote.jpg','m3/chipote2.jpg']},
@@ -139,13 +141,19 @@ window.PIEZAS=[
 {s:'ilustracion',t:'Vaca Punk',d:'De la misma serie que Simio Punk',x:'Serie de animales punk con Simio Punk, Vaca Punk y Mapache Punk. Clip Studio Paint.',i:'img/vaca.jpg'},
 {s:'ilustracion',t:'Mapache Punk',d:'De la misma serie que Simio Punk',x:'Serie de animales punk con Simio Punk, Vaca Punk y Mapache Punk. Clip Studio Paint.',i:'img/mapache.jpg'},
 {s:'ilustracion',t:'Blue Demon',d:'Lucha libre. Clip Studio Paint',i:'img/demon.jpg',r:71.6},
+{s:'ilustracion',t:'Gorillaz',d:'Fan art',x:'Fan art de Gorillaz.',i:'img/gorillaz.jpg',pos:'50% 6%'},
+{s:'ilustracion',t:'Supergirl',d:'Fan art',x:'Fan art de Supergirl, montada en una bestia que baja la colina.',i:'img/supergirl.jpg',pos:'50% 6%'},
+{s:'ilustracion',t:'Autorretrato con calavera',d:'La muerte recargada en mi hombro',i:'img/auto_calavera.jpg'},
+{s:'ilustracion',t:'Kendrick Lamar',d:'Retrato en blanco y negro',x:'Retrato de Kendrick Lamar en blanco y negro, con corona de espinas.',i:'img/kendrick.jpg'},
 {s:'ilustracion',t:'Bovem Luchador',d:'La mascota de mi marca, en 2D',x:'Bovem, la mascota de mi marca, en ilustración. Clip Studio Paint.',i:'img/bovem_luchador.jpg'},
 {s:'ilustracion',t:'Santa Luchador',d:'Santa Claus en versión lucha libre',i:'img/santaclaus.jpg'},
+{s:'ilustracion',t:'Luchador azul',d:'Lucha libre',i:'img/luchador_azul.jpg'},
 {s:'ilustracion',t:'Bamorcito en dibujo',d:'El personaje de mi art toy',x:'Bamorcito en ilustración. El art toy está en Artes plásticas. Clip Studio Paint.',i:'img/bamorcito2d.jpg'},
 {s:'ilustracion',t:'Me lleva el corto',d:'Cartel por encargo',i:'img/lleva.jpg',pos:'50% 8%'},
 {s:'ilustracion',t:'Deadpool y Wolverine luchadores',d:'Los dos en versión lucha libre',i:'img/dead.jpg'},
 {s:'ilustracion',t:'Mictlán',d:'El viaje de los muertos. Clip Studio Paint',i:'img/mictlan.jpg',pos:'50% 8%',r:71.6},
 {s:'ilustracion',t:'Autorretrato verde',d:'Prueba de color y línea. Clip Studio Paint',i:'img/auto2.jpg',r:71.6},
+{s:'ilustracion',t:'Año Nuevo 2026',d:'Autorretrato',x:'Autorretrato de Año Nuevo 2026.',i:'img/auto_2026.jpg'},
 {s:'ilustracion',t:'Sunset Punk Genesis',d:'Portada alterna para el músico Tenma',i:'img/sunset.jpg',pos:'50% 38%'},
 {s:'ilustracion',t:'Simi',d:'Humor y cultura pop mexicana',i:'img/simi.jpg'},
 {s:'ilustracion',t:'Bojack',d:'Un personaje que me marcó',i:'img/bojack.jpg'},
@@ -166,6 +174,7 @@ window.PIEZAS=[
 {s:'ilustracion',t:'Michigan',d:'Práctica de luz y color',i:'img/michigan.jpg'},
 {s:'ilustracion',t:'Obi-Wan',d:'Práctica de retrato y luz',i:'img/obi.jpg'},
 {s:'ilustracion',t:'Jim',d:'Práctica de retrato y expresión',i:'img/jim.jpg'},
+{s:'ilustracion',t:'Una papota más',d:'Fan art con Mordecai y Rigby',i:'img/papota.jpg',an:1},
 
 /* ---------- ARTES PLASTICAS ---------- (Bamorcito y Bootlem tienen su propio bloque) */
 {s:'plasticas',t:'Bamorcito',d:'Art toy intervenido a mano. Design Week Puebla 2026',x:'Art toy sobre una figura Barroquito, intervenido a mano con plastilina epóxica, aerosol y acrílico. Se expuso en Design Week Puebla 2026.',i:'img/b5.jpg',r:76.6,propio:1},
