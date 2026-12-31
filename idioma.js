@@ -19,6 +19,7 @@ if(L==='en'){
  const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName)||n.parentNode.closest('[data-idi]')?2:1}),N=[];while(w.nextNode())N.push(w.currentNode);
  for(const n of N){const s=n.data;/^\s*[\wáéíóúñ ,.&]+ y [\w ]+\s*$/i.test(s)&&!(s.trim()in EN)&&n.previousSibling&&n.previousSibling.nodeName==='B'?n.data=s.replace(/ y (?=\w+\s*\w*\s*$)/,' and '):n.data=T(s)}
  for(const a of['aria-label','alt','title'])document.querySelectorAll('['+a+']').forEach(e=>{const s=e.getAttribute(a);if(s&&!e.closest('[data-idi]'))e.setAttribute(a,T(s))});
+ document.querySelectorAll('[data-cv]').forEach(e=>e.href='cv/Fernando_del_Rio_CV_3D_Artist_EN.pdf');
  document.documentElement.lang='en';document.title='Fernando del Río (Bovem Trahit), multimedia designer and 3D artist';
  const d=document.querySelector('meta[name=description]');if(d)d.content='Portfolio of Fernando del Río (Bovem Trahit), multimedia designer in Puebla, Mexico: 3D modeling, 3D and 2D animation, character design, illustration and video games.';
  if(pide==='en'){const c=document.querySelector('link[rel=canonical]');if(c)c.href='https://bovemtrahit.github.io/?lang=en'}
