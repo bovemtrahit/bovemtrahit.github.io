@@ -1,71 +1,67 @@
 /* Modo luminoso y modo obscuro. Se elige solo, segun el aparato o el navegador.
-   Cada bloque lleva data-c="nombre" y aqui tiene su par de colores:
+   Los colores fuertes (rojo, amarillo, morado, magenta, guinda) viven en los dos modos;
+   lo que mas cambia son los fondos neutros: crema de dia, negro de noche.
+   Cada bloque lleva data-c="nombre" y aqui tiene sus colores:
    --c fondo, --ink texto, --acc acento, --a y --b los dos colores de la trama de portada.
    Los lienzos de sitio.js leen estos mismos valores, por eso van en hexadecimal. */
 
+/* ---------- los dos modos ---------- */
+[data-c=anim3d]{--c:#b3193a;--a:#b3193a;--b:#43163a}
+[data-c=ilus]{--c:#43163a;--a:#43163a;--b:#b3193a}
+[data-c=pers]{--c:#f5c400;--a:#f5c400;--b:#b3193a}
+[data-c=plas]{--c:#7a1f2c;--a:#7a1f2c;--b:#c0293a}
+[data-c=juegos]{--c:#120a10;--a:#120a10;--b:#f5c400}
+[data-c=rep]{--c:#b3193a;--a:#b3193a;--b:#43163a}
+[data-c=m-varado]{--c:#43163a;--ink:#fff;--acc:#f5c400}
+[data-c=p-tiktok]{--c:#4d1038;--ink:#fff;--acc:#f5c400}
+[data-c=pl-bamor]{--c:#7a1f2c;--ink:#f7c9c3;--acc:#f5c400}
+[data-c=r-obra]{--c:#b3193a;--ink:#fff;--acc:#f5c400}
+[data-c=pie]{--c:#000000;--ink:#fff;--acc:#f5c400}
+/* bloques de color obscuro: botones y rayas claras, tambien de dia */
+[data-c=m-varado],[data-c=p-tiktok],[data-c=pl-bamor],[data-c=r-obra],[data-c=pie]{--act:#f5c400;--act2:#1d0c16;--toca:#ffffff26;--raya:#fff3;--foco:#f5c400}
+
 /* ---------- luminoso ---------- */
 :root{color-scheme:light dark;
---pared:#f7c9c3;--suelo:#f4ede4;--nombre:#b3193a;--texto:#1d0c16;
---mesa:#f4ede4;--lista:#f7c9c3;--acc:#b3193a;--raya:#0003;--toca:#0000001a;--act:#b3193a;--act2:#fff;
+--pared:#f7c9c3;--suelo:#f5c400;--nombre:#b3193a;--texto:#1d0c16;
+--mesa:#f5c400;--lista:#f7c9c3;--acc:#b3193a;--raya:#0003;--toca:#0000001a;--act:#b3193a;--act2:#fff;
 --foco:#43163a;--telon:#f7c9c3;--telon2:#43163a;--caja:#f4ede4;--est:#b3193a}
 body{background:var(--pared);color:var(--texto)}
 #inicio{--a:#f7c9c3;--b:#f5b8a0}
 [data-c=modelado]{--c:#f4ede4;--a:#f4ede4;--b:#17101a}
 [data-c=m-propios]{--c:#f4ede4;--ink:#1d0c16;--acc:#b3193a}
-[data-c=m-varado]{--c:#f7c9c3;--ink:#1d0c16;--acc:#7a1f2c}
-[data-c=m-sets]{--c:#f4ede4;--ink:#1d0c16;--acc:#b3193a}
-[data-c=anim3d]{--c:#b3193a;--a:#b3193a;--b:#f7c9c3}
+[data-c=m-sets]{--c:#f7c9c3;--ink:#1d0c16;--acc:#7a1f2c}
 [data-c=a3-obra]{--c:#f4ede4;--ink:#1d0c16;--acc:#b3193a}
 [data-c=anim2d]{--c:#f7c9c3;--a:#f7c9c3;--b:#b3193a}
 [data-c=a2-obra]{--c:#f7c9c3;--ink:#1d0c16;--acc:#7a1f2c}
-[data-c=ilus]{--c:#f4ede4;--a:#f4ede4;--b:#f5c400}
 [data-c=il-obra]{--c:#f4ede4;--ink:#1d0c16;--acc:#b3193a}
-[data-c=pers]{--c:#f5c400;--a:#f5c400;--b:#b3193a}
 [data-c=p-gaten]{--c:#f5c400;--ink:#1d0c16;--acc:#7a1f2c}
-[data-c=p-tiktok]{--c:#f7c9c3;--ink:#1d0c16;--acc:#7a1f2c}
-[data-c=plas]{--c:#f4ede4;--a:#f4ede4;--b:#b3193a}
-[data-c=pl-bamor]{--c:#f4ede4;--ink:#1d0c16;--acc:#b3193a}
 [data-c=pl-boot]{--c:#f7c9c3;--ink:#1d0c16;--acc:#4d1038}
-[data-c=juegos]{--c:#f5c400;--a:#f5c400;--b:#f4ede4}
 [data-c=j-obra]{--c:#f4ede4;--ink:#1d0c16;--acc:#b3193a}
-[data-c=rep]{--c:#b3193a;--a:#b3193a;--b:#f7c9c3}
-[data-c=r-obra]{--c:#f7c9c3;--ink:#1d0c16;--acc:#7a1f2c}
 [data-c=otros]{--c:#f5c400;--ink:#1d0c16;--acc:#7a1f2c}
 [data-c=yo]{--c:#f4ede4;--ink:#1d0c16;--acc:#b3193a}
-[data-c=pie]{--c:#000000;--ink:#fff;--acc:#f5c400}
-.c2,.c6{--k:#4d1038;--f:#f7c9c3}.c5{--k:#7a1f2c;--f:#f4ede4}.c4{--k:#43163a;--f:#f5c400}
 
 /* ---------- obscuro ---------- */
 @media(prefers-color-scheme:dark){
 :root{--pared:#7a1f2c;--suelo:#43163a;--nombre:#f7c9c3;--texto:#fff;
---mesa:#17101a;--lista:#43163a;--acc:#f5c400;--raya:#fff3;--toca:#ffffff26;--act:#f5c400;--act2:#1d0c16;
+--mesa:#17101a;--lista:#b3193a;--acc:#f5c400;--raya:#fff3;--toca:#ffffff26;--act:#f5c400;--act2:#1d0c16;
 --foco:#f5c400;--telon:#43163a;--telon2:#f7c9c3;--caja:#1d0c16;--est:#ffffff}
 #inicio{--a:#96242f;--b:#4f1737}
-[data-c=modelado]{--c:#17101a;--a:#17101a;--b:#7a1f2c}
+[data-c=modelado]{--c:#17101a;--a:#17101a;--b:#b3193a}
 [data-c=m-propios]{--c:#17101a;--ink:#f4ede4;--acc:#f5c400}
-[data-c=m-varado]{--c:#43163a;--ink:#fff;--acc:#f5c400}
 [data-c=m-sets]{--c:#120a10;--ink:#f3e4e2;--acc:#f5c400}
-[data-c=anim3d]{--c:#b3193a;--a:#b3193a;--b:#43163a}
 [data-c=a3-obra]{--c:#120a10;--ink:#f3e4e2;--acc:#f5c400}
-[data-c=anim2d]{--c:#4d1038;--a:#4d1038;--b:#b3193a}
-[data-c=a2-obra]{--c:#4d1038;--ink:#fff;--acc:#f5c400}
-[data-c=ilus]{--c:#43163a;--a:#43163a;--b:#b3193a}
+[data-c=anim2d]{--c:#4d1038;--a:#4d1038;--b:#f7c9c3}
+[data-c=a2-obra]{--c:#4d1038;--ink:#fff;--acc:#f7c9c3}
 [data-c=il-obra]{--c:#43163a;--ink:#fff;--acc:#f5c400}
-[data-c=pers]{--c:#1d0c16;--a:#1d0c16;--b:#b3193a}
-[data-c=p-gaten]{--c:#1d0c16;--ink:#f3e4e2;--acc:#f5c400}
-[data-c=p-tiktok]{--c:#4d1038;--ink:#fff;--acc:#f5c400}
-[data-c=plas]{--c:#7a1f2c;--a:#7a1f2c;--b:#c0293a}
-[data-c=pl-bamor]{--c:#7a1f2c;--ink:#f7c9c3;--acc:#f5c400}
+[data-c=p-gaten]{--c:#b3193a;--ink:#fff;--acc:#f5c400}
 [data-c=pl-boot]{--c:#43163a;--ink:#fff;--acc:#f5c400}
-[data-c=juegos]{--c:#120a10;--a:#120a10;--b:#f5c400}
 [data-c=j-obra]{--c:#120a10;--ink:#f3e4e2;--acc:#f5c400}
-[data-c=rep]{--c:#b3193a;--a:#b3193a;--b:#43163a}
-[data-c=r-obra]{--c:#7a1f2c;--ink:#fff;--acc:#f5c400}
-[data-c=otros]{--c:#1d0c16;--ink:#f3e4e2;--acc:#f5c400}
-[data-c=yo]{--c:#43163a;--ink:#fff;--acc:#f5c400}
-.c2,.c3,.c6{--k:#f7c9c3;--f:#4d1038}.c5{--k:#f4ede4;--f:#7a1f2c}.c4,.c7{--k:#f5c400;--f:#1d0c16}
+[data-c=otros]{--c:#43163a;--ink:#fff;--acc:#f5c400}
+[data-c=yo]{--c:#17101a;--ink:#f4ede4;--acc:#f5c400}
+.c1,.c3{--k:#f5c400;--f:#1d0c16}
 .va2 a{background:var(--rosa);color:#4d1038}.va2 a:hover{background:var(--oro)}
 .hg.a .ic{background:var(--rosa);color:var(--mora)}
+#otros .igt{background:#4d1038}
 }
 
 /* ---------- lo que cambia con el modo ---------- */
@@ -88,3 +84,8 @@ h1{color:var(--nombre)}.pres,.pista,#barra{color:var(--texto)}
 #otros .crb:hover{background:var(--ink);border-color:var(--ink);color:var(--c)}
 :focus-visible{outline-color:var(--foco)}#cjx:focus-visible,footer :focus-visible{outline-color:var(--oro)}
 .tex{background:var(--a)}
+/* de dia el piso de la portada y el reel son amarillos: ahi el amarillo de los botones cambia a morado y rojo */
+@media not all and (prefers-color-scheme:dark){
+#inicio .btn:not(.b){background:var(--mora);border-color:var(--mora);color:var(--oro)}
+#reel{--acc:#7a1f2c}.saltos [aria-current=true]{background:var(--rojo);color:#fff}
+}
