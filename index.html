@@ -10,6 +10,9 @@
 <meta property="og:description" content="Modelado 3D, animación 3D y 2D, ilustración, diseño de personajes, artes plásticas y videojuegos.">
 <meta property="og:url" content="https://bovemtrahit.github.io/">
 <link rel="canonical" href="https://bovemtrahit.github.io/">
+<link rel="alternate" hreflang="es" href="https://bovemtrahit.github.io/">
+<link rel="alternate" hreflang="en" href="https://bovemtrahit.github.io/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://bovemtrahit.github.io/">
 <meta name="google-site-verification" content="7kUuuHLYbrdTZhhTtLoRKAnEU3deS61Ye7yM5Zhxr5Y">
 <meta property="og:image" content="https://bovemtrahit.github.io/img/poster.jpg">
 <meta property="og:type" content="profile">
@@ -23,7 +26,8 @@
 <link rel="stylesheet" href="sitio.css?v=18">
 <link rel="stylesheet" href="efectos.css?v=5">
 <link rel="stylesheet" href="mesas.css?v=6">
-<link rel="stylesheet" href="tema.css?v=3">
+<link rel="stylesheet" href="extras.css?v=1">
+<link rel="stylesheet" href="tema.css?v=4">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f7c9c3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#7a1f2c" media="(prefers-color-scheme: dark)">
@@ -32,11 +36,11 @@
 <body>
 <div id="grano" aria-hidden="true"></div><canvas id="paso" aria-hidden="true"></canvas>
 
-<div id="barra"><a class="lg" href="#inicio" aria-label="Bovem Trahit, ir al inicio"><span class="k">Bovem</span><span class="x">Trahit</span></a><a class="btn" href="#reel">Reel</a><button id="abre" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button></div>
+<div id="barra"><a class="lg" href="#inicio" aria-label="Bovem Trahit, ir al inicio"><span class="k">Bovem</span><span class="x">Trahit</span></a><a class="btn" href="#reel">Reel</a><button id="son" aria-pressed="false" aria-label="Prender sonidos"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="r" d="M3 9.500v5h4l5 4v-13l-5 4z"/><path class="o" d="M15.500 9a4 4 0 010 6M18.300 6.500a8 8 0 010 11"/><path class="n" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button><button id="abre" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button></div>
 <nav id="menu" data-lenis-prevent aria-label="Secciones" inert>
 <div class="fotos" aria-hidden="true"><img alt=""><img alt=""><img alt=""><img alt=""></div>
 <div><ul class="gr"><li><a href="#modelado" data-s="modelado">Modelado 3D</a></li><li><a href="#animacion3d" data-s="animacion3d">Animación 3D</a></li><li><a href="#animacion2d" data-s="animacion2d">Animación 2D</a></li><li><a href="#ilustracion" data-s="ilustracion">Ilustración 2D</a></li><li><a href="#personajes" data-s="personajes">Diseño de personajes</a></li><li><a href="#plasticas" data-s="plasticas">Artes plásticas</a></li><li><a href="#videojuegos" data-s="videojuegos">Videojuegos</a></li><li><a href="#repentinas" data-s="repentinas">Repentinas</a></li></ul>
-<div class="ch"><a href="#inicio">Inicio</a><a href="#reel">Demo reel</a><a href="#otros">Otros proyectos</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></div></div>
+<div class="ch"><a href="#inicio">Inicio</a><a href="#mejor">Lo mejor en 1 minuto</a><a href="#reel">Demo reel</a><a href="#otros">Otros proyectos</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a><a data-idi href="?lang=en" lang="en" hreflang="en">English</a></div></div>
 </nav>
 
 <div id="apila">
@@ -44,7 +48,7 @@
 <div class="tex" data-m="2"></div><div class="piso"></div>
 <h1 aria-label="Fernando del Río"><span class="n1" aria-hidden="true"><i>Fernando</i></span><span class="n2" aria-hidden="true"><i>del</i></span><span class="n3" aria-hidden="true"><i>Río</i></span></h1>
 <div id="giro" tabindex="0" role="img" aria-label="Bamorcito, art toy guinda con corazón rojo y cejas amarillas. Gíralo con las flechas del teclado."><img class="on" src="img/giro1.webp" alt="" draggable="false"><img src="img/giro0.webp" alt="" draggable="false"><img src="img/giro2.webp" alt="" draggable="false"><img src="img/giro3.webp" alt="" draggable="false"><img src="img/giro4.webp" alt="" draggable="false"><img src="img/giro5.webp" alt="" draggable="false"><img src="img/giro6.webp" alt="" draggable="false"><canvas id="boceto" width="540" height="600"></canvas></div>
-<div class="pres"><p>Diseñador multimedia en Puebla. Modelo, animo, dibujo y esculpo personajes con carácter.</p><div class="cta"><a class="btn" href="#secciones">Ver portafolio</a><a class="btn b" href="#contacto">Escríbeme</a></div></div>
+<div class="pres"><p>Diseñador multimedia en Puebla. Modelo, animo, dibujo y esculpo personajes con carácter.</p><div class="cta"><a class="btn" href="#mejor">Lo mejor en 1 minuto</a><a class="btn b" href="#contacto">Escríbeme</a></div></div>
 <p class="pista">Bamorcito, mi art toy. Arrástralo para girarlo.</p>
 </header>
 
@@ -58,7 +62,13 @@
 
 <div id="cinta" aria-hidden="true"><div></div><div></div></div>
 
-<section id="secciones"><div class="in"><h2 class="sub k">Portafolio</h2><ul id="indice"></ul></div></section>
+<section id="mejor" data-c="mejor" aria-label="Lo mejor en 1 minuto"><div class="in">
+<h2 class="sub k">Lo mejor en 1 minuto</h2><p class="mpie">Seis piezas, diez segundos cada una.</p>
+<div class="mj"><div class="mbar" id="mbar"></div><div class="mver" id="mver"></div>
+<div class="mtxt" id="mtxt"><p class="msec" id="msec"></p><h3 class="obra" id="mtit"></h3><p id="mdes"></p><p class="hc" id="mhc"></p><div class="cta"><button class="btn" id="mabre">Abrir pieza</button><a class="btn" id="mjuega" href="#videojuegos" hidden>Jugar Varado</a><button class="btn b" id="mpausa">Pausa</button></div></div></div>
+</div></section>
+
+<section id="secciones" data-c="lista"><div class="in"><h2 class="sub k">Portafolio</h2><ul id="indice"></ul></div></section>
 
 <section id="modelado" data-c="modelado">
 <div class="cap c1"><div class="tex" data-m="1"></div><div class="esc" aria-hidden="true"><img class="rc arr" src="img/rec_lata.webp" alt="" decoding="async" data-v="1.9" data-g="-8" style="--h:29%;--d:37%;--t:2%;--hm:27%;--dm:55%;--tm:max(35%,244px);"><img class="rc" src="img/rec_bovem.webp" alt="" decoding="async" data-v="0.8" data-g="0" style="--h:84.6%;--d:2%;--b:-5%;--hm:54%;--dm:0%;--bm:-3%;"><img class="rc" src="img/rec_maul.webp" alt="" decoding="async" data-v="1.5" data-g="7" style="--h:30%;--d:40%;--b:3%;--hm:26%;--dm:58%;--bm:3%;"></div><div class="in"><h2 class="et"><span><i>Modelado 3D</i></span></h2><p class="cu" data-n="modelado"></p></div></div>
@@ -184,7 +194,7 @@
 <div class="toro"><video muted loop playsinline preload="none" poster="clip/toro.jpg" data-src="clip/toro.mp4" aria-label="Personaje de toro peludo bailando bajo un reflector"></video></div>
 <a class="correo" href="mailto:fernando.delrioc@outlook.com">fernando.delrioc@outlook.com</a>
 <div class="cta"><button class="btn" id="copiar">Copiar correo</button></div>
-<div class="cols"><a href="#modelado">Modelado 3D</a><a href="#animacion3d">Animación 3D</a><a href="#animacion2d">Animación 2D</a><a href="#ilustracion">Ilustración 2D</a><a href="#personajes">Diseño de personajes</a><a href="#plasticas">Artes plásticas</a><a href="#videojuegos">Videojuegos</a><a href="#repentinas">Repentinas</a><a href="https://www.instagram.com/bovem_trahit/">Instagram</a><a href="https://www.artstation.com/bovem">ArtStation</a><a href="https://youtu.be/ItrDKMF36k8">YouTube</a></div>
+<div class="cols"><a href="#modelado">Modelado 3D</a><a href="#animacion3d">Animación 3D</a><a href="#animacion2d">Animación 2D</a><a href="#ilustracion">Ilustración 2D</a><a href="#personajes">Diseño de personajes</a><a href="#plasticas">Artes plásticas</a><a href="#videojuegos">Videojuegos</a><a href="#repentinas">Repentinas</a><a href="https://www.instagram.com/bovem_trahit/">Instagram</a><a href="https://www.artstation.com/bovem">ArtStation</a><a href="https://youtu.be/ItrDKMF36k8">YouTube</a><a data-idi href="?lang=en" lang="en" hreflang="en">English</a></div>
 <div class="fin"><span>Fernando del Río Camacho, Bovem Trahit</span><span>Puebla, México, 2026</span></div>
 </div></footer>
 
@@ -192,10 +202,13 @@
 <dialog id="cajon" aria-labelledby="cjt" data-lenis-prevent><div class="frente"><button id="cjx" aria-label="Cerrar créditos"><i></i></button><p id="cjn"></p><h2 id="cjt" class="k"></h2></div><div class="dentro" id="cjl"></div></dialog>
 <dialog id="visor" data-lenis-prevent aria-labelledby="vt"><div class="vz"><div class="ar"><span id="vs"></span><button class="bt" id="va" aria-label="Pieza anterior">←</button><button class="bt" id="vn" aria-label="Pieza siguiente">→</button><button class="bt" id="vx" aria-label="Cerrar">×</button></div><div id="vm"></div><div class="pie"><h2 id="vt"></h2><div style="display:grid;gap:12px;justify-items:start"><p id="vd"></p><button class="btn" id="vr">Ver en el reel</button></div></div></div></dialog>
 
-<script src="piezas.js?v=21"></script>
+<script src="piezas.js?v=22"></script>
+<script src="en.js?v=1"></script>
+<script src="idioma.js?v=1"></script>
 <script src="mesas.js?v=1"></script>
-<script src="sitio.js?v=21"></script>
+<script src="sitio.js?v=22"></script>
 <script src="lenis.min.js"></script>
-<script src="efectos.js?v=5"></script>
+<script src="efectos.js?v=6"></script>
+<script src="extras.js?v=1"></script>
 </body>
 </html>

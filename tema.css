@@ -12,13 +12,13 @@
 [data-c=plas]{--c:#7a1f2c;--a:#7a1f2c;--b:#c0293a}
 [data-c=juegos]{--c:#120a10;--a:#120a10;--b:#f5c400}
 [data-c=rep]{--c:#b3193a;--a:#b3193a;--b:#43163a}
-[data-c=m-varado]{--c:#43163a;--ink:#fff;--acc:#f5c400}
+[data-c=m-varado],[data-c=mejor]{--c:#43163a;--ink:#fff;--acc:#f5c400}
 [data-c=p-tiktok]{--c:#4d1038;--ink:#fff;--acc:#f5c400}
 [data-c=pl-bamor]{--c:#7a1f2c;--ink:#f7c9c3;--acc:#f5c400}
 [data-c=r-obra]{--c:#b3193a;--ink:#fff;--acc:#f5c400}
 [data-c=pie]{--c:#000000;--ink:#fff;--acc:#f5c400}
 /* bloques de color obscuro: botones y rayas claras, tambien de dia */
-[data-c=m-varado],[data-c=p-tiktok],[data-c=pl-bamor],[data-c=r-obra],[data-c=pie]{--act:#f5c400;--act2:#1d0c16;--toca:#ffffff26;--raya:#fff3;--foco:#f5c400}
+[data-c=mejor],[data-c=m-varado],[data-c=p-tiktok],[data-c=pl-bamor],[data-c=r-obra],[data-c=pie]{--act:#f5c400;--act2:#1d0c16;--toca:#ffffff26;--raya:#fff3;--foco:#f5c400}
 
 /* ---------- luminoso ---------- */
 :root{color-scheme:light dark;
@@ -27,6 +27,7 @@
 --foco:#43163a;--telon:#f7c9c3;--telon2:#43163a;--caja:#f4ede4;--est:#b3193a}
 body{background:var(--pared);color:var(--texto)}
 #inicio{--a:#f7c9c3;--b:#f5b8a0}
+[data-c=lista]{--c:#f7c9c3}
 [data-c=modelado]{--c:#f4ede4;--a:#f4ede4;--b:#17101a}
 [data-c=m-propios]{--c:#f4ede4;--ink:#1d0c16;--acc:#b3193a}
 [data-c=m-sets]{--c:#f7c9c3;--ink:#1d0c16;--acc:#7a1f2c}
@@ -46,6 +47,7 @@ body{background:var(--pared);color:var(--texto)}
 --mesa:#17101a;--lista:#b3193a;--acc:#f5c400;--raya:#fff3;--toca:#ffffff26;--act:#f5c400;--act2:#1d0c16;
 --foco:#f5c400;--telon:#43163a;--telon2:#f7c9c3;--caja:#1d0c16;--est:#ffffff}
 #inicio{--a:#96242f;--b:#4f1737}
+[data-c=lista]{--c:#b3193a}
 [data-c=modelado]{--c:#17101a;--a:#17101a;--b:#b3193a}
 [data-c=m-propios]{--c:#17101a;--ink:#f4ede4;--acc:#f5c400}
 [data-c=m-sets]{--c:#120a10;--ink:#f3e4e2;--acc:#f5c400}

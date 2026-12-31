@@ -52,7 +52,7 @@ if(fino){$$('.g:not(.tira) .ca:not(.fic) .mm').forEach(m=>m.classList.add('inc')
 /* ---------- puntero con etiqueta ---------- */
 let cur=null;
 if(fino){cur=document.createElement('div');cur.id='cur';cur.setAttribute('aria-hidden','true');document.body.append(cur);
- document.addEventListener('pointerover',e=>{const t=e.target,c=t.closest&&t.closest('[data-p],[data-ver],#jugar,#giro');let s='';if(c&&!t.closest('dialog,#menu')){if(c.id==='jugar')s='Jugar';else if(c.id==='giro')s='Arrastra';else if(!c.classList.contains('btn')&&!c.classList.contains('ir')){const p=c.dataset.p?P[+c.dataset.p]:P.find(p=>p.t===c.dataset.ver);s=p.m?'':p.c?'Ver video':p.g?'Gira o abre':'Ver'}}if(s)cur.textContent=s;cur.classList.toggle('on',!!s)})}
+ document.addEventListener('pointerover',e=>{const t=e.target,c=t.closest&&t.closest('[data-p],[data-ver],#jugar,#giro');let s='';if(c&&!t.closest('dialog,#menu')){if(c.id==='jugar')s=window.T('Jugar');else if(c.id==='giro')s=window.T('Arrastra');else if(!c.classList.contains('btn')&&!c.classList.contains('ir')){const p=c.dataset.p?P[+c.dataset.p]:P.find(p=>p.k===c.dataset.ver);s=p.m?'':window.T(p.c?'Ver video':p.g?'Gira o abre':'Ver')}}if(s)cur.textContent=s;cur.classList.toggle('on',!!s)})}
 
 /* ---------- cielo de Varado ---------- */
 const cont=$('#videojuegos .cont'),cielo=document.createElement('div');cielo.className='cielo';cielo.innerHTML='<canvas aria-hidden="true"></canvas>';cont.prepend(cielo);

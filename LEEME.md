@@ -17,3 +17,9 @@ Los giros, procesos y vistas de los modelos están en `m3`. Cada video de giro e
 ## Modo luminoso y obscuro
 
 `tema.css` tiene los colores de los dos modos. La página usa el que tenga configurado el celular, la computadora o el navegador (`prefers-color-scheme`).
+
+## Inglés, "Lo mejor en 1 minuto" y extras
+
+- `en.js` tiene las traducciones: a la izquierda el texto en español, tal como sale en la página, y a la derecha en inglés. Si cambias un texto, cambia también su línea ahí. `idioma.js` elige el idioma según el navegador; `?lang=es` o `?lang=en` lo fuerza.
+- Las seis piezas de "Lo mejor en 1 minuto" se eligen en `MEJOR`, casi al final de `piezas.js`.
+- `extras.js` y `extras.css` llevan los sonidos (apagados al entrar), "Lo mejor en 1 minuto" y el secreto: cinco toques a la firma o escribir bovem.
