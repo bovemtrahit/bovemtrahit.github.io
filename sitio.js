@@ -10,7 +10,7 @@ const medio=p=>p.v?bucle(p.v,esc(p.t)):p.g?p.g.map((g,i)=>`<img${i?'':' class="o
 const eq=p=>p.e?`<span class="eq"><b>Con</b> ${esc(p.e)}</span>`:'';
 /* programas: en la tarjeta solo los nombres, en grande "Hecho con" */
 const junta=L=>L.length<2?L.join(''):L.slice(0,-1).join(', ')+(/^I(?!o)/.test(L[L.length-1])?' e ':' y ')+L[L.length-1];
-const prog=p=>p.w&&!mazo(p)&&!p.w.every(x=>p.d.includes(x))?`<span class="sw">${junta(p.w)}</span>`:'';
+const prog=p=>p.w?`<span class="sw">${junta(p.w)}</span>`:'';
 const hecho=p=>p.w?`<span class="hc"><b>Hecho con</b> ${junta(p.w)}</span>`:'';
 const cajonero=p=>p.cr?`<button class="crb" data-cr="${p.cr}"><i></i>Créditos</button>`:'';
 const mazo=p=>p.sub==='cartas'||(p.s==='personajes'&&p.f!=='ancha');
