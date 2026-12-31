@@ -253,6 +253,7 @@ footer .cta{justify-content:center}
 .cap.c7{padding-top:clamp(88px,8.5vw,112px)}.et span+span{margin-top:-1px}
 
 /* creditos */
+.sw{display:block;padding-top:5px;font-weight:700;font-size:14px;line-height:1.3}#vd .hc{display:block;padding-top:10px}.hc b{font-weight:800}
 .eq{display:block;padding-top:8px;line-height:1.4}.eq b{color:var(--oro)}
 #videojuegos .intro{margin-bottom:clamp(36px,4.4vw,64px)}
 .creditos{margin-top:clamp(36px,4.5vw,60px);border-top:3px solid;padding-top:22px}

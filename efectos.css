@@ -103,12 +103,12 @@ h1 .n1 i,h1 .n2 i,h1 .n3 i{will-change:transform}
 .pared.pin{height:var(--alto);margin-top:0}
 .pared.pin .fija{position:sticky;top:0;height:100svh;width:100vw;margin-left:calc(50% - 50vw);overflow:clip;display:grid;grid-template-rows:auto minmax(0,1fr);align-content:center;padding:78px 0 26px}
 .pared.pin .ptit{padding-inline:max(var(--lado),calc(50vw - 640px + var(--lado)))}
-.pared.pin .g.tira{--hc:calc((100svh - 78px - 26px - 74px - 22px - 2*56px)/2);display:block;position:relative;overflow:visible;margin:22px 0 0;padding:0}
+.pared.pin .g.tira{--hc:calc((100svh - 78px - 26px - 74px - 22px - 2*76px)/2);display:block;position:relative;overflow:visible;margin:22px 0 0;padding:0}
 .fila{display:flex;gap:18px;width:max-content;padding-inline:max(var(--lado),calc(50vw - 640px + var(--lado)));will-change:transform}
 .fila+.fila{margin-top:14px}
 .fila>.ca{width:calc(var(--hc)*16/9);flex:none}
 .fila .mm{aspect-ratio:auto;height:var(--hc)}
-.fila .nt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:17px;padding-top:7px}.fila .ds{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px;padding-top:0}
+.fila .nt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:17px;padding-top:7px}.fila .ds{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px;padding-top:0}.fila .sw{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-top:2px}
 }
 @media(max-width:859px),(max-height:599px){.fila{display:contents}}
 
