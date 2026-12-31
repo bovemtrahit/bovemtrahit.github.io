@@ -131,7 +131,7 @@ window.PIEZAS=[
 {s:'animacion2d',sub:'dibujo',t:'Buffet',d:'Animación de personaje con rig',x:'Ejercicio de la universidad: animación 2D de personaje, hecha con rig.',v:'clip/buffet',r:59},
 {s:'animacion2d',sub:'dibujo',t:'El Piso',d:'Un encargo, animado con rig',x:'Un encargo de animación 2D, hecho con rig.',v:'clip/piso',r:57},
 {s:'animacion2d',sub:'dibujo',t:'Ratón',d:'Animación cuadro por cuadro',x:'Diseñé al personaje y el fondo, y lo animé cuadro por cuadro.',v:'clip/raton',r:63},
-{s:'animacion2d',sub:'dibujo',t:'Cuphead',d:'Pixel art: personajes, fondos y sprites',x:'Fan art hecho para la universidad. Dibujé en pixel art los personajes, los fondos y todos los sprites de la animación.',v:'clip/cuphead',r:65},
+{s:'animacion2d',sub:'dibujo',t:'Cuphead',d:'Pixel art: personajes, fondos y sprites',x:'Fan art hecho para la universidad. Dibujé en pixel art los personajes, los fondos y todos los sprites de la animación. Son tres escenas de la pelea contra la flor.',v:'clip/cuphead_pelea',r:65},
 {s:'animacion2d',sub:'motion',t:'Alianza de Maestros',d:'Motion graphics y edición del video institucional',x:'Video institucional de Alianza de Maestros. Hice todos los motion graphics y la edición completa.',v:'clip/alianza',r:19},
 {s:'animacion2d',sub:'motion',t:'Neblux',d:'De la entrevista al corte final, para IBERO Puebla',x:'Cápsula para IBERO Puebla. Me encargué de la producción, la entrevista, la grabación, la edición y el color. También hice el logo y lo animé.',v:'clip/neblux',r:25},
 {s:'animacion2d',sub:'motion',t:'Vox pop',d:'De las entrevistas al motion, para IBERO Puebla',x:'Vox pop para IBERO Puebla. Hice la producción, las entrevistas, la grabación, la edición y los motion graphics.',v:'clip/vox',r:31},
