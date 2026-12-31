@@ -168,3 +168,7 @@ tono();
 
 /* un solo video con sonido a la vez */
 document.addEventListener('play',e=>{if(e.target.controls)document.querySelectorAll('video[controls]').forEach(o=>{if(o!==e.target)o.pause()})},true);
+
+/* la vista previa de Instagram avisa cuanto mide */
+addEventListener('message',e=>{if(e.origin!=='https://www.instagram.com')return;let d=e.data;try{if(typeof d==='string')d=JSON.parse(d)}catch{return}
+const f=[...document.querySelectorAll('iframe.ig')].find(i=>i.contentWindow===e.source),h=d&&d.type==='MEASURE'&&d.details&&+d.details.height;if(f&&h>200&&h<1400){f.style.aspectRatio='auto';f.style.height=Math.ceil(h)+'px'}});
