@@ -26,4 +26,4 @@ Los giros, procesos y vistas de los modelos están en `m3`. Cada video de giro e
 
 ## CV
 
-Los botones "Descargar mi CV" bajan los archivos de `cv`: el español o, si la página está en inglés, el que termina en `_EN`. En Sobre mí y Contacto es el de 3D Artist; en Videojuegos, el de programador. Para actualizarlos, reemplaza el PDF con el mismo nombre. Son copias públicas: van sin teléfono y sin los contactos de las referencias, que no deben subirse aquí.
+Los botones "Descargar mi CV" bajan los archivos de `cv`: el español o, si la página está en inglés, el que termina en `_EN`. En Sobre mí y Contacto es el de Diseñador Multimedia; al final de Modelado 3D, el de 3D Artist. Para actualizarlos, reemplaza el PDF con el mismo nombre. Son copias públicas: van sin teléfono y sin los contactos de las referencias, que no deben subirse aquí.
