@@ -248,14 +248,15 @@ window.PIEZAS=[
    LO MEJOR EN 1 MINUTO: seis piezas, 10 segundos cada una, en este orden.
    s y t  seccion y titulo de la pieza, igual que arriba;  d  una o dos frases
    v  otro clip (si falta, usa el de la pieza);  ir  a donde manda el boton;  con  1 para verla completa, sobre el color fo
+   gi  fotos de un giro, en orden, para que la pieza de vueltas
    ============================================================ */
 window.MEJOR=[
 {s:'animacion3d',t:'Tyler',d:'Animación de 3 minutos 23. Hice todo el personaje y su animación.'},
 {s:'animacion3d',t:'El Diablo está en los detalles',d:'Un corto que escribí y dirigí. El Diablito y la Lata Ansiosa son modelos 3D dentro de escenas con actores.'},
 {s:'videojuegos',t:'Varado',v:'clip/va_dia',ir:'#videojuegos',d:'Un videojuego que enseña a ahorrar. Hice personajes, escenarios y programación, con Claude. En equipo con Rodrigo Ramos y Víctor Cahuantzi.'},
-{s:'modelado',t:'South of Midnight',d:'Set virtual para televisión, de mis prácticas en Concepto Post. Hice el set, y modelé y animé el pez gigante.'},
-{s:'modelado',t:'Saturno',v:'m3/saturno_an',con:1,fo:'#3a322a',d:'Jefe de un videojuego, sacado de la pintura de Goya. Hice el modelo, la textura, el rig y las animaciones.'},
-{s:'ilustracion',t:'Simio Punk',con:1,fo:'#00a000',d:'Personaje original, de mi serie de animales punk.'},
+{s:'modelado',t:'Torneo de Naciones',d:'Set virtual para televisión, de mis prácticas en Concepto Post. Mi parte fue el personaje: lo modelé y lo animé.'},
+{s:'plasticas',t:'Bamorcito',gi:[1,0,2,3,4,5,6].map(n=>'img/giro'+n+'.webp'),fo:'#f7c9c3',d:'Art toy sobre una figura Barroquito, intervenido a mano con plastilina epóxica, aerosol y acrílico. Se expuso en Design Week Puebla 2026.'},
+{s:'ilustracion',t:'Me lleva el corto',con:1,fo:'#050308',d:'Cartel por encargo.'},
 ];
 
 /* ============================================================

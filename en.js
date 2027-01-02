@@ -16,7 +16,7 @@ window.EN={
 'Animación de 3 minutos 23. Hice todo el personaje y su animación.':'A 3:23 animation. I built the whole character and animated it.',
 'Un corto que escribí y dirigí. El Diablito y la Lata Ansiosa son modelos 3D dentro de escenas con actores.':'A short film I wrote and directed. The Little Devil and the Anxious Can are 3D models inside live-action scenes.',
 'Un videojuego que enseña a ahorrar. Hice personajes, escenarios y programación, con Claude. En equipo con Rodrigo Ramos y Víctor Cahuantzi.':'A game that teaches you to save money. I made characters, environments and code, with Claude. Team project with Rodrigo Ramos and Víctor Cahuantzi.',
-'Set virtual para televisión, de mis prácticas en Concepto Post. Hice el set, y modelé y animé el pez gigante.':'A virtual TV set from my internship at Concepto Post. I built the set, and modeled and animated the giant fish.',
+'Set virtual para televisión, de mis prácticas en Concepto Post. Mi parte fue el personaje: lo modelé y lo animé.':'Virtual set for television, from my internship at Concepto Post. My part was the character: I modeled and animated it.','Cartel por encargo.':'Commissioned poster.','Set virtual para televisión, de mis prácticas en Concepto Post. Hice el set, y modelé y animé el pez gigante.':'A virtual TV set from my internship at Concepto Post. I built the set, and modeled and animated the giant fish.',
 'Jefe de un videojuego, sacado de la pintura de Goya. Hice el modelo, la textura, el rig y las animaciones.':'A video game boss, straight out of Goya’s painting. I made the model, texture, rig and animations.',
 'Personaje original, de mi serie de animales punk.':'Original character from my punk animals series.',
 /* ---------- secciones ---------- */

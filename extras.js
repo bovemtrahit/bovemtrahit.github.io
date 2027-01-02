@@ -23,11 +23,11 @@ document.addEventListener('click',e=>{if(e.target.closest('.modos button,.saltos
 const sec=$('#mejor');if(sec&&window.MEJOR){
 const M=window.MEJOR.map(m=>({...m,p:P.find(p=>p.k===m.t&&p.s===m.s)})).filter(m=>m.p),DUR=10,ver=$('#mver'),bar=$('#mbar'),pau=$('#mpausa');
 bar.innerHTML=M.map((m,i)=>`<button aria-label="${T('Pieza')} ${i+1}: ${m.p.t.replace(/"/g,'&quot;')}"><i></i></button>`).join('');const B=[...bar.children];
-const capas=M.map(m=>{const c=document.createElement('div'),v=m.v||m.p.v;c.className='mi';c.style.background=m.fo||'#17101a';if(m.con)c.classList.add('con');const fon=m.con&&v?`<span class="fon" style="background-image:url(${v}.jpg)"></span>`:'';c.innerHTML=fon+(v?`<video muted loop playsinline preload="none" poster="${v}.jpg" data-de="${v}.mp4"></video>`:`<img loading="lazy" src="${m.p.i}" alt="" draggable="false">`);ver.append(c);return c});
+const capas=M.map(m=>{const c=document.createElement('div'),v=m.v||m.p.v;c.className='mi';c.style.background=m.fo||'#17101a';if(m.con)c.classList.add('con');const fon=m.con&&v?`<span class="fon" style="background-image:url(${v}.jpg)"></span>`:'';if(m.gi)c.classList.add('gi');c.innerHTML=m.gi?m.gi.map((i,n)=>`<img src="${i}" alt="" draggable="false" style="--n:${n}">`).join(''):fon+(v?`<video muted loop playsinline preload="none" poster="${v}.jpg" data-de="${v}.mp4"></video>`:`<img loading="lazy" src="${m.p.i}" alt="" draggable="false">`);ver.append(c);return c});
 let k=-1,t=0,vis=false,pausa=false,toca=false,fin=false;
 const carga=i=>{const v=capas[i]&&capas[i].querySelector('video');if(v&&!v.src){v.src=v.dataset.de+(M[i].seg?'#t='+M[i].seg:'');v.preload='auto'}return v};
 const junta=L=>L.length<2?L.join(''):L.slice(0,-1).join(', ')+' '+T('%y')+' '+L[L.length-1];
-const boton=()=>{pau.textContent=T(fin?'Otra vez':pausa?'Seguir':'Pausa')};
+const boton=()=>{ver.classList.toggle('qt',pausa);pau.textContent=T(fin?'Otra vez':pausa?'Seguir':'Pausa')};
 const pon=(i,seco)=>{if(i===k)return;const a=capas[k],c=capas[i],m=M[i];k=i;t=0;fin=false;
  capas.forEach(x=>{if(x!==c&&x!==a)x.className=x.className.replace(/ ?\b(on|pre|ya|bajo)\b/g,'')});if(a){a.classList.remove('on','pre','ya');a.classList.add('bajo')}
  c.classList.remove('bajo');c.classList.add('on');if(!seco&&a){c.classList.add('pre');requestAnimationFrame(()=>requestAnimationFrame(()=>{c.classList.add('ya');setTimeout(()=>{c.classList.remove('pre','ya');if(a&&capas[k]!==a)a.classList.remove('bajo')},1000)}))}else if(a)a.classList.remove('bajo');
