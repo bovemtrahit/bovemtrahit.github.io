@@ -36,3 +36,15 @@
 #fiesta canvas{z-index:2}#fiesta button{z-index:3}#fiesta b{z-index:1;left:0;right:0;top:max(3vh,72px);text-align:center;text-transform:uppercase;font-weight:850;font-size:min(17vw,15vh);line-height:.84;letter-spacing:-.012em;animation:late 1s ease-in-out infinite alternate}#fiesta b span:last-child{color:var(--rosa)}
 @keyframes late{to{transform:scale(1.045) rotate(-1deg)}}
 #fiesta button{right:14px;top:14px;width:48px;height:48px;border:2px solid #fff;border-radius:10px;background:#0008;color:#fff;font:700 22px/1 Archivo,sans-serif}
+
+/* ---------- la Lata Ansiosa que se agita ---------- */
+.lata{overflow:hidden;scroll-margin-top:0}
+.lata .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:clamp(20px,4vw,60px)}
+.ltx{position:relative;max-width:520px}.ltx p{margin:0 0 .7em;font-size:clamp(18px,1.5vw,22px);line-height:1.4}.ltx .cta{margin-top:24px}
+.lst{height:clamp(460px,78vh,720px)}
+.lcv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;opacity:0;transition:opacity .5s}
+.lata.puesta .lcv{opacity:1}
+.lag{position:absolute;left:0;top:0;z-index:3;padding:0;border:0;background:none;border-radius:60px;cursor:grab;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+.lag:focus-visible{outline:3px solid var(--foco);outline-offset:4px}
+.agarrada .lag{cursor:grabbing}
+@media(max-width:800px){.lata .in{grid-template-columns:1fr;gap:10px}.lst{height:min(410px,104vw);margin:0 -10px}}

@@ -11,7 +11,7 @@ const campana=t=>[[1,.3],[2.01,.16],[2.76,.12],[5.4,.06]].forEach(([k,g])=>nota(
 const SON={
  abre(){nota(392,0,.1);nota(587,.06,.18)},cierra(){nota(587,0,.09,'triangle',.2);nota(392,.05,.16,'triangle',.2)},
  cajon(){soplo(0,.3,420,1500,.3,1.3);nota(170,.28,.12,'sine',.5,70)},guarda(){soplo(0,.24,1500,420,.26,1.3);nota(150,.2,.12,'sine',.5,60)},
- trama(){soplo(0,.75,240,2800,.2,.8)},toca(){nota(880,0,.05,'square',.05)},firma(i=0){nota(262*2**(i*3/12),0,.2,'triangle',.3)},
+ trama(){soplo(0,.75,240,2800,.2,.8)},toca(){nota(880,0,.05,'square',.05)},ojo(f=1){nota(1500+Math.random()*700,0,.035,'triangle',.05+.14*f,900);soplo(0,.03,3800,2600,.08*f,2)},firma(i=0){nota(262*2**(i*3/12),0,.2,'triangle',.3)},
  fiesta(){campana(0);campana(.24);campana(.48);for(let b=0;b<18;b++){const t=.9+b*.5;nota(130,t,.16,'sine',.6,45);soplo(t+.25,.2,5200,6800,.1,.7);soplo(t+.375,.07,6000,6000,.08,.7);nota([110,110,147,165][(b>>1)%4],t+(b%2?.25:0),.2,'triangle',.22);if(b%2)nota([440,554,587,659][(b>>1)%4],t+.12,.2,'square',.05)}},
 };
 window.SUENA=(n,x)=>{if(on&&SON[n]&&motor())SON[n](x)};

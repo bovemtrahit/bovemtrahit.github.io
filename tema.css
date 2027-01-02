@@ -17,6 +17,7 @@
 [data-c=pl-bamor]{--c:#7a1f2c;--ink:#f7c9c3;--acc:#f5c400}
 [data-c=r-obra]{--c:#b3193a;--ink:#fff;--acc:#f5c400}
 [data-c=pie]{--c:#000000;--ink:#fff;--acc:#f5c400}
+[data-c=lata]{--c:#f5c400;--ink:#1d0c16;--acc:#b3193a;--act:#b3193a;--act2:#fff;--toca:#0000001a;--raya:#0003;--foco:#43163a}
 /* bloques de color obscuro: botones y rayas claras, tambien de dia */
 [data-c=mejor],[data-c=m-varado],[data-c=p-tiktok],[data-c=pl-bamor],[data-c=r-obra],[data-c=pie]{--act:#f5c400;--act2:#1d0c16;--toca:#ffffff26;--raya:#fff3;--foco:#f5c400}
 

@@ -27,3 +27,7 @@ Los giros, procesos y vistas de los modelos están en `m3`. Cada video de giro e
 ## CV
 
 Los botones "Descargar mi CV" bajan los archivos de `cv`: el español o, si la página está en inglés, el que termina en `_EN`. El único CV de la página es el de Diseñador Multimedia, en Sobre mí y Contacto. Para actualizarlos, reemplaza el PDF con el mismo nombre. Son copias públicas: van sin teléfono y sin los contactos de las referencias, que no deben subirse aquí.
+
+## La Lata Ansiosa que se agita
+
+Está en Modelado 3D, antes de Los de Varado. La hace `lata.js` con los 25 renders de la carpeta `lata` (de -35 a 35 grados, sin pupilas ni manecillas) y `ceja.webp`, que va encima para que las pupilas pasen por debajo. Las pupilas, el brillo del domo, las manecillas y el perno se dibujan en el momento. El reloj usa la hora del aparato de quien la ve. Con el dedo: de lado o sosteniéndola se agita; un deslizón hacia arriba sigue bajando la página.
